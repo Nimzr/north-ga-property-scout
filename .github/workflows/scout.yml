@@ -1,0 +1,88 @@
+name: North Georgia Property Scout
+
+on:
+  schedule:
+    # 8:00 AM America/Phoenix (UTC-7, no DST) = 15:00 UTC
+    - cron: '0 15 * * *'
+    # 6:00 PM America/Phoenix (UTC-7, no DST) = 01:00 UTC
+    - cron: '0 1 * * *'
+  workflow_dispatch:
+    inputs:
+      force_zillow:
+        description: 'Force Zillow search even on evening run'
+        required: false
+        default: 'false'
+        type: choice
+        options:
+          - 'false'
+          - 'true'
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages-scout"
+  cancel-in-progress: false
+
+jobs:
+  scout-and-publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    env:
+      TZ: America/Phoenix
+      RAPIDAPI_KEY: ${{ secrets.RAPIDAPI_KEY }}
+      NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+      DASHBOARD_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Run North Georgia Property Scout
+        shell: pwsh
+        run: |
+          if ("${{ inputs.force_zillow }}" -eq "true") {
+            ./scout.ps1 -ForceZillow
+          } else {
+            ./scout.ps1
+          }
+
+      - name: Publish Markdown summary to GitHub Actions view
+        shell: bash
+        run: |
+          if [ -f reports/latest_report.md ]; then
+            cat reports/latest_report.md >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+      - name: Save updated cache and reports to repository
+        shell: bash
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/listings_db.json data/api_usage.json reports/latest_report.md reports/dashboard.html
+          if ! git diff --cached --quiet; then
+            git commit -m "Scout update $(date '+%Y-%m-%d %H:%M %Z') [skip ci]"
+            git push
+          fi
+
+      - name: Stage GitHub Pages site
+        shell: bash
+        run: |
+          mkdir -p _site
+          cp reports/dashboard.html _site/index.html
+          cp reports/latest_report.md _site/latest_report.md
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,111 @@
+{
+  "search_name": "North Georgia 5+ Acre Property Scout",
+  "region": {
+    "description": "Northern Georgia (north of Cumming, GA)",
+    "state": "GA",
+    "lat_min": 34.21,
+    "lat_max": 35.00,
+    "lon_min": -85.61,
+    "lon_max": -83.10,
+    "polygon_lon_lat": [
+      [-85.61, 34.21],
+      [-83.10, 34.21],
+      [-83.10, 35.00],
+      [-85.61, 35.00],
+      [-85.61, 34.21]
+    ]
+  },
+  "criteria": {
+    "price_min": 420000,
+    "price_max": 725000,
+    "min_acres": 5.0,
+    "ideal_acres": 10.0,
+    "min_beds": 2,
+    "exclude_property_types": [
+      "land",
+      "lots_land",
+      "lot",
+      "commercial",
+      "multi_family",
+      "apartment",
+      "condo"
+    ]
+  },
+  "bonuses": {
+    "ideal_acres_points": 35,
+    "fiber_points": 35,
+    "internet_points": 15,
+    "barn_workshop_points": 30,
+    "fiber_keywords": [
+      "fiber internet",
+      "fiber optic",
+      "fiber-optic",
+      "high-speed fiber",
+      "high speed fiber",
+      "gigabit",
+      "etc fiber",
+      "ellijay telephone",
+      "brmemc",
+      "blue ridge mountain emc",
+      "trailwave",
+      "habersham emc",
+      "kinetic fiber",
+      "windstream fiber",
+      "amicalola",
+      "ringgold telephone",
+      "rtc fiber",
+      "north georgia network",
+      "fiber available",
+      "fiber ready",
+      "fiber-ready",
+      "fiber to the home",
+      "ftth"
+    ],
+    "fiber_regex": "(?i)(?:\\bfiber\\b(?!\\s*glass|\\s*cement|\\s*board)|\\bftth\\b|\\bgigabit\\b|\\btrailwave\\b|\\bbrmemc\\b|\\bellijay telephone\\b|\\bhabersham emc\\b)",
+    "internet_regex": "(?i)(?:\\bhigh[\\s-]*speed\\s+internet\\b|\\binternet\\b(?!\\s+(?:entire|address|automated|display|consumer))|\\bbroadband\\b|\\bstarlink\\b|\\bwi-?fi\\b)",
+    "barn_workshop_keywords": [
+      "barn",
+      "pole barn",
+      "workshop",
+      "work shop",
+      "outbuilding",
+      "detached garage",
+      "metal building",
+      "shop building",
+      "horse barn",
+      "tractor shed",
+      "equipment shed",
+      "woodshop",
+      "wood shop",
+      "storage building",
+      "detached shop",
+      "steel building",
+      "quonset",
+      "hobby shop"
+    ],
+    "barn_workshop_regex": "(?i)(?<!(?:room|space|spot|area|plenty of room)\\s+(?:to\\s+build|for)\\s+(?:a|an)\\s+)\\b(?:pole\\s+barn|horse\\s+barn|red\\s+barn|barn(?!\\s*doors?\\b|\\s*wood\\b|-style\\b|\\s+style\\b)|work\\s*shop|wood\\s*shop|outbuilding|detached\\s+(?:garage|shop|building)|metal\\s+building|steel\\s+building|shop\\s+building|tractor\\s+shed|equipment\\s+shed|hobby\\s+shop|quonset)\\b"
+  },
+  "apis": {
+    "realty_in_us": {
+      "enabled": true,
+      "host": "realty-in-us.p.rapidapi.com",
+      "list_endpoint": "https://realty-in-us.p.rapidapi.com/properties/v3/list",
+      "detail_endpoint": "https://realty-in-us.p.rapidapi.com/properties/v3/detail",
+      "monthly_limit": 450,
+      "max_detail_fetches_per_run": 15,
+      "page_limit": 200
+    },
+    "zillow_openwebninja": {
+      "enabled": true,
+      "host": "real-time-real-estate-data2.p.rapidapi.com",
+      "search_endpoint": "https://real-time-real-estate-data2.p.rapidapi.com/zillow/search",
+      "detail_endpoint": "https://real-time-real-estate-data2.p.rapidapi.com/zillow/property-details",
+      "location_query": "GA",
+      "pages": 2,
+      "monthly_limit": 90,
+      "max_detail_fetches_per_run": 5,
+      "run_mode": "morning_only",
+      "morning_cutoff_hour": 12
+    }
+  }
+}

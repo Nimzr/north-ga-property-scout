@@ -1,0 +1,4 @@
+.env
+data/demo_*
+reports/demo_*
+reports/history/

@@ -1,0 +1,101 @@
+﻿# North Georgia Property Scout Report
+
+**Run:** 2026-12-01 20:27 | **Region:** North of Cumming, GA (lat >= 34.21)
+**Criteria:** $420,000 - $725,000 | 5.0+ acres (ideal 10.0+) | 2+ beds | Bonuses: Fiber Internet, Internet, Barn/Workshop
+
+## Summary
+- **Active matches:** 37
+- **Brand-new this run:** 0
+- **Price drops:** 0
+- **With 10+ acres:** 10
+- **Mentioning Fiber Internet:** 1
+- **Mentioning Internet (incl. Fiber):** 10
+- **Mentioning Barn / Workshop:** 28
+
+## Top Scored Active Matches
+
+### 2394 N Broad River Rd, Eastanollee, GA 30538 [10+ Acres | Barn / Workshop]
+- **Price:** $499,000 | **Land:** 39.14 acres | **Beds/Baths:** 3 bd / 3 ba | 3052 sqft | **Score:** 65/100
+- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/2394-N-Broad-River-Rd_Eastanollee_GA_30538_M55747-35393) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.483419,-83.304275)
+- **Barn/Workshop match:** "...ace. Outside, the property continues to impress with a barn, shop, sheds, and garden area, providing plenty of roo..."
+
+### 157 Vics Dr, Cleveland, GA 30528 [10+ Acres | Barn / Workshop]
+- **Price:** $650,000 | **Land:** 21.81 acres | **Beds/Baths:** 6 bd / 4 ba | 4142 sqft | **Score:** 65/100
+- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/157-Vics-Dr_Cleveland_GA_30528_M55774-85553) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.539259,-83.749736)
+- **Barn/Workshop match:** "...uests. A two-car garage and detached 1,120 square-foot workshop provide endless possibilities for storage, recreation,..."
+
+### 423 Chandler Rd, Trion, GA 30753 [10+ Acres | Barn / Workshop]
+- **Price:** $499,999 | **Land:** 19.75 acres | **Beds/Baths:** 3 bd / 2 ba | 2132 sqft | **Score:** 65/100
+- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/423-Chandler-Rd_Trion_GA_30753_M53250-27471) | [Zillow](https://www.zillow.com/homedetails/423-Chandler-Rd-Trion-GA-30753/105184816_zpid/) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.569309,-85.322398)
+- **Barn/Workshop match:** "...Yard; Rain Gutters; Fencing: Fenced; Other Structures: Barn(s), Outbuilding, Storage, Workshop; Patio And Porch Fe..."
+
+### 6775 Nicklesville Rd NE, Ranger, GA 30734 [10+ Acres | Barn / Workshop]
+- **Price:** $499,900 | **Land:** 17.63 acres | **Beds/Baths:** 5 bd / 3 ba | 1888 sqft | **Score:** 65/100
+- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/6775-Nicklesville-Rd-NE_Ranger_GA_30734_M65423-70168) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.596284,-84.752688)
+- **Barn/Workshop match:** "HUGE 40x60 two-story Amish-built barn! RARE 17.63-ACRE OPPORTUNITY IN RANGER! Spacious 5BR/3BA country retreat off..."
+
+### 1857 Tugalo Village Rd, Clarkesville, GA 30523 [10+ Acres | Barn / Workshop]
+- **Price:** $650,000 | **Land:** 15.98 acres | **Beds/Baths:** 3 bd / 2 ba | 2500 sqft | **Score:** 65/100
+- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/1857-Tugalo-Village-Rd_Clarkesville_GA_30523_M57910-38847) | [Zillow](https://www.zillow.com/homedetails/1857-Tugalo-Village-Rd-Clarkesville-GA-30523/89944830_zpid/) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.706628,-83.382123)
+- **Barn/Workshop match:** "...PRIVATE ACRES, MOODY BRANCH & AN IMPRESSIVE OVERSIZED BARN/WORKSHOP! Escape to your own private North Georgia ret..."
+
+### 821 Everett Springs Rd, Calhoun, GA 30701 [10+ Acres | Barn / Workshop]
+- **Price:** $474,900 | **Land:** 14.91 acres | **Beds/Baths:** 6 bd / 4 ba | 2450 sqft | **Score:** 65/100
+- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/821-Everett-Springs-Rd_Calhoun_GA_30701_M94972-41226) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.458995,-85.117633)
+- **Barn/Workshop match:** "...eatures: Lighting; Private Entrance; Other Structures: Barn(s), Guest House, Outbuilding, Second Residence, Shed(s..."
+
+### 14155 Highway 106, Carnesville, GA 30521 [10+ Acres | Barn / Workshop]
+- **Price:** $628,000 | **Land:** 12.38 acres | **Beds/Baths:** 3 bd / 2 ba | 1152 sqft | **Score:** 65/100
+- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/14155-Highway-106_Carnesville_GA_30521_M96453-32545) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.426813,-83.244606)
+- **Barn/Workshop match:** "...ed by the abundance of Mother Nature. A spacious 40x60 pole barn, chicken coop, & multiple water spigots thoughtfully p..."
+
+### 1287 Shope Lake Rd SE, Rydal, GA 30171 [10+ Acres | Barn / Workshop]
+- **Price:** $435,000 | **Land:** 10.86 acres | **Beds/Baths:** 2 bd / 2 ba | 1612 sqft | **Score:** 65/100
+- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/1287-Shope-Lake-Rd-SE_Rydal_GA_30171_M92677-18674) | [Zillow](https://www.zillow.com/homedetails/1287-Shope-Lake-Rd-SE-Rydal-GA-30171/91055972_zpid/) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.418858,-84.835426)
+- **Barn/Workshop match:** "...tside is turn-key for horses or livestock--featuring a barn with 4 horse stalls, fenced pastures, a detached build..."
+
+### 1436 Johnson Mill Rd, Ellijay, GA 30536 [Fiber Internet | Barn / Workshop]
+- **Price:** $459,900 | **Land:** 8.18 acres | **Beds/Baths:** 2 bd / 1 ba | 830 sqft | **Score:** 65/100
+- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/1436-Johnson-Mill-Rd_Ellijay_GA_30536_M53026-50235) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.625452,-84.423736)
+- **Fiber match:** "...SS | RENOVATED IN 2022 | FURNISHED W/ EXCLUSIONS | ETC FIBER INTERNET | EST. RENTAL POTENTIAL $25K-$52K ANNUALLY! D..."
+- **Barn/Workshop match:** "...den; Private Entrance; Private Yard; Other Structures: Outbuilding; Patio And Porch Features: Covered, Front Porch, Side..."
+
+### 647 Thomas Bluff Rd NE, Rome, GA 30161 [Internet | Barn / Workshop]
+- **Price:** $549,900 | **Land:** 9.44 acres | **Beds/Baths:** 5 bd / 3 ba | 2217 sqft | **Score:** 45/100
+- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/647-Thomas-Bluff-Rd-NE_Rome_GA_30161_M61143-21051) | [Zillow](https://www.zillow.com/homedetails/647-Thomas-Bluff-Rd-NE-Rome-GA-30161/76441712_zpid/) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.385738,-85.080122)
+- **Internet match:** "...Bathroom Features: Double Vanity | Interior Features: High Speed Internet; Walk-In Closet(s); Flooring: Luxury Vinyl; Window Fea..."
+- **Barn/Workshop match:** "...411206 | Exterior and Lot Features: Other Structures: Outbuilding, Shed(s), Storage, Workshop; Patio And Porch Features:..."
+
+### 1545 Sam Bell Rd, Clarkesville, GA 30523 [Internet | Barn / Workshop]
+- **Price:** $724,900 | **Land:** 6 acres | **Beds/Baths:** 4 bd / 3 ba | 2400 sqft | **Score:** 45/100
+- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/1545-Sam-Bell-Rd_Clarkesville_GA_30523_M61207-07896) | [Zillow](https://www.zillow.com/homedetails/1545-Sam-Bell-Rd-Clarkesville-GA-30523/89934047_zpid/) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.643223,-83.576714)
+- **Internet match:** "...: Septic Tank; Cable Available; Electricity Available; High Speed Internet; Propane; Water Source: Well"
+- **Barn/Workshop match:** "...nd lots of room for a garden or additional home. Giant red barn full of workbenches, storage and built in tools. Link..."
+
+### 10 Quail Ridge Dr, Cleveland, GA 30528 [Internet | Barn / Workshop]
+- **Price:** $515,000 | **Land:** 5.51 acres | **Beds/Baths:** 4 bd / 3 ba | 2096 sqft | **Score:** 45/100
+- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/10-Quail-Ridge-Dr_Cleveland_GA_30528_M54178-75522) | [Zillow](https://www.zillow.com/homedetails/10-Quail-Ridge-Dr-Cleveland-GA-30528/101430680_zpid/) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.646118,-83.796924)
+- **Internet match:** "...perty: Yes; Sewer: Septic Tank; Electricity Available; High Speed Internet; Water Source: Shared Well, Well"
+- **Barn/Workshop match:** "...es an oversized two-car drive-under garage, a spacious workshop or hobby room and an additional storage room with exte..."
+
+### 325 Foggy Creek Ln, Clarkesville, GA 30523 [Internet | Barn / Workshop]
+- **Price:** $639,900 | **Land:** 5.46 acres | **Beds/Baths:** 3 bd / 3 ba | 1913 sqft | **Score:** 45/100
+- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/325-Foggy-Creek-Ln_Clarkesville_GA_30523_M67434-96326) | [Zillow](https://www.zillow.com/homedetails/325-Foggy-Creek-Ln-Clarkesville-GA-30523/295050557_zpid/) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.692156,-83.62815)
+- **Internet match:** "...perty: Yes; Sewer: Septic Tank; Electricity Available; High Speed Internet; Phone Available; Propane; Water Source: Well"
+- **Barn/Workshop match:** "...asement also plumbed for kitchen and full bath and has workshop area and tons of storage. So many extras - too many to..."
+
+### 1831 Gene Nix Rd, Cleveland, GA 30528 [Internet | Barn / Workshop]
+- **Price:** $425,000 | **Land:** 5.11 acres | **Beds/Baths:** 4 bd / 3 ba | 2544 sqft | **Score:** 45/100
+- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/1831-Gene-Nix-Rd_Cleveland_GA_30528_M53784-85420) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.559729,-83.829246)
+- **Internet match:** "...perty: Yes; Sewer: Septic Tank; Electricity Available; High Speed Internet; Water Available; Water Source: Public"
+- **Barn/Workshop match:** "...222592 | Exterior and Lot Features: Other Structures: Outbuilding; Patio And Porch Features: Deck; Deck: Yes | Garage an..."
+
+### 1073 Old Burnt Mountain Rd, Ellijay, GA 30536 [10+ Acres]
+- **Price:** $675,000 | **Land:** 20 acres | **Beds/Baths:** 3 bd / 4 ba | 2728 sqft | **Score:** 35/100
+- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/1073-Old-Burnt-Mountain-Rd_Ellijay_GA_30536_M54460-73335) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.58372,-84.32616)
+
+## Provider & Monthly Quota Status (2026-12)
+- **realty_in_us**: Reprocessed locally from cache (0 API calls)
+- **zillow**: Reprocessed locally from cache (0 API calls)
+- **Monthly API Calls Used:** Realty in US: 40/450 | Zillow: 2/90
+
