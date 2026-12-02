@@ -1,7 +1,7 @@
-﻿# North Georgia Property Scout Report
+# North Georgia Property Scout Report
 
-**Run:** 2026-12-01 20:27 | **Region:** North of Cumming, GA (lat >= 34.21)
-**Criteria:** $420,000 - $725,000 | 5.0+ acres (ideal 10.0+) | 2+ beds | Bonuses: Fiber Internet, Internet, Barn/Workshop
+**Run:** 2026-12-01 20:45 | **Region:** North of Cumming, GA (lat >= 34.21)
+**Criteria:** $420,000 - $725,000 | 5+ acres (ideal 10+) | 2+ beds | Bonuses: Fiber Internet, Internet, Barn/Workshop
 
 ## Summary
 - **Active matches:** 37
@@ -95,7 +95,7 @@
 - **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/1073-Old-Burnt-Mountain-Rd_Ellijay_GA_30536_M54460-73335) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.58372,-84.32616)
 
 ## Provider & Monthly Quota Status (2026-12)
-- **realty_in_us**: Reprocessed locally from cache (0 API calls)
-- **zillow**: Reprocessed locally from cache (0 API calls)
-- **Monthly API Calls Used:** Realty in US: 40/450 | Zillow: 2/90
+- **realty_in_us**: Fetched 200 candidate listings
+- **zillow**: Skipped on evening run (morning_only saves Zillow free-tier quota; pass -ForceZillow to run now)
+- **Monthly API Calls Used:** Realty in US: 41/450 | Zillow: 2/90
 
