@@ -1,16 +1,36 @@
 # North Georgia Property Scout Report
 
-**Run:** 2026-12-01 20:45 | **Region:** North of Cumming, GA (lat >= 34.21)
+**Run:** 2026-12-03 09:58 | **Region:** North of Cumming, GA (lat >= 34.21)
 **Criteria:** $420,000 - $725,000 | 5+ acres (ideal 10+) | 2+ beds | Bonuses: Fiber Internet, Internet, Barn/Workshop
 
 ## Summary
-- **Active matches:** 37
-- **Brand-new this run:** 0
-- **Price drops:** 0
-- **With 10+ acres:** 10
+- **Active matches:** 39
+- **Brand-new this run:** 2
+- **Price drops:** 1
+- **With 10+ acres:** 11
 - **Mentioning Fiber Internet:** 1
-- **Mentioning Internet (incl. Fiber):** 10
-- **Mentioning Barn / Workshop:** 28
+- **Mentioning Internet (incl. Fiber):** 11
+- **Mentioning Barn / Workshop:** 30
+
+## New Listings This Run (2)
+
+### 1055 Wolfpen Trl, Ellijay, GA 30536 [10+ Acres | Barn / Workshop]
+- **Price:** $523,000 | **Land:** 10.92 acres | **Beds/Baths:** 3 bd / 3 ba | 2160 sqft | **Score:** 65/100
+- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/1055-Wolfpen-Trl_Ellijay_GA_30536_M61648-42968) | [Zillow](https://www.zillow.com/homedetails/1055-Wolfpen-Trl-Ellijay-GA-30536/2087821220_zpid/) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.70531,-84.326452)
+- **Barn/Workshop match:** "...king distance of the USFS. Also included is a spacious detached garage and plenty of room for expansion and even a second hom..."
+
+### 196 Christian Xing, Morganton, GA 30560 [Internet | Barn / Workshop]
+- **Price:** $685,000 | **Land:** 5.25 acres | **Beds/Baths:** 3 bd / 3 ba | 1800 sqft | **Score:** 45/100
+- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/196-Christian-Xing_Morganton_GA_30560_M50535-78004) | [Zillow](https://www.zillow.com/homedetails/196-Christian-Xing-Morganton-GA-30560/228798592_zpid/) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.871782,-84.139197)
+- **Internet match:** "...ectural Style: Rustic | Utilities: Sewer: Septic Tank; High Speed Internet; Water Source: Well"
+- **Barn/Workshop match:** "...ior and Lot Features: Water Feature; Other Structures: Workshop; Patio And Porch Features: Deck, Screened; Deck: Yes |..."
+
+## Price Drops (1)
+
+### 821 Everett Springs Rd, Calhoun, GA 30701 [10+ Acres | Barn / Workshop]
+- **Price:** $449,900 *(DOWN $25,000)* | **Land:** 14.91 acres | **Beds/Baths:** 6 bd / 4 ba | 2450 sqft | **Score:** 65/100
+- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/821-Everett-Springs-Rd_Calhoun_GA_30701_M94972-41226) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.458995,-85.117633)
+- **Barn/Workshop match:** "...eatures: Lighting; Private Entrance; Other Structures: Barn(s), Guest House, Outbuilding, Second Residence, Shed(s..."
 
 ## Top Scored Active Matches
 
@@ -40,7 +60,7 @@
 - **Barn/Workshop match:** "...PRIVATE ACRES, MOODY BRANCH & AN IMPRESSIVE OVERSIZED BARN/WORKSHOP! Escape to your own private North Georgia ret..."
 
 ### 821 Everett Springs Rd, Calhoun, GA 30701 [10+ Acres | Barn / Workshop]
-- **Price:** $474,900 | **Land:** 14.91 acres | **Beds/Baths:** 6 bd / 4 ba | 2450 sqft | **Score:** 65/100
+- **Price:** $449,900 *(DOWN $25,000)* | **Land:** 14.91 acres | **Beds/Baths:** 6 bd / 4 ba | 2450 sqft | **Score:** 65/100
 - **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/821-Everett-Springs-Rd_Calhoun_GA_30701_M94972-41226) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.458995,-85.117633)
 - **Barn/Workshop match:** "...eatures: Lighting; Private Entrance; Other Structures: Barn(s), Guest House, Outbuilding, Second Residence, Shed(s..."
 
@@ -48,6 +68,11 @@
 - **Price:** $628,000 | **Land:** 12.38 acres | **Beds/Baths:** 3 bd / 2 ba | 1152 sqft | **Score:** 65/100
 - **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/14155-Highway-106_Carnesville_GA_30521_M96453-32545) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.426813,-83.244606)
 - **Barn/Workshop match:** "...ed by the abundance of Mother Nature. A spacious 40x60 pole barn, chicken coop, & multiple water spigots thoughtfully p..."
+
+### 1055 Wolfpen Trl, Ellijay, GA 30536 [10+ Acres | Barn / Workshop]
+- **Price:** $523,000 | **Land:** 10.92 acres | **Beds/Baths:** 3 bd / 3 ba | 2160 sqft | **Score:** 65/100
+- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/1055-Wolfpen-Trl_Ellijay_GA_30536_M61648-42968) | [Zillow](https://www.zillow.com/homedetails/1055-Wolfpen-Trl-Ellijay-GA-30536/2087821220_zpid/) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.70531,-84.326452)
+- **Barn/Workshop match:** "...king distance of the USFS. Also included is a spacious detached garage and plenty of room for expansion and even a second hom..."
 
 ### 1287 Shope Lake Rd SE, Rydal, GA 30171 [10+ Acres | Barn / Workshop]
 - **Price:** $435,000 | **Land:** 10.86 acres | **Beds/Baths:** 2 bd / 2 ba | 1612 sqft | **Score:** 65/100
@@ -84,18 +109,14 @@
 - **Internet match:** "...perty: Yes; Sewer: Septic Tank; Electricity Available; High Speed Internet; Phone Available; Propane; Water Source: Well"
 - **Barn/Workshop match:** "...asement also plumbed for kitchen and full bath and has workshop area and tons of storage. So many extras - too many to..."
 
-### 1831 Gene Nix Rd, Cleveland, GA 30528 [Internet | Barn / Workshop]
-- **Price:** $425,000 | **Land:** 5.11 acres | **Beds/Baths:** 4 bd / 3 ba | 2544 sqft | **Score:** 45/100
-- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/1831-Gene-Nix-Rd_Cleveland_GA_30528_M53784-85420) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.559729,-83.829246)
-- **Internet match:** "...perty: Yes; Sewer: Septic Tank; Electricity Available; High Speed Internet; Water Available; Water Source: Public"
-- **Barn/Workshop match:** "...222592 | Exterior and Lot Features: Other Structures: Outbuilding; Patio And Porch Features: Deck; Deck: Yes | Garage an..."
-
-### 1073 Old Burnt Mountain Rd, Ellijay, GA 30536 [10+ Acres]
-- **Price:** $675,000 | **Land:** 20 acres | **Beds/Baths:** 3 bd / 4 ba | 2728 sqft | **Score:** 35/100
-- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/1073-Old-Burnt-Mountain-Rd_Ellijay_GA_30536_M54460-73335) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.58372,-84.32616)
+### 196 Christian Xing, Morganton, GA 30560 [Internet | Barn / Workshop]
+- **Price:** $685,000 | **Land:** 5.25 acres | **Beds/Baths:** 3 bd / 3 ba | 1800 sqft | **Score:** 45/100
+- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/196-Christian-Xing_Morganton_GA_30560_M50535-78004) | [Zillow](https://www.zillow.com/homedetails/196-Christian-Xing-Morganton-GA-30560/228798592_zpid/) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.871782,-84.139197)
+- **Internet match:** "...ectural Style: Rustic | Utilities: Sewer: Septic Tank; High Speed Internet; Water Source: Well"
+- **Barn/Workshop match:** "...ior and Lot Features: Water Feature; Other Structures: Workshop; Patio And Porch Features: Deck, Screened; Deck: Yes |..."
 
 ## Provider & Monthly Quota Status (2026-12)
 - **realty_in_us**: Fetched 200 candidate listings
-- **zillow**: Skipped on evening run (morning_only saves Zillow free-tier quota; pass -ForceZillow to run now)
-- **Monthly API Calls Used:** Realty in US: 41/450 | Zillow: 2/90
+- **zillow**: Fetched 82 statewide GA candidate listings across 2 page(s)
+- **Monthly API Calls Used:** Realty in US: 44/450 | Zillow: 4/90
 
