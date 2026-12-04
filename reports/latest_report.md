@@ -1,34 +1,23 @@
 # North Georgia Property Scout Report
 
-**Run:** 2026-12-03 18:40 | **Region:** North of Cumming, GA (lat >= 34.21)
+**Run:** 2026-12-04 15:15 | **Region:** North of Cumming, GA (lat >= 34.21)
 **Criteria:** $420,000 - $725,000 | 5+ acres (ideal 10+) | 2+ beds | Bonuses: Fiber Internet, Internet, Barn/Workshop
 
 ## Summary
-- **Active matches:** 40
-- **Brand-new this run:** 3
+- **Active matches:** 41
+- **Brand-new this run:** 1
 - **Price drops:** 0
 - **With 10+ acres:** 10
 - **Mentioning Fiber Internet:** 0
 - **Mentioning Internet (incl. Fiber):** 12
-- **Mentioning Barn / Workshop:** 30
+- **Mentioning Barn / Workshop:** 31
 
-## New Listings This Run (3)
+## New Listings This Run (1)
 
-### 448 Dixie Meadow Ln, Mount Airy, GA 30563 [Internet | Barn / Workshop]
-- **Price:** $674,442 | **Land:** 6.52 acres | **Beds/Baths:** 4 bd / 4 ba | 3018 sqft | **Score:** 45/100
-- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/448-Dixie-Meadow-Ln_Mount-Airy_GA_30563_M67735-32676) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.544224,-83.482403)
-- **Internet match:** "...er; High Ceilings 9 ft Main; High Ceilings 9 ft Upper; High Speed Internet; Vaulted Ceiling(s); Walk-In Closet(s); Flooring: Carp..."
-- **Barn/Workshop match:** "...l offers endless opportunities for future expansion, a workshop, or abundant storage. Step outside onto the expansive..."
-
-### 390 Price Creek Trl, Talking Rock, GA 30175 [Barn / Workshop]
-- **Price:** $449,900 | **Land:** 5 acres | **Beds/Baths:** 2 bd / 2 ba | 1800 sqft | **Score:** 30/100
-- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/390-Price-Creek-Trl_Talking-Rock_GA_30175_M62461-22374) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.552257,-84.435292)
-- **Barn/Workshop match:** "...age and tools. One of them would lend itself to a nice workshop or craft studio. Nature all around and less than 10 mi..."
-
-### 1405 Adair Mill Rd, Cleveland, GA 30528 [Internet]
-- **Price:** $499,900 | **Land:** 5.5 acres | **Beds/Baths:** 3 bd / 3 ba | 3065 sqft | **Score:** 15/100
-- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/1405-Adair-Mill-Rd_Cleveland_GA_30528_M60795-54739) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.622709,-83.838931)
-- **Internet match:** "...perty: Yes; Sewer: Septic Tank; Electricity Available; High Speed Internet; Phone Available; Propane; Underground Utilities; Wate..."
+### 5215 Mount Vernon Rd, Gainesville, GA 30506 [Barn / Workshop]
+- **Price:** $449,900 | **Land:** 8.17 acres | **Beds/Baths:** 3 bd / 2 ba | 1395 sqft | **Score:** 30/100
+- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/5215-Mount-Vernon-Rd_Gainesville_GA_30506_M69751-75205) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.440796,-83.858425)
+- **Barn/Workshop match:** "...355885 | Exterior and Lot Features: Other Structures: Outbuilding, Shed(s) | Garage and Parking: Parking Total: 6 | Home..."
 
 ## Top Scored Active Matches
 
@@ -117,5 +106,5 @@
 ## Provider & Monthly Quota Status (2026-12)
 - **realty_in_us**: Fetched 200 candidate listings
 - **zillow**: Skipped on evening run (morning_only saves Zillow free-tier quota; pass -ForceZillow to run now)
-- **Monthly API Calls Used:** Realty in US: 48/450 | Zillow: 4/90
+- **Monthly API Calls Used:** Realty in US: 50/450 | Zillow: 4/90
 
