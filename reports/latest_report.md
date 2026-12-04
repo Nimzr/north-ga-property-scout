@@ -1,36 +1,34 @@
 # North Georgia Property Scout Report
 
-**Run:** 2026-12-03 09:58 | **Region:** North of Cumming, GA (lat >= 34.21)
+**Run:** 2026-12-03 18:40 | **Region:** North of Cumming, GA (lat >= 34.21)
 **Criteria:** $420,000 - $725,000 | 5+ acres (ideal 10+) | 2+ beds | Bonuses: Fiber Internet, Internet, Barn/Workshop
 
 ## Summary
-- **Active matches:** 39
-- **Brand-new this run:** 2
-- **Price drops:** 1
-- **With 10+ acres:** 11
-- **Mentioning Fiber Internet:** 1
-- **Mentioning Internet (incl. Fiber):** 11
+- **Active matches:** 40
+- **Brand-new this run:** 3
+- **Price drops:** 0
+- **With 10+ acres:** 10
+- **Mentioning Fiber Internet:** 0
+- **Mentioning Internet (incl. Fiber):** 12
 - **Mentioning Barn / Workshop:** 30
 
-## New Listings This Run (2)
+## New Listings This Run (3)
 
-### 1055 Wolfpen Trl, Ellijay, GA 30536 [10+ Acres | Barn / Workshop]
-- **Price:** $523,000 | **Land:** 10.92 acres | **Beds/Baths:** 3 bd / 3 ba | 2160 sqft | **Score:** 65/100
-- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/1055-Wolfpen-Trl_Ellijay_GA_30536_M61648-42968) | [Zillow](https://www.zillow.com/homedetails/1055-Wolfpen-Trl-Ellijay-GA-30536/2087821220_zpid/) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.70531,-84.326452)
-- **Barn/Workshop match:** "...king distance of the USFS. Also included is a spacious detached garage and plenty of room for expansion and even a second hom..."
+### 448 Dixie Meadow Ln, Mount Airy, GA 30563 [Internet | Barn / Workshop]
+- **Price:** $674,442 | **Land:** 6.52 acres | **Beds/Baths:** 4 bd / 4 ba | 3018 sqft | **Score:** 45/100
+- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/448-Dixie-Meadow-Ln_Mount-Airy_GA_30563_M67735-32676) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.544224,-83.482403)
+- **Internet match:** "...er; High Ceilings 9 ft Main; High Ceilings 9 ft Upper; High Speed Internet; Vaulted Ceiling(s); Walk-In Closet(s); Flooring: Carp..."
+- **Barn/Workshop match:** "...l offers endless opportunities for future expansion, a workshop, or abundant storage. Step outside onto the expansive..."
 
-### 196 Christian Xing, Morganton, GA 30560 [Internet | Barn / Workshop]
-- **Price:** $685,000 | **Land:** 5.25 acres | **Beds/Baths:** 3 bd / 3 ba | 1800 sqft | **Score:** 45/100
-- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/196-Christian-Xing_Morganton_GA_30560_M50535-78004) | [Zillow](https://www.zillow.com/homedetails/196-Christian-Xing-Morganton-GA-30560/228798592_zpid/) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.871782,-84.139197)
-- **Internet match:** "...ectural Style: Rustic | Utilities: Sewer: Septic Tank; High Speed Internet; Water Source: Well"
-- **Barn/Workshop match:** "...ior and Lot Features: Water Feature; Other Structures: Workshop; Patio And Porch Features: Deck, Screened; Deck: Yes |..."
+### 390 Price Creek Trl, Talking Rock, GA 30175 [Barn / Workshop]
+- **Price:** $449,900 | **Land:** 5 acres | **Beds/Baths:** 2 bd / 2 ba | 1800 sqft | **Score:** 30/100
+- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/390-Price-Creek-Trl_Talking-Rock_GA_30175_M62461-22374) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.552257,-84.435292)
+- **Barn/Workshop match:** "...age and tools. One of them would lend itself to a nice workshop or craft studio. Nature all around and less than 10 mi..."
 
-## Price Drops (1)
-
-### 821 Everett Springs Rd, Calhoun, GA 30701 [10+ Acres | Barn / Workshop]
-- **Price:** $449,900 *(DOWN $25,000)* | **Land:** 14.91 acres | **Beds/Baths:** 6 bd / 4 ba | 2450 sqft | **Score:** 65/100
-- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/821-Everett-Springs-Rd_Calhoun_GA_30701_M94972-41226) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.458995,-85.117633)
-- **Barn/Workshop match:** "...eatures: Lighting; Private Entrance; Other Structures: Barn(s), Guest House, Outbuilding, Second Residence, Shed(s..."
+### 1405 Adair Mill Rd, Cleveland, GA 30528 [Internet]
+- **Price:** $499,900 | **Land:** 5.5 acres | **Beds/Baths:** 3 bd / 3 ba | 3065 sqft | **Score:** 15/100
+- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/1405-Adair-Mill-Rd_Cleveland_GA_30528_M60795-54739) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.622709,-83.838931)
+- **Internet match:** "...perty: Yes; Sewer: Septic Tank; Electricity Available; High Speed Internet; Phone Available; Propane; Underground Utilities; Wate..."
 
 ## Top Scored Active Matches
 
@@ -49,18 +47,13 @@
 - **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/423-Chandler-Rd_Trion_GA_30753_M53250-27471) | [Zillow](https://www.zillow.com/homedetails/423-Chandler-Rd-Trion-GA-30753/105184816_zpid/) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.569309,-85.322398)
 - **Barn/Workshop match:** "...Yard; Rain Gutters; Fencing: Fenced; Other Structures: Barn(s), Outbuilding, Storage, Workshop; Patio And Porch Fe..."
 
-### 6775 Nicklesville Rd NE, Ranger, GA 30734 [10+ Acres | Barn / Workshop]
-- **Price:** $499,900 | **Land:** 17.63 acres | **Beds/Baths:** 5 bd / 3 ba | 1888 sqft | **Score:** 65/100
-- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/6775-Nicklesville-Rd-NE_Ranger_GA_30734_M65423-70168) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.596284,-84.752688)
-- **Barn/Workshop match:** "HUGE 40x60 two-story Amish-built barn! RARE 17.63-ACRE OPPORTUNITY IN RANGER! Spacious 5BR/3BA country retreat off..."
-
 ### 1857 Tugalo Village Rd, Clarkesville, GA 30523 [10+ Acres | Barn / Workshop]
 - **Price:** $650,000 | **Land:** 15.98 acres | **Beds/Baths:** 3 bd / 2 ba | 2500 sqft | **Score:** 65/100
 - **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/1857-Tugalo-Village-Rd_Clarkesville_GA_30523_M57910-38847) | [Zillow](https://www.zillow.com/homedetails/1857-Tugalo-Village-Rd-Clarkesville-GA-30523/89944830_zpid/) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.706628,-83.382123)
 - **Barn/Workshop match:** "...PRIVATE ACRES, MOODY BRANCH & AN IMPRESSIVE OVERSIZED BARN/WORKSHOP! Escape to your own private North Georgia ret..."
 
 ### 821 Everett Springs Rd, Calhoun, GA 30701 [10+ Acres | Barn / Workshop]
-- **Price:** $449,900 *(DOWN $25,000)* | **Land:** 14.91 acres | **Beds/Baths:** 6 bd / 4 ba | 2450 sqft | **Score:** 65/100
+- **Price:** $449,900 | **Land:** 14.91 acres | **Beds/Baths:** 6 bd / 4 ba | 2450 sqft | **Score:** 65/100
 - **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/821-Everett-Springs-Rd_Calhoun_GA_30701_M94972-41226) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.458995,-85.117633)
 - **Barn/Workshop match:** "...eatures: Lighting; Private Entrance; Other Structures: Barn(s), Guest House, Outbuilding, Second Residence, Shed(s..."
 
@@ -79,17 +72,17 @@
 - **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/1287-Shope-Lake-Rd-SE_Rydal_GA_30171_M92677-18674) | [Zillow](https://www.zillow.com/homedetails/1287-Shope-Lake-Rd-SE-Rydal-GA-30171/91055972_zpid/) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.418858,-84.835426)
 - **Barn/Workshop match:** "...tside is turn-key for horses or livestock--featuring a barn with 4 horse stalls, fenced pastures, a detached build..."
 
-### 1436 Johnson Mill Rd, Ellijay, GA 30536 [Fiber Internet | Barn / Workshop]
-- **Price:** $459,900 | **Land:** 8.18 acres | **Beds/Baths:** 2 bd / 1 ba | 830 sqft | **Score:** 65/100
-- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/1436-Johnson-Mill-Rd_Ellijay_GA_30536_M53026-50235) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.625452,-84.423736)
-- **Fiber match:** "...SS | RENOVATED IN 2022 | FURNISHED W/ EXCLUSIONS | ETC FIBER INTERNET | EST. RENTAL POTENTIAL $25K-$52K ANNUALLY! D..."
-- **Barn/Workshop match:** "...den; Private Entrance; Private Yard; Other Structures: Outbuilding; Patio And Porch Features: Covered, Front Porch, Side..."
-
 ### 647 Thomas Bluff Rd NE, Rome, GA 30161 [Internet | Barn / Workshop]
 - **Price:** $549,900 | **Land:** 9.44 acres | **Beds/Baths:** 5 bd / 3 ba | 2217 sqft | **Score:** 45/100
 - **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/647-Thomas-Bluff-Rd-NE_Rome_GA_30161_M61143-21051) | [Zillow](https://www.zillow.com/homedetails/647-Thomas-Bluff-Rd-NE-Rome-GA-30161/76441712_zpid/) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.385738,-85.080122)
 - **Internet match:** "...Bathroom Features: Double Vanity | Interior Features: High Speed Internet; Walk-In Closet(s); Flooring: Luxury Vinyl; Window Fea..."
 - **Barn/Workshop match:** "...411206 | Exterior and Lot Features: Other Structures: Outbuilding, Shed(s), Storage, Workshop; Patio And Porch Features:..."
+
+### 448 Dixie Meadow Ln, Mount Airy, GA 30563 [Internet | Barn / Workshop]
+- **Price:** $674,442 | **Land:** 6.52 acres | **Beds/Baths:** 4 bd / 4 ba | 3018 sqft | **Score:** 45/100
+- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/448-Dixie-Meadow-Ln_Mount-Airy_GA_30563_M67735-32676) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.544224,-83.482403)
+- **Internet match:** "...er; High Ceilings 9 ft Main; High Ceilings 9 ft Upper; High Speed Internet; Vaulted Ceiling(s); Walk-In Closet(s); Flooring: Carp..."
+- **Barn/Workshop match:** "...l offers endless opportunities for future expansion, a workshop, or abundant storage. Step outside onto the expansive..."
 
 ### 1545 Sam Bell Rd, Clarkesville, GA 30523 [Internet | Barn / Workshop]
 - **Price:** $724,900 | **Land:** 6 acres | **Beds/Baths:** 4 bd / 3 ba | 2400 sqft | **Score:** 45/100
@@ -115,8 +108,14 @@
 - **Internet match:** "...ectural Style: Rustic | Utilities: Sewer: Septic Tank; High Speed Internet; Water Source: Well"
 - **Barn/Workshop match:** "...ior and Lot Features: Water Feature; Other Structures: Workshop; Patio And Porch Features: Deck, Screened; Deck: Yes |..."
 
+### 1831 Gene Nix Rd, Cleveland, GA 30528 [Internet | Barn / Workshop]
+- **Price:** $425,000 | **Land:** 5.11 acres | **Beds/Baths:** 4 bd / 3 ba | 2544 sqft | **Score:** 45/100
+- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/1831-Gene-Nix-Rd_Cleveland_GA_30528_M53784-85420) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.559729,-83.829246)
+- **Internet match:** "...perty: Yes; Sewer: Septic Tank; Electricity Available; High Speed Internet; Water Available; Water Source: Public"
+- **Barn/Workshop match:** "...222592 | Exterior and Lot Features: Other Structures: Outbuilding; Patio And Porch Features: Deck; Deck: Yes | Garage an..."
+
 ## Provider & Monthly Quota Status (2026-12)
 - **realty_in_us**: Fetched 200 candidate listings
-- **zillow**: Fetched 82 statewide GA candidate listings across 2 page(s)
-- **Monthly API Calls Used:** Realty in US: 44/450 | Zillow: 4/90
+- **zillow**: Skipped on evening run (morning_only saves Zillow free-tier quota; pass -ForceZillow to run now)
+- **Monthly API Calls Used:** Realty in US: 48/450 | Zillow: 4/90
 
