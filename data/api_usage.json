@@ -1,8 +1,8 @@
 {
-  "last_run": "2026-12-05T08:27:08.1823904-07:00",
-  "month": "2026-12",
   "counts": {
-    "zillow_openwebninja": 5,
-    "realty_in_us": 51
-  }
+    "realty_in_us": 52,
+    "zillow_openwebninja": 5
+  },
+  "last_run": "2026-12-05T15:05:08.3892696-07:00",
+  "month": "2026-12"
 }
