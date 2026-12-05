@@ -1,23 +1,16 @@
 # North Georgia Property Scout Report
 
-**Run:** 2026-12-04 15:15 | **Region:** North of Cumming, GA (lat >= 34.21)
+**Run:** 2026-12-05 01:42 | **Region:** North of Cumming, GA (lat >= 34.21)
 **Criteria:** $420,000 - $725,000 | 5+ acres (ideal 10+) | 2+ beds | Bonuses: Fiber Internet, Internet, Barn/Workshop
 
 ## Summary
-- **Active matches:** 41
-- **Brand-new this run:** 1
+- **Active matches:** 38
+- **Brand-new this run:** 0
 - **Price drops:** 0
-- **With 10+ acres:** 10
+- **With 10+ acres:** 8
 - **Mentioning Fiber Internet:** 0
-- **Mentioning Internet (incl. Fiber):** 12
-- **Mentioning Barn / Workshop:** 31
-
-## New Listings This Run (1)
-
-### 5215 Mount Vernon Rd, Gainesville, GA 30506 [Barn / Workshop]
-- **Price:** $449,900 | **Land:** 8.17 acres | **Beds/Baths:** 3 bd / 2 ba | 1395 sqft | **Score:** 30/100
-- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/5215-Mount-Vernon-Rd_Gainesville_GA_30506_M69751-75205) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.440796,-83.858425)
-- **Barn/Workshop match:** "...355885 | Exterior and Lot Features: Other Structures: Outbuilding, Shed(s) | Garage and Parking: Parking Total: 6 | Home..."
+- **Mentioning Internet (incl. Fiber):** 11
+- **Mentioning Barn / Workshop:** 30
 
 ## Top Scored Active Matches
 
@@ -45,11 +38,6 @@
 - **Price:** $449,900 | **Land:** 14.91 acres | **Beds/Baths:** 6 bd / 4 ba | 2450 sqft | **Score:** 65/100
 - **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/821-Everett-Springs-Rd_Calhoun_GA_30701_M94972-41226) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.458995,-85.117633)
 - **Barn/Workshop match:** "...eatures: Lighting; Private Entrance; Other Structures: Barn(s), Guest House, Outbuilding, Second Residence, Shed(s..."
-
-### 14155 Highway 106, Carnesville, GA 30521 [10+ Acres | Barn / Workshop]
-- **Price:** $628,000 | **Land:** 12.38 acres | **Beds/Baths:** 3 bd / 2 ba | 1152 sqft | **Score:** 65/100
-- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/14155-Highway-106_Carnesville_GA_30521_M96453-32545) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.426813,-83.244606)
-- **Barn/Workshop match:** "...ed by the abundance of Mother Nature. A spacious 40x60 pole barn, chicken coop, & multiple water spigots thoughtfully p..."
 
 ### 1055 Wolfpen Trl, Ellijay, GA 30536 [10+ Acres | Barn / Workshop]
 - **Price:** $523,000 | **Land:** 10.92 acres | **Beds/Baths:** 3 bd / 3 ba | 2160 sqft | **Score:** 65/100
@@ -103,8 +91,12 @@
 - **Internet match:** "...perty: Yes; Sewer: Septic Tank; Electricity Available; High Speed Internet; Water Available; Water Source: Public"
 - **Barn/Workshop match:** "...222592 | Exterior and Lot Features: Other Structures: Outbuilding; Patio And Porch Features: Deck; Deck: Yes | Garage an..."
 
+### 975 Harry Pauls Rd, Danielsville, GA 30633 [10+ Acres]
+- **Price:** $575,000 | **Land:** 10 acres | **Beds/Baths:** 4 bd / 3 ba | 3215 sqft | **Score:** 35/100
+- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/975-Harry-Pauls-Rd_Danielsville_GA_30633_M64994-50473) | [Zillow](https://www.zillow.com/homedetails/975-Harry-Pauls-Rd-Danielsville-GA-30633/230144079_zpid/) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.244204,-83.229862)
+
 ## Provider & Monthly Quota Status (2026-12)
 - **realty_in_us**: Fetched 200 candidate listings
-- **zillow**: Skipped on evening run (morning_only saves Zillow free-tier quota; pass -ForceZillow to run now)
-- **Monthly API Calls Used:** Realty in US: 50/450 | Zillow: 4/90
+- **zillow**: Fetched 0 statewide GA candidate listings across 1 page(s)
+- **Monthly API Calls Used:** Realty in US: 51/450 | Zillow: 5/90
 
