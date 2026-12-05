@@ -1,4 +1,5 @@
 .env
+_site/
 data/demo_*
 reports/demo_*
 reports/history/
