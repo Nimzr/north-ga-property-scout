@@ -1,6 +1,6 @@
 # North Georgia Property Scout Report
 
-**Run:** 2026-12-05 01:42 | **Region:** North of Cumming, GA (lat >= 34.21)
+**Run:** 2026-12-05 08:27 | **Region:** North of Cumming, GA (lat >= 34.21)
 **Criteria:** $420,000 - $725,000 | 5+ acres (ideal 10+) | 2+ beds | Bonuses: Fiber Internet, Internet, Barn/Workshop
 
 ## Summary
@@ -96,7 +96,7 @@
 - **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/975-Harry-Pauls-Rd_Danielsville_GA_30633_M64994-50473) | [Zillow](https://www.zillow.com/homedetails/975-Harry-Pauls-Rd-Danielsville-GA-30633/230144079_zpid/) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.244204,-83.229862)
 
 ## Provider & Monthly Quota Status (2026-12)
-- **realty_in_us**: Fetched 200 candidate listings
-- **zillow**: Fetched 0 statewide GA candidate listings across 1 page(s)
+- **realty_in_us**: Reprocessed locally from cache (0 API calls)
+- **zillow**: Reprocessed locally from cache (0 API calls)
 - **Monthly API Calls Used:** Realty in US: 51/450 | Zillow: 5/90
 
