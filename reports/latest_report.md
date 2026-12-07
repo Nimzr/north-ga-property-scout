@@ -1,16 +1,23 @@
 # North Georgia Property Scout Report
 
-**Run:** 2026-12-06 15:09 | **Region:** North of Cumming, GA (lat >= 34.21)
+**Run:** 2026-12-07 02:20 | **Region:** North of Cumming, GA (lat >= 34.21)
 **Criteria:** $420,000 - $725,000 | 5+ acres (ideal 10+) | 2+ beds | Bonuses: Fiber Internet, Internet, Barn/Workshop
 
 ## Summary
 - **Active matches:** 38
 - **Brand-new this run:** 0
-- **Price drops:** 0
+- **Price drops:** 1
 - **With 10+ acres:** 8
 - **Mentioning Fiber Internet:** 0
 - **Mentioning Internet (incl. Fiber):** 11
 - **Mentioning Barn / Workshop:** 30
+
+## Price Drops (1)
+
+### 297 Nelms Rd, Cleveland, GA 30528 [Internet]
+- **Price:** $715,000 *(DOWN $10,000)* | **Land:** 6.42 acres | **Beds/Baths:** 3 bd / 5 ba | 2938 sqft | **Score:** 15/100
+- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/297-Nelms-Rd_Cleveland_GA_30528_M58336-14376) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.593151,-83.65279)
+- **Internet match:** "...perty: Yes; Sewer: Septic Tank; Electricity Available; High Speed Internet; Phone Available; Propane; Underground Utilities; Wate..."
 
 ## Top Scored Active Matches
 
@@ -97,6 +104,6 @@
 
 ## Provider & Monthly Quota Status (2026-12)
 - **realty_in_us**: Fetched 200 candidate listings
-- **zillow**: Skipped on evening run (morning_only saves Zillow free-tier quota; pass -ForceZillow to run now)
-- **Monthly API Calls Used:** Realty in US: 54/450 | Zillow: 6/90
+- **zillow**: Fetched 0 statewide GA candidate listings across 1 page(s)
+- **Monthly API Calls Used:** Realty in US: 55/450 | Zillow: 7/90
 
