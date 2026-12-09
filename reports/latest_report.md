@@ -1,16 +1,23 @@
 # North Georgia Property Scout Report
 
-**Run:** 2026-12-08 04:34 | **Region:** North of Cumming, GA (lat >= 34.21)
+**Run:** 2026-12-08 18:04 | **Region:** North of Cumming, GA (lat >= 34.21)
 **Criteria:** $420,000 - $725,000 | 5+ acres (ideal 10+) | 2+ beds | Bonuses: Fiber Internet, Internet, Barn/Workshop
 
 ## Summary
-- **Active matches:** 36
-- **Brand-new this run:** 0
+- **Active matches:** 37
+- **Brand-new this run:** 1
 - **Price drops:** 0
 - **With 10+ acres:** 7
 - **Mentioning Fiber Internet:** 0
-- **Mentioning Internet (incl. Fiber):** 11
+- **Mentioning Internet (incl. Fiber):** 12
 - **Mentioning Barn / Workshop:** 29
+
+## New Listings This Run (1)
+
+### 2081 Gallatin Rd, Young Harris, GA 30582 [Internet]
+- **Price:** $491,000 | **Land:** 5.98 acres | **Beds/Baths:** 2 bd / 2 ba | 1497 sqft | **Score:** 15/100
+- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/2081-Gallatin-Rd_Young-Harris_GA_30582_M61760-33940) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.975167,-83.911036)
+- **Internet match:** "...c, Ranch, Traditional | Utilities: Sewer: Septic Tank; High Speed Internet; Water Source: Public"
 
 ## Top Scored Active Matches
 
@@ -97,6 +104,6 @@
 
 ## Provider & Monthly Quota Status (2026-12)
 - **realty_in_us**: Fetched 200 candidate listings
-- **zillow**: Fetched 0 statewide GA candidate listings across 1 page(s)
-- **Monthly API Calls Used:** Realty in US: 57/450 | Zillow: 8/90
+- **zillow**: Skipped on evening run (morning_only saves Zillow free-tier quota; pass -ForceZillow to run now)
+- **Monthly API Calls Used:** Realty in US: 59/450 | Zillow: 8/90
 
