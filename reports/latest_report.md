@@ -1,24 +1,27 @@
 # North Georgia Property Scout Report
 
-**Run:** 2026-12-09 05:15 | **Region:** North of Cumming, GA (lat >= 34.21)
+**Run:** 2026-12-09 22:21 | **Region:** North of Cumming, GA (lat >= 34.21)
 **Criteria:** $420,000 - $725,000 | 5+ acres (ideal 10+) | 2+ beds | Bonuses: Fiber Internet, Internet, Barn/Workshop
 
 ## Summary
-- **Active matches:** 35
-- **Brand-new this run:** 1
+- **Active matches:** 37
+- **Brand-new this run:** 2
 - **Price drops:** 0
 - **With 10+ acres:** 7
 - **Mentioning Fiber Internet:** 0
-- **Mentioning Internet (incl. Fiber):** 12
+- **Mentioning Internet (incl. Fiber):** 13
 - **Mentioning Barn / Workshop:** 30
 
-## New Listings This Run (1)
+## New Listings This Run (2)
 
-### 4196 Mud Creek Rd, Cornelia, GA 30531 [Internet | Barn / Workshop]
-- **Price:** $469,900 | **Land:** 6 acres | **Beds/Baths:** 4 bd / 2 ba | 3080 sqft | **Score:** 45/100
-- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/4196-Mud-Creek-Rd_Cornelia_GA_30531_M50736-57378) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.506126,-83.594061)
-- **Internet match:** "...| Utilities: Electric: 220 Volts; Sewer: Septic Tank; High Speed Internet; Water Available; Water Source: Public"
-- **Barn/Workshop match:** "...trance and under an unfinished basement! Perfect for a workshop or additional expansion. Large Primary Retreat on main..."
+### 124 S Stewart Ln, Rising Fawn, GA 30738 [Internet]
+- **Price:** $569,000 | **Land:** 7.17 acres | **Beds/Baths:** 3 bd / 3 ba | 2434 sqft | **Score:** 15/100
+- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/124-S-Stewart-Ln_Rising-Fawn_GA_30738_M50854-45492) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.847866,-85.452397)
+- **Internet match:** "...Beamed Ceilings; Cathedral Ceiling(s); Double Vanity; High Speed Internet; Sauna; Walk-In Closet(s); Flooring: Hardwood, Tile; W..."
+
+### 3270 Lake Kathy Rd, Tunnel Hill, GA 30755
+- **Price:** $525,000 | **Land:** 5 acres | **Beds/Baths:** 3 bd / 3 ba | 2100 sqft | **Score:** 0/100
+- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/3270-Lake-Kathy-Rd_Tunnel-Hill_GA_30755_M97171-95511) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.880493,-85.004517)
 
 ## Top Scored Active Matches
 
@@ -106,6 +109,6 @@
 
 ## Provider & Monthly Quota Status (2026-12)
 - **realty_in_us**: Fetched 200 candidate listings
-- **zillow**: Fetched 0 statewide GA candidate listings across 1 page(s)
-- **Monthly API Calls Used:** Realty in US: 61/450 | Zillow: 9/90
+- **zillow**: Skipped on evening run (morning_only saves Zillow free-tier quota; pass -ForceZillow to run now)
+- **Monthly API Calls Used:** Realty in US: 64/450 | Zillow: 9/90
 
