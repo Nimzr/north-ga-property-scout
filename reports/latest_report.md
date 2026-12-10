@@ -1,29 +1,40 @@
 # North Georgia Property Scout Report
 
-**Run:** 2026-12-09 22:21 | **Region:** North of Cumming, GA (lat >= 34.21)
+**Run:** 2026-12-10 07:59 | **Region:** North of Cumming, GA (lat >= 34.21)
 **Criteria:** $420,000 - $725,000 | 5+ acres (ideal 10+) | 2+ beds | Bonuses: Fiber Internet, Internet, Barn/Workshop
 
 ## Summary
-- **Active matches:** 37
-- **Brand-new this run:** 2
+- **Active matches:** 38
+- **Brand-new this run:** 3
 - **Price drops:** 0
-- **With 10+ acres:** 7
+- **With 10+ acres:** 8
 - **Mentioning Fiber Internet:** 0
-- **Mentioning Internet (incl. Fiber):** 13
-- **Mentioning Barn / Workshop:** 30
+- **Mentioning Internet (incl. Fiber):** 12
+- **Mentioning Barn / Workshop:** 31
 
-## New Listings This Run (2)
+## New Listings This Run (3)
 
-### 124 S Stewart Ln, Rising Fawn, GA 30738 [Internet]
-- **Price:** $569,000 | **Land:** 7.17 acres | **Beds/Baths:** 3 bd / 3 ba | 2434 sqft | **Score:** 15/100
-- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/124-S-Stewart-Ln_Rising-Fawn_GA_30738_M50854-45492) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.847866,-85.452397)
-- **Internet match:** "...Beamed Ceilings; Cathedral Ceiling(s); Double Vanity; High Speed Internet; Sauna; Walk-In Closet(s); Flooring: Hardwood, Tile; W..."
+### 1252 Old Gum Log Rd, Blairsville, GA 30512 (Union County County) [10+ Acres | Barn / Workshop]
+- **Price:** $448,600 | **Land:** 433 acres | **Beds/Baths:** 4 bd / 3 ba | 1855 sqft | **Score:** 65/100
+- **Links:** [Zillow](https://www.zillow.com/homedetails/1252-Old-Gum-Log-Rd-Blairsville-GA-30512/105428706_zpid/) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.85487,-83.97135)
+- **Barn/Workshop match:** "...Year-Round Creek | Cross-Fenced Pastures | Five-Stall Barn with Loft | Multigenerational & Rental Potential | Ass..."
 
-### 3270 Lake Kathy Rd, Tunnel Hill, GA 30755
+### 408 E Coker Rd, Homer, GA 30547 [Internet | Barn / Workshop]
+- **Price:** $550,000 | **Land:** 7.15 acres | **Beds/Baths:** 2 bd / 3 ba | 1950 sqft | **Score:** 45/100
+- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/408-E-Coker-Rd_Homer_GA_30547_M50428-56388) | [Zillow](https://www.zillow.com/homedetails/408-E-Coker-Rd-Homer-GA-30547/230949189_zpid/) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.348097,-83.415128)
+- **Internet match:** "...perty: Yes; Sewer: Septic Tank; Electricity Available; High Speed Internet; Propane; Water Available; Water Source: Public | Acce..."
+- **Barn/Workshop match:** "...den; Fencing: Back Yard, Front Yard; Other Structures: Outbuilding; Patio And Porch Features: Patio, Porch; Patio: Yes; P..."
+
+### 0 Lake Kathy Rd, Tunnel Hill, GA 30755 (Whitfield County County)
 - **Price:** $525,000 | **Land:** 5 acres | **Beds/Baths:** 3 bd / 3 ba | 2100 sqft | **Score:** 0/100
-- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/3270-Lake-Kathy-Rd_Tunnel-Hill_GA_30755_M97171-95511) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.880493,-85.004517)
+- **Links:** [Zillow](https://www.zillow.com/homedetails/0-Lake-Kathy-Rd-Tunnel-Hill-GA-30755/447544443_zpid/) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.88046,-85.00694)
 
 ## Top Scored Active Matches
+
+### 1252 Old Gum Log Rd, Blairsville, GA 30512 (Union County County) [10+ Acres | Barn / Workshop]
+- **Price:** $448,600 | **Land:** 433 acres | **Beds/Baths:** 4 bd / 3 ba | 1855 sqft | **Score:** 65/100
+- **Links:** [Zillow](https://www.zillow.com/homedetails/1252-Old-Gum-Log-Rd-Blairsville-GA-30512/105428706_zpid/) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.85487,-83.97135)
+- **Barn/Workshop match:** "...Year-Round Creek | Cross-Fenced Pastures | Five-Stall Barn with Loft | Multigenerational & Rental Potential | Ass..."
 
 ### 2394 N Broad River Rd, Eastanollee, GA 30538 [10+ Acres | Barn / Workshop]
 - **Price:** $499,000 | **Land:** 39.14 acres | **Beds/Baths:** 3 bd / 3 ba | 3052 sqft | **Score:** 65/100
@@ -61,6 +72,12 @@
 - **Internet match:** "...Bathroom Features: Double Vanity | Interior Features: High Speed Internet; Walk-In Closet(s); Flooring: Luxury Vinyl; Window Fea..."
 - **Barn/Workshop match:** "...411206 | Exterior and Lot Features: Other Structures: Outbuilding, Shed(s), Storage, Workshop; Patio And Porch Features:..."
 
+### 408 E Coker Rd, Homer, GA 30547 [Internet | Barn / Workshop]
+- **Price:** $550,000 | **Land:** 7.15 acres | **Beds/Baths:** 2 bd / 3 ba | 1950 sqft | **Score:** 45/100
+- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/408-E-Coker-Rd_Homer_GA_30547_M50428-56388) | [Zillow](https://www.zillow.com/homedetails/408-E-Coker-Rd-Homer-GA-30547/230949189_zpid/) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.348097,-83.415128)
+- **Internet match:** "...perty: Yes; Sewer: Septic Tank; Electricity Available; High Speed Internet; Propane; Water Available; Water Source: Public | Acce..."
+- **Barn/Workshop match:** "...den; Fencing: Back Yard, Front Yard; Other Structures: Outbuilding; Patio And Porch Features: Patio, Porch; Patio: Yes; P..."
+
 ### 448 Dixie Meadow Ln, Mount Airy, GA 30563 [Internet | Barn / Workshop]
 - **Price:** $674,442 | **Land:** 6.52 acres | **Beds/Baths:** 4 bd / 4 ba | 3018 sqft | **Score:** 45/100
 - **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/448-Dixie-Meadow-Ln_Mount-Airy_GA_30563_M67735-32676) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.544224,-83.482403)
@@ -69,7 +86,7 @@
 
 ### 4196 Mud Creek Rd, Cornelia, GA 30531 [Internet | Barn / Workshop]
 - **Price:** $469,900 | **Land:** 6 acres | **Beds/Baths:** 4 bd / 2 ba | 3080 sqft | **Score:** 45/100
-- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/4196-Mud-Creek-Rd_Cornelia_GA_30531_M50736-57378) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.506126,-83.594061)
+- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/4196-Mud-Creek-Rd_Cornelia_GA_30531_M50736-57378) | [Zillow](https://www.zillow.com/homedetails/4196-Mud-Creek-Rd-Cornelia-GA-30531/89880382_zpid/) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.506126,-83.594061)
 - **Internet match:** "...| Utilities: Electric: 220 Volts; Sewer: Septic Tank; High Speed Internet; Water Available; Water Source: Public"
 - **Barn/Workshop match:** "...trance and under an unfinished basement! Perfect for a workshop or additional expansion. Large Primary Retreat on main..."
 
@@ -97,18 +114,8 @@
 - **Internet match:** "...ectural Style: Rustic | Utilities: Sewer: Septic Tank; High Speed Internet; Water Source: Well"
 - **Barn/Workshop match:** "...ior and Lot Features: Water Feature; Other Structures: Workshop; Patio And Porch Features: Deck, Screened; Deck: Yes |..."
 
-### 1831 Gene Nix Rd, Cleveland, GA 30528 [Internet | Barn / Workshop]
-- **Price:** $425,000 | **Land:** 5.11 acres | **Beds/Baths:** 4 bd / 3 ba | 2544 sqft | **Score:** 45/100
-- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/1831-Gene-Nix-Rd_Cleveland_GA_30528_M53784-85420) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.559729,-83.829246)
-- **Internet match:** "...perty: Yes; Sewer: Septic Tank; Electricity Available; High Speed Internet; Water Available; Water Source: Public"
-- **Barn/Workshop match:** "...222592 | Exterior and Lot Features: Other Structures: Outbuilding; Patio And Porch Features: Deck; Deck: Yes | Garage an..."
-
-### 975 Harry Pauls Rd, Danielsville, GA 30633 [10+ Acres]
-- **Price:** $575,000 | **Land:** 10 acres | **Beds/Baths:** 4 bd / 3 ba | 3215 sqft | **Score:** 35/100
-- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/975-Harry-Pauls-Rd_Danielsville_GA_30633_M64994-50473) | [Zillow](https://www.zillow.com/homedetails/975-Harry-Pauls-Rd-Danielsville-GA-30633/230144079_zpid/) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.244204,-83.229862)
-
 ## Provider & Monthly Quota Status (2026-12)
 - **realty_in_us**: Fetched 200 candidate listings
-- **zillow**: Skipped on evening run (morning_only saves Zillow free-tier quota; pass -ForceZillow to run now)
-- **Monthly API Calls Used:** Realty in US: 64/450 | Zillow: 9/90
+- **zillow**: Fetched 41 statewide GA candidate listings across 2 page(s)
+- **Monthly API Calls Used:** Realty in US: 66/450 | Zillow: 13/90
 

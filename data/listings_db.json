@@ -1,5 +1,62 @@
 [
   {
+    "key": "1252 old gum log rd|blairsville|30512",
+    "street": "1252 Old Gum Log Rd",
+    "city": "Blairsville",
+    "state": "GA",
+    "zip": "30512",
+    "county": "Union County",
+    "lat": 34.85487,
+    "lon": -83.97135,
+    "price": 448600.0,
+    "prev_price": null,
+    "price_drop": 0,
+    "price_history": [
+      {
+        "date": "2026-12-10",
+        "price": 448600.0
+      }
+    ],
+    "beds": 4,
+    "baths": 3,
+    "sqft": 1855,
+    "acres": 433.0,
+    "property_type": "single_family",
+    "year_built": 1981,
+    "list_date": "",
+    "photo_url": "https://photos.zillowstatic.com/fp/0059a46a8fefb6dc5cfcd3f9345c9b7f-p_e.jpg",
+    "sources": [
+      "zillow"
+    ],
+    "source_ids": {
+      "zillow": "105428706"
+    },
+    "urls": {
+      "zillow": "https://www.zillow.com/homedetails/1252-Old-Gum-Log-Rd-Blairsville-GA-30512/105428706_zpid/"
+    },
+    "tags": [],
+    "description": "Established North Georgia Homestead | 4.35 UNRESTRICTED Acres | 4 BR / 3 BA Main Home | Finished Detached Studio with Full Bath | Unfinished Guest Cottage | RV Hookup | Year-Round Creek | Cross-Fenced Pastures | Five-Stall Barn with Loft | Multigenerational & Rental Potential | Assumable 6.75% Mortgage\n\nSome properties are purchased for their granite countertops. Others are purchased for what they allow you to do. This North Georgia homestead offers both.\n\nSituated on 4.35 unrestricted acres in Blairsville, this property combines the comforts of a spacious four-bedroom, three-bath residence with the infrastructure of an established working homestead. Years of thoughtful improvements have created a property capable of supporting livestock, gardening, multigenerational living, remote work, and a more self-sufficient lifestyle.\n\nThe main residence features two primary suites, a well-appointed kitchen with granite countertops and generous cabinetry, a living room with a wood-burning fireplace, separate den and dining areas, a covered front porch, and a spacious rear deck. The main primary suite features a large soaking/jetted tub and separate tiled shower.\n\nBeyond the main residence, two detached structures offer exceptional flexibility. The finished studio features a full bathroom and is ideal for a private office, creative workspace, or potential guest accommodations. A separate unfinished blue cottage is already stubbed for a one-bedroom, one-bath apartment and has an adjacent RV electrical hookup. These additional spaces offer exciting possibilities for in-law accommodations, independent space for older teenagers or adult children, multigenerational living, or supplemental rental income, subject to any applicable permitting requirements.\n\nThe agricultural infrastructure sets this property apart. Improvements include a five-stall barn with a dedicated feed room and spacious loft, cross-fenced pastures, a three-stall covered paddock, established garden areas, and a creek. The property has historically supported horses, goats, sheep, poultry, and extensive gardening.  A playground and level pool pad provide additional outdoor recreational opportunities.  Current owners homesteaded on this farm and raised their own chickens, turkeys, milk goats, lamb, and vegetables (plus horses for fun).  There is no livestock currently on the land; photos  of such are illustrative of past homesteading activities. \n\nApproximately ten minutes from Union General Hospital, the property offers convenient access to Blairsville's medical facilities, shopping, and everyday amenities while retaining the advantages of rural living.\n\nSelect homesteading equipment is included, with additional farm equipment and household furnishings available by negotiation.\n\nWhether you are looking to establish a hobby farm, grow your own food, accommodate an extended household, work remotely, or simply enjoy greater freedom over how you use your property, this is an opportunity to purchase an established homestead rather than spend years building one from scratch.\n\nProfessionally appraised at $550,000 in March 2024. Now offered at $448,600.\n\nQualified buyers may assume the existing mortgage of approximately $250,000 at a 6.75% interest rate, subject to lender approval.\n\nOffered for sale by owner. Private showings by appointment.",
+    "features_text": "15 hours ago exteriorFeatures: Wood | parkingFeatures: Garage - Attached",
+    "details_fetched": true,
+    "first_seen": "2026-12-10T07:59:01.6233619-07:00",
+    "last_seen": "2026-12-10T07:59:01.6233619-07:00",
+    "missed_runs": 0,
+    "status": "active",
+    "is_new": true,
+    "score": 65,
+    "bonuses": [
+      "10+ Acres",
+      "Barn / Workshop"
+    ],
+    "has_ideal_acres": true,
+    "has_fiber": false,
+    "has_internet": false,
+    "has_barn": true,
+    "bonus_snippets": {
+      "barn": "...Year-Round Creek | Cross-Fenced Pastures | Five-Stall Barn with Loft | Multigenerational & Rental Potential | Ass..."
+    }
+  },
+  {
     "key": "2394 n broad river rd|eastanollee|30538",
     "street": "2394 N Broad River Rd",
     "city": "Eastanollee",
@@ -39,7 +96,7 @@
     "features_text": "Bedrooms: Bedrooms: 3; Bedrooms On Main Level: 1; Bedrooms On Lower Level: 2 | Bathrooms: Total Bathrooms: 2.5; Full Bathrooms: 2; 1/2 Bathrooms: 1; Bathrooms On Main Level: 1; Full Bathrooms On Lower Level: 1 | Interior Features: Master On Main Level; Flooring: Hardwood, Tile, Vinyl | Appliances: Dishwasher; Range; Laundry Features: In Basement, Mud Room, Upper Level | Heating and Cooling: Cooling Features: Central Air, Electric; Fireplace Features: Basement, Living Room, Wood Burning Stove; Heating Features: Central, Electric; Heating: Yes; Number of Fireplaces: 2 | Kitchen and Dining: Dining Room Features: Dining Rm/Living Rm Combo | Other Rooms: Basement Description: Finished | Waterfront and Water Access: Water Body Name: Bear Creek; Stream; Creek | Land Info: Land Lease: No; Lot Description: Level, Pasture, Private; Lot Size Acres: 39.14; Lot Size Source: Public Records; Vegetation: Partially Wooded; Lot Size Square Feet: 1704938 | Exterior and Lot Features: Other Structures: Barn(s), Shed(s), Workshop; Patio And Porch Features: Porch, Screened; Porch: Yes | Garage and Parking: Parking Features: Garage, Storage, Detached | Homeowners Association: Association: No; Calculated Total Monthly Association Fees: 0 | School Information: Elementary School: Eastanollee; High School: Stephens; Middle School: Stephens | Other Property Info: Annual Tax Amount: 5598; Source Listing Status: Active; County: Stephens; Directions: Refer to GPS; Tax Year: 25; Source Property Type: Residential; Parcel Number: 035 039; Property Subtype: Single Family Residence | Building and Construction: Total Square Feet Living: 3052; Year Built: 1997; Above Grade Finished Area: 1532; Above Grade Finished Area Units: Square Feet; BelowGradeFinishedArea: 1520; Below Grade Sqft Area Units: Square Feet; Building Area Total: 3052; Building Area Units: Square Feet; Construction Materials: Vinyl Siding; Levels: Two; Living Area Source: Public Records; Living Area Units: Square Feet; Property Age: 29; Property Condition: Resale; Roof: Metal; Levels or Stories: Two; Total Above Grade Sqft Area: 1532; Total Below Grade Area: 1520; Year Built Details: Resale; Architectural Style: Traditional | Utilities: Electric On Property: Yes; Sewer: Septic Tank; Electricity Available; Phone Available; Sewer Available; Water Available; Water Source: Public",
     "details_fetched": true,
     "first_seen": "2026-12-01T19:58:48.2977496-07:00",
-    "last_seen": "2026-12-09T22:21:42.3533124-07:00",
+    "last_seen": "2026-12-10T07:59:01.6233619-07:00",
     "missed_runs": 0,
     "status": "active",
     "is_new": false,
@@ -99,7 +156,7 @@
     "features_text": "Bedrooms: Bedrooms: 3; Bedrooms On Main Level: 2; Bedrooms On Upper Level: 1; Bedroom 1 Features: Master on Main | Other Rooms: Total Rooms: 1; Bonus Room | Bathrooms: Total Bathrooms: 2; Full Bathrooms: 2; Full Bathrooms On Main Level: 2 | Appliances: Dishwasher; Dryer; Electric Range; Electric Water Heater; Refrigerator; Washer; Laundry Features: Laundry Room | Heating and Cooling: Cooling Features: Central Air, Electric; Heating Features: Central, Electric; Heating: Yes | Kitchen and Dining: Dining Room Features: Separate Dining Room; Kitchen Features: Cabinets White,Country Kitchen | Interior Features: Flooring: Laminate; Window Features: Insulated Windows | Exterior and Lot Features: Private Yard; Rain Gutters; Fencing: Fenced; Other Structures: Barn(s), Outbuilding, Storage, Workshop; Patio And Porch Features: Deck, Front Porch; Road Frontage Type: County Road; Road Surface Type: Asphalt; Porch: Yes; Deck: Yes | Land Info: Additional Parcels: No; Land Lease: No; Lot Description: Front Yard, Wooded; Lot Size Acres: 19.75; Lot Size Dimensions: x; Lot Size Source: Public Records; Lot Size Square Feet: 860310 | Garage and Parking: Carport Spaces: 2; Garage Spaces: 3; Parking Features: Carport, Driveway, Garage; Parking Total: 9 | Home Features: View: Mountain(s), Rural, Trees/Woods | Homeowners Association: Association: No; Calculated Total Monthly Association Fees: 0 | School Information: Elementary School: Menlo; High School: Chattooga; Middle School: Chattooga - Other | Amenities and Community Features: Horse Amenities: Pasture | Other Property Info: Annual Tax Amount: 1817; Source Listing Status: Active; County: Chattooga - GA; Directions: GPS; Tax Year: 2025; Source Property Type: Residential; Home Warranty: Yes; Parcel Number: 0055A00000054000; Postal City: Trion; Postal Code Plus 4: 5537; Property Subtype: Single Family Residence | Building and Construction: Total Square Feet Living: 2132; Year Built: 1950; Building Area Source: Public Records; Building Area Total: 2132; Common Walls: No Common Walls; Levels: Two; Property Age: 76; Property Attached: No; Property Condition: Updated/Remodeled; Levels or Stories: Two; Year Built Details: Updated/Remodeled; Architectural Style: Farmhouse | Utilities: Electric: 220 Volts; Electric On Property: Yes; Sewer: Septic Tank; Electricity Available; Water Source: Public",
     "details_fetched": true,
     "first_seen": "2026-12-01T19:58:48.2977496-07:00",
-    "last_seen": "2026-12-09T22:21:42.3533124-07:00",
+    "last_seen": "2026-12-10T07:59:01.6233619-07:00",
     "missed_runs": 0,
     "status": "active",
     "is_new": false,
@@ -159,7 +216,7 @@
     "features_text": "Appliances: Dishwasher; Electric Water Heater; Laundry Features: Common Area, Laundry Room | Bedrooms: Bedrooms: 3; Bedrooms On Main Level: 3; Bedroom 1 Features: Master on Main | Interior Features: His and Hers Closets; Walk-In Closet(s); Flooring: Laminate | Other Rooms: Total Rooms: 1; Laundry; Workshop; Basement Description: Exterior Entry | Bathrooms: Total Bathrooms: 2; Full Bathrooms: 2; Full Bathrooms On Main Level: 2; Primary Bathroom Features: Separate His/Hers | Heating and Cooling: Cooling Features: Central Air; Fireplace Features: Wood Burning Stove; Heating Features: Central; Heating: Yes; Number of Fireplaces: 1 | Kitchen and Dining: Dining Room Features: Open Concept; Kitchen Features: Cabinets Other,Solid Surface Counters | Exterior and Lot Features: Private Yard; Fencing: Back Yard, Chain Link; Other Structures: Barn(s), Workshop; Patio And Porch Features: Deck; Road Frontage Type: County Road; Road Surface Type: Asphalt; Deck: Yes | Land Info: Additional Parcels: No; Land Lease: No; Lot Description: Back Yard, Borders US/State Park, Creek On Lot, Front Yard, Private; Lot Size Acres: 15.98; Lot Size Source: Assessor; Lot Size Square Feet: 696089 | Garage and Parking: Attached Garage: Yes; Garage Spaces: 2; Parking Features: Attached, Garage; Parking Total: 2 | Waterfront and Water Access: Creek | Home Features: View: Mountain(s), Rural, Trees/Woods | Homeowners Association: Association: No; Calculated Total Monthly Association Fees: 0 | School Information: Elementary School: Woodville; High School: Habersham Central; Middle School: North Habersham | Other Property Info: Annual Tax Amount: 6978; Source Listing Status: Active; County: Habersham - GA; Directions: I-985 N Take US-23 N to Tallulah Gorge Scenic Loop in Tallulah Falls 6. Merge onto I-985 N 7. Continue onto US-23 N Drive to Tugalo Village Rd Turn right onto Tallulah Gorge Scenic Loop Turn left onto Tugalo Village Rd 1857 Tugalo Village Rd Clarkesville, GA 30523; Tax Year: 2024; Ownership: Fee Simple; Source Property Type: Residential; Parcel Number: 151 025; Postal City: Clarkesville; Property Subtype: Single Family Residence | Building and Construction: Total Square Feet Living: 0; Year Built: 2006; Above Grade Finished Area: 2500; Below Grade Unfinished Area: 1250; Building Area Source: Not Available; Common Walls: No Common Walls; Construction Materials: Vinyl Siding; Foundation Details: Block; Levels: One; Property Age: 20; Property Attached: No; Property Condition: Resale; Roof: Composition; Levels or Stories: One; Total Above Grade Sqft Area: 2500; Year Built Details: Resale; Architectural Style: Ranch, Traditional | Utilities: Electric On Property: Yes; Sewer: Septic Tank; Electricity Available; Water Source: Well",
     "details_fetched": true,
     "first_seen": "2026-12-01T19:58:48.2977496-07:00",
-    "last_seen": "2026-12-09T22:21:42.3533124-07:00",
+    "last_seen": "2026-12-10T07:59:01.6233619-07:00",
     "missed_runs": 0,
     "status": "active",
     "is_new": false,
@@ -220,7 +277,7 @@
     "features_text": "Bedrooms: Bedrooms: 6; Bedrooms On Main Level: 6; Bedroom 1 Features: Master on Main | Other Rooms: Total Rooms: 1; Bonus Room | Bathrooms: Total Bathrooms: 4; Full Bathrooms: 4; Full Bathrooms On Main Level: 4; Primary Bathroom Features: Soaking Tub | Heating and Cooling: Cooling Features: Ceiling Fan(s), Central Air; Heating Features: Central; Heating: Yes; Ceiling Fans: Yes | Appliances: Laundry Features: In Hall | Kitchen and Dining: Dining Room Features: Open Concept; Kitchen Features: Breakfast Room,Cabinets Other,Eat-in Kitchen,Pantry | Interior Features: Flooring: Laminate, Luxury Vinyl, Tile, Vinyl; Window Features: Aluminum Frames, Double Pane Windows | Exterior and Lot Features: Lighting; Private Entrance; Other Structures: Barn(s), Guest House, Outbuilding, Second Residence, Shed(s), Storage, Workshop; Patio And Porch Features: Deck, Front Porch; Road Frontage Type: County Road; Road Surface Type: Gravel; Porch: Yes; Deck: Yes | Land Info: Additional Parcels: No; Land Lease: No; Lot Description: Back Yard, Front Yard, Lake On Lot, Level, Pond on Lot, Private; Lot Size Acres: 14.91; Lot Size Source: Builder; Lot Size Square Feet: 649480 | Waterfront and Water Access: Lake Front; Pond; Waterfront | Garage and Parking: Parking Features: Level Driveway, Unassigned; Parking Total: 9 | Home Features: View: Lake, Rural, Trees/Woods; Security Features: Smoke Detector(s) | Homeowners Association: Association: No; Calculated Total Monthly Association Fees: 0 | School Information: Elementary School: Johnson - Floyd; High School: Armuchee; Middle School: Armuchee | Amenities and Community Features: Horse Amenities: Pasture | Other Property Info: Annual Tax Amount: 1636; Source Listing Status: Active; County: Floyd - GA; Directions: GPS will take you directly to the front door; the property is just off Everett Springs Road. When you pull into the gravel driveway, the vacant house is on the right; it is a former mobile home with additions over the years, and the new house is down the driveway on the left. The property lines are marked. Please email or text for more information.; Tax Year: 2024; Source Property Type: Residential; Parcel Number: L06 030; Postal City: Calhoun; Property Subtype: Single Family Residence | Utilities: Electric: 220 Volts; Electric On Property: Yes; Sewer: Septic Tank; Cable Available; Electricity Available; Phone Available; Water Available; Water Source: Public | Building and Construction: Total Square Feet Living: 2450; Year Built: 2025; Above Grade Finished Area: 2450; Building Area Source: Builder; Building Area Total: 2450; Common Walls: No Common Walls; Construction Materials: Cement Siding, Frame, Wood Siding; Foundation Details: Block; Levels: One; Property Age: 1; Property Attached: No; Property Condition: Resale; Roof: Composition, Metal; Levels or Stories: One; Total Above Grade Sqft Area: 2450; Year Built Details: Resale; Architectural Style: Bungalow, Cottage",
     "details_fetched": true,
     "first_seen": "2026-12-01T19:58:48.2977496-07:00",
-    "last_seen": "2026-12-09T22:21:42.3533124-07:00",
+    "last_seen": "2026-12-10T07:59:01.6233619-07:00",
     "missed_runs": 0,
     "status": "active",
     "is_new": false,
@@ -280,7 +337,7 @@
     "features_text": "Bedrooms: Bedrooms: 3 | Interior Features: Furnished; Ceiling Fan(s); Wood; Loft; Interior Amenities: Furnished,Ceiling Fan(s),Wood,Loft; Flooring: Wood, Carpet, Tile; Window Features: Insulated Windows, Screens | Appliances: Refrigerator; Range; Microwave; Dishwasher; Washer; Dryer; EV Charger; Laundry Features: In Basement | Other Rooms: Basement Features: Finished, Full | Bathrooms: Full Bathrooms: 3 | Heating and Cooling: Heating Features: Central, Heat Pump, Electric; Heating: Yes; Number of Fireplaces: 1 | Exterior and Lot Features: Fire Pit; Detached Workshop; Frontage Type: Road; Roads: Gravel | Garage and Parking: Driveway: Gravel; Parking Features: Garage, Detached | Land Info: Lot Size Acres: 10.92; Topography: Gentle Sloping, Rolling Slope, Steep Slope; Lot Size Square Feet: 475675 | Home Features: View: Mountain(s), Seasonal, Long Range, Trees/Woods | Other Property Info: Source Listing Status: Active; County: Gilmer; Source Property Type: Residential; Public Survey Section: 1; Property Subtype: Residential | Building and Construction: Total Square Feet Living: 2160; Year Built: 1999; Building Exterior Type: Wood Siding; Construction Materials: Frame; New Construction: 2025-01-31T17:05:27; Property Age: 27; Roof: Shingle; House Style: Country; Total Below Grade Area: 908; Year Built Details: Resale | Utilities: Sewer: Septic Tank; Water Source: Private",
     "details_fetched": true,
     "first_seen": "2026-12-03T09:58:11.7356527-07:00",
-    "last_seen": "2026-12-09T22:21:42.3533124-07:00",
+    "last_seen": "2026-12-10T07:59:01.6233619-07:00",
     "missed_runs": 0,
     "status": "active",
     "is_new": false,
@@ -340,7 +397,7 @@
     "features_text": "Appliances: Refrigerator; Microwave; Ice Maker; Dishwasher; Laundry Features: Electric Dryer Hookup, Laundry Closet, Main Level, Washer Hookup | Bedrooms: Bedrooms: 2; Primary Bedroom Level: First; Bedroom 1 Level: Second | Interior Features: Beamed Ceilings; Ceiling Fan(s); Pantry; Walk-In Closet(s); Flooring: Luxury Vinyl, Plank | Other Rooms: Total Rooms: 7; Basement Features: Crawl Space; Loft: Yes; Living Room Level: First; Loft Level: Second | Bathrooms: Total Bathrooms: 2; Full Bathrooms: 2; Primary Bathroom Level: First; Bathroom 1 Level: Second | Heating and Cooling: Cooling Features: Central Air; Fireplace Features: Living Room, Wood Burning; Heating Features: Central; Heating: Yes; Number of Fireplaces: 1 | Kitchen and Dining: Kitchen Level: First | Exterior and Lot Features: Private Yard; Rain Gutters; Storage; Fencing: Fenced, Gate, Wire; Other Structures: Barn(s), Storage; Patio And Porch Features: Deck, Porch - Screened, Rear Porch; Road Surface Type: Paved; Porch: Yes; Deck: Yes | Land Info: Back Yard; Front Yard; Gentle Sloping; Pasture; Paved; Private; Rural; Secluded; Lot Size Acres: 10.86; Lot Size Dimensions: See Plat; Lot Size Square Feet: 473062 | Garage and Parking: Carport Spaces: 2; Parking Features: Concrete, Garage, Off Street, Paved | Homeowners Association: Association: No; Calculated Total Monthly Association Fees: 0 | School Information: Elementary School: Fairmount Elementary; High School: Sonoraville High School; Middle School: Red Bud Middle | Other Property Info: Annual Tax Amount: 2391; Source Listing Status: Active; County: Gordon; Directions: - Follow I-75 S to Exit 315 (GA-156 E / Red Bud Rd NE) in Calhoun. - Follow GA-156 E to GA-373 E south toward Rydal. - Continue to Shope Lake Rd SE in Rydal.; Source Property Type: Residential; Home Warranty: Yes; Parcel Number: 080 034; Property Subtype: Single Family Residence | Building and Construction: Total Square Feet Living: 1612; Year Built: 1978; Above Grade Finished Area: 1612; Building Area Total: 1612; Construction Materials: Vinyl Siding; Foundation Details: Block; Levels: Two; Living Area Source: Tax Records; Property Age: 48; Roof: Shingle; Levels or Stories: Two; Structure Type: House; Total Above Grade Sqft Area: 1612; Total Area Sqft: 1612; Architectural Style: A-Frame | Utilities: Sewer: Septic Tank; Cable Available; Electricity Available; Water Available; Water Source: Public",
     "details_fetched": true,
     "first_seen": "2026-12-01T19:58:48.2977496-07:00",
-    "last_seen": "2026-12-09T22:21:42.3533124-07:00",
+    "last_seen": "2026-12-10T07:59:01.6233619-07:00",
     "missed_runs": 0,
     "status": "active",
     "is_new": false,
@@ -400,7 +457,7 @@
     "features_text": "Bedrooms: Bedrooms: 5; Bedrooms On Main Level: 1; Bedrooms On Upper Level: 4; Bedroom 1 Features: Master on Main | Bathrooms: Total Bathrooms: 2.5; Full Bathrooms: 2; 1/2 Bathrooms: 1; Full Bathrooms On Main Level: 1; Half Bathrooms On Main Level: 1; Full Bathrooms On Upper Level: 1; Primary Bathroom Features: Double Vanity | Interior Features: High Speed Internet; Walk-In Closet(s); Flooring: Luxury Vinyl; Window Features: Insulated Windows | Appliances: Dishwasher; Electric Cooktop; Electric Oven; Electric Water Heater; Refrigerator; Self Cleaning Oven; Laundry Features: Laundry Room, Main Level | Other Rooms: Living Room; Basement Description: Crawl Space | Heating and Cooling: Cooling Features: Ceiling Fan(s), Central Air, Heat Pump; Fireplace Features: Gas Log, Living Room; Heating Features: Central, Heat Pump; Heating: Yes; Number of Fireplaces: 1; Ceiling Fans: Yes | Kitchen and Dining: Dining Room Features: Open Concept; Kitchen Features: Cabinets Stain,Eat-in Kitchen,Kitchen Island,Pantry Walk-In,Solid Surface Counters | Land Info: Additional Parcels: No; Land Lease: No; Lot Description: Front Yard, Private, Wooded; Lot Size Acres: 9.44; Lot Size Dimensions: x; Lot Size Source: Public Records; Lot Size Square Feet: 411206 | Exterior and Lot Features: Other Structures: Outbuilding, Shed(s), Storage, Workshop; Patio And Porch Features: Covered, Deck, Front Porch, Rear Porch; Road Frontage Type: Private Road, State Road; Road Surface Type: Paved; Porch: Yes; Deck: Yes | Garage and Parking: Garage Spaces: 3; Parking Features: Driveway, Garage, Garage Door Opener, Garage Faces Side, RV Access/Parking | Home Features: View: Rural, Trees/Woods; Security Features: Fire Alarm, Smoke Detector(s) | Homeowners Association: Association: No; Calculated Total Monthly Association Fees: 0 | School Information: Elementary School: Model; High School: Model; Middle School: Model | Other Property Info: Annual Tax Amount: 4747; Source Listing Status: Active; County: Floyd - GA; Directions: Use GPS; Tax Year: 2026; Source Property Type: Residential; Parcel Number: M09 053A1; Postal City: Rome; Postal Code Plus 4: 3481; Property Subtype: Single Family Residence | Building and Construction: Total Square Feet Living: 2217; Year Built: 2004; Building Area Source: Public Records; Building Area Total: 2217; Common Walls: No Common Walls; Construction Materials: Vinyl Siding; Levels: Two; Property Age: 22; Property Attached: No; Property Condition: Updated/Remodeled; Roof: Shingle; Levels or Stories: Two; Year Built Details: Updated/Remodeled; Architectural Style: Traditional | Utilities: Electric: 110 Volts, 220 Volts in Garage; Electric On Property: Yes; Sewer: Septic Tank; Cable Available; Electricity Available; Phone Available; Water Available; Water Source: Public",
     "details_fetched": true,
     "first_seen": "2026-12-01T19:58:48.2977496-07:00",
-    "last_seen": "2026-12-09T22:21:42.3533124-07:00",
+    "last_seen": "2026-12-10T07:59:01.6233619-07:00",
     "missed_runs": 0,
     "status": "active",
     "is_new": false,
@@ -417,6 +474,67 @@
       "barn": "...411206 | Exterior and Lot Features: Other Structures: Outbuilding, Shed(s), Storage, Workshop; Patio And Porch Features:..."
     },
     "has_internet": true
+  },
+  {
+    "key": "408 e coker rd|homer|30547",
+    "street": "408 E Coker Rd",
+    "city": "Homer",
+    "state": "GA",
+    "zip": "30547",
+    "county": "",
+    "lat": 34.348097,
+    "lon": -83.415128,
+    "price": 550000.0,
+    "prev_price": null,
+    "price_drop": 0,
+    "price_history": [
+      {
+        "date": "2026-12-10",
+        "price": 550000.0
+      }
+    ],
+    "beds": 2,
+    "baths": 3,
+    "sqft": 1950,
+    "acres": 7.15,
+    "property_type": "single_family",
+    "year_built": 2021,
+    "list_date": "12/10/2026 11:19:23",
+    "photo_url": "https://ap.rdcpix.com/26b7da18b6a8ba69f4d8bd881f135344l-m557523056od-w1024_h768.webp",
+    "sources": [
+      "realty_in_us",
+      "zillow"
+    ],
+    "source_ids": {
+      "realty_in_us": "5042856388",
+      "zillow": "230949189"
+    },
+    "urls": {
+      "realty_in_us": "https://www.realtor.com/realestateandhomes-detail/408-E-Coker-Rd_Homer_GA_30547_M50428-56388",
+      "zillow": "https://www.zillow.com/homedetails/408-E-Coker-Rd-Homer-GA-30547/230949189_zpid/"
+    },
+    "tags": [],
+    "description": "Experience peaceful, modern living on this spectacular 7+/- acre estate in Banks County. Custom-built in 2021, this ranch-style home offers an efficient open floor plan, including a great room with fireplace, quartz kitchen, and custom cabinets. Key interior features include a walk-in pantry, mudroom, laundry room, a sun-filled office/sunroom, and two primary suites-each with its own private full bath. The exterior is designed for nature lovers, boasting a fenced front and rear yard, expansive covered porch, and scenic fire pit area with incredible hillside views. Low-maintenance landscaping, mature shrubs, and a premium chicken coop complete this turn-key property. Dedicated container garden areas thoughtfully placed throughout the level landscaping for ease of gardening. Unrestricted, usable land offers potential for a second home site. Owner added a second primary addition to include, walk in closet, full ensuite bath and separate entrance to rear patio all permitted. This home has been meticulously maintained. This could be your next move if you are searching for peaceful living and an opportunity to expand should you need the space.",
+    "features_text": "Appliances: Dishwasher; Double Oven; Electric Water Heater; Ice Maker; Range; Laundry Features: Mud Room | Bedrooms: Bedrooms: 2; Bedrooms On Main Level: 2 | Interior Features: Bookcases; Double Vanity; High Ceilings; Master On Main Level; Roommate Plan; Walk-In Closet(s); Flooring: Laminate; Window Features: Double Pane Windows | Bathrooms: Total Bathrooms: 2.5; Full Bathrooms: 2; 1/2 Bathrooms: 1; Bathrooms On Main Level: 2 | Other Rooms: Library; Office; Sun Room | Heating and Cooling: Cooling Features: Ceiling Fan(s), Electric, Heat Pump; Fireplace Features: Factory Built, Family Room; Heating Features: Electric, Forced Air, Heat Pump; Heating: Yes; Ceiling Fans: Yes | Kitchen and Dining: Dining Room Features: Dining Rm/Living Rm Combo; Kitchen Features: Breakfast Area,Kitchen Island,Solid Surface Counters,Walk-in Pantry | Exterior and Lot Features: Garden; Fencing: Back Yard, Front Yard; Other Structures: Outbuilding; Patio And Porch Features: Patio, Porch; Patio: Yes; Porch: Yes | Garage and Parking: Attached Garage: Yes; Parking Features: Garage, Attached, Garage Door Opener | Land Info: Land Lease: No; Lot Description: Cul-De-Sac, Private; Lot Size Acres: 7.15; Lot Size Source: Public Records; Lot Size Square Feet: 311454; Vegetation: Cleared, Partially Wooded | Home Features: View: Mountain(s), Seasonal View, Valley | Homeowners Association: Association: No; Calculated Total Monthly Association Fees: 0 | School Information: Elementary School: Banks; High School: Banks; Middle School: Banks | Other Property Info: Annual Tax Amount: 2781; Source Listing Status: Active; County: Banks; Directions: GPS works great; Tax Year: 25; Source Property Type: Residential; Parcel Number: B75 015J; Property Subtype: Single Family Residence | Building and Construction: Total Square Feet Living: 1950; Year Built: 2021; Above Grade Finished Area: 1950; Above Grade Finished Area Units: Square Feet; Below Grade Sqft Area Units: Square Feet; Building Area Total: 1950; Building Area Units: Square Feet; Common Walls: No Common Walls; Construction Materials: Concrete; Foundation Details: Slab; Levels: One; Living Area Source: Owner; Living Area Units: Square Feet; Property Age: 5; Property Attached: No; Property Condition: Resale; Roof: Metal; Levels or Stories: One; Total Above Grade Sqft Area: 1950; Year Built Details: Resale; Architectural Style: Ranch | Utilities: Electric On Property: Yes; Sewer: Septic Tank; Electricity Available; High Speed Internet; Propane; Water Available; Water Source: Public | Accessibility Features: Accessibility  Features: Accessible Doors, Accessible Entrance",
+    "details_fetched": true,
+    "first_seen": "2026-12-10T07:59:01.6233619-07:00",
+    "last_seen": "2026-12-10T07:59:01.6233619-07:00",
+    "missed_runs": 0,
+    "status": "active",
+    "is_new": true,
+    "score": 45,
+    "bonuses": [
+      "Internet",
+      "Barn / Workshop"
+    ],
+    "has_ideal_acres": false,
+    "has_fiber": false,
+    "has_internet": true,
+    "has_barn": true,
+    "bonus_snippets": {
+      "internet": "...perty: Yes; Sewer: Septic Tank; Electricity Available; High Speed Internet; Propane; Water Available; Water Source: Public | Acce...",
+      "barn": "...den; Fencing: Back Yard, Front Yard; Other Structures: Outbuilding; Patio And Porch Features: Patio, Porch; Patio: Yes; P..."
+    }
   },
   {
     "key": "448 dixie meadow ln|mountairy|30563",
@@ -458,7 +576,7 @@
     "features_text": "Bedrooms: Bedrooms: 4; Bedrooms On Main Level: 2; Bedrooms On Upper Level: 2; Bedroom 1 Features: Master on Main | Bathrooms: Total Bathrooms: 3.5; Full Bathrooms: 3; 1/2 Bathrooms: 1; Full Bathrooms On Main Level: 2; Half Bathrooms On Main Level: 1; Full Bathrooms On Upper Level: 1; Primary Bathroom Features: Separate Tub/Shower | Interior Features: Beamed Ceilings; Bookcases; Double Vanity; High Ceilings; High Ceilings 9 ft Lower; High Ceilings 9 ft Main; High Ceilings 9 ft Upper; High Speed Internet; Vaulted Ceiling(s); Walk-In Closet(s); Flooring: Carpet, Ceramic Tile, Hardwood; Window Features: Double Pane Windows, Insulated Windows | Appliances: Dryer; Microwave; Refrigerator; Washer; Laundry Features: In Hall, Laundry Room | Other Rooms: Bonus Room; Den; Family Room; Great Room - 2 Story; Laundry; Loft; Office; Basement Description: Daylight | Heating and Cooling: Cooling Features: Central Air, Electric, Heat Pump; Fireplace Features: Gas Starter, Living Room; Heating Features: Central, Heat Pump, Propane; Heating: Yes; Number of Fireplaces: 1 | Kitchen and Dining: Dining Room Features: Great Room; Kitchen Features: Breakfast Bar,Breakfast Room,Eat-in Kitchen,Solid Surface Counters | Exterior and Lot Features: Private Yard; Fencing: Fenced; Patio And Porch Features: Deck; Road Surface Type: Gravel; Deck: Yes | Land Info: Additional Parcels: No; Land Lease: No; Lot Description: Level, Pasture, Private, Wooded; Lot Size Acres: 6.52; Lot Size Square Feet: 284011 | Waterfront and Water Access: Creek | Garage and Parking: Parking Features: Drive Under Main Level, Garage Faces Rear, Garage Faces Side, Kitchen Level, RV Access/Parking, Storage | Home Features: View: Mountain(s); Green Energy Efficient: Windows; Security Features: Fire Alarm, Smoke Detector(s) | Homeowners Association: Association: No; Calculated Total Monthly Association Fees: 0 | School Information: Elementary School: Demorest; High School: Habersham - Other; Middle School: Habersham - Other | Amenities and Community Features: Horse Amenities: Pasture | Rental Info: Rent Frequency: Monthly | Other Property Info: Annual Tax Amount: 4851; Source Listing Status: Active; County: Habersham - GA; Directions: Take Hwy 365 N towards Mt. Airy, take exit for US-197 then right onto US-197. Left onto Dixie Meadow Ln. Road dead ends into house.; Tax Year: 2023; Ownership: Fee Simple; Source Property Type: Residential; Postal City: Mount Airy; Property Subtype: Single Family Residence | Building and Construction: Total Square Feet Living: 0; Year Built: 2000; Above Grade Finished Area: 3018; Below Grade Unfinished Area: 2012; Building Area Source: Not Available; Common Walls: No Common Walls; Construction Materials: Cedar, Log, Wood Siding; Foundation Details: Slab; Levels: Two; Property Age: 26; Property Attached: No; Property Condition: Resale; Roof: Metal; Levels or Stories: Two; Total Above Grade Sqft Area: 3018; Year Built Details: Resale; Vaulted Ceiling: Yes; Architectural Style: Cabin, Country, Rustic | Utilities: Electric: 220 Volts; Sewer: Septic Tank; Underground Utilities; Water Source: Private, Well",
     "details_fetched": true,
     "first_seen": "2026-12-03T18:40:50.3310377-07:00",
-    "last_seen": "2026-12-09T22:21:42.3533124-07:00",
+    "last_seen": "2026-12-10T07:59:01.6233619-07:00",
     "missed_runs": 0,
     "status": "active",
     "is_new": false,
@@ -503,20 +621,23 @@
     "list_date": "12/09/2026 01:25:40",
     "photo_url": "https://ap.rdcpix.com/eadfc54ac435fe56571606e976072856l-m3975647241od-w1024_h768.webp",
     "sources": [
-      "realty_in_us"
+      "realty_in_us",
+      "zillow"
     ],
     "source_ids": {
-      "realty_in_us": "5073657378"
+      "realty_in_us": "5073657378",
+      "zillow": "89880382"
     },
     "urls": {
-      "realty_in_us": "https://www.realtor.com/realestateandhomes-detail/4196-Mud-Creek-Rd_Cornelia_GA_30531_M50736-57378"
+      "realty_in_us": "https://www.realtor.com/realestateandhomes-detail/4196-Mud-Creek-Rd_Cornelia_GA_30531_M50736-57378",
+      "zillow": "https://www.zillow.com/homedetails/4196-Mud-Creek-Rd-Cornelia-GA-30531/89880382_zpid/"
     },
     "tags": [],
     "description": "WELCOME HOME TO NORTHEAST GEORGIA CHARM, SINGLE LEVEL LIVING, ACREAGE AND BIG RENOVATION...Nestled on 6 unrestricted acres and Over 3000 sqft of living space! This inviting ranch offers the perfect blend of charm, comfortable living, functional spaces, and endless possibilities! Inviting open-concept design featuring spacious Living Room, complete with a cozy stacked stone wood-burning fireplace. Flowing seamlessly into an updated, super functional Kitchen featuring double ovens, deep basin sink, granite countertops, a full stainless steel appliance package, built-in pantry, and island with seating, all opening to the adjoining dedicated Dining area. Four seasons sunroom off the main living area offering the perfect space to enjoy your morning coffee or office with exterior access to the back deck overlooking your private, expansion backyard. Need more space? Massive bonus room off the sunroom featuring 600 sqft (30x20) offering endless possibilities as a potential 4th bedroom, mancave, home gym, hobby room, office, or whatever best fits your lifestyle. Also providing private interior/exterior entrance and under an unfinished basement! Perfect for a workshop or additional expansion. Large Primary Retreat on main level with private ensuite bathroom featuring double vanity,massive walk-in tiled shower and large walk in closet. TWO ample-sized Guest Bedrooms sharing the 2nd full bathroom providing the ultimate comfort for guests and family. Extremely usable 6 private acres to make your own! Bring your ideas for your dream garden, pool, horses, goats, additional farm animals or simply enjoying the privacy and freedom of Northeast Georgia living. Sought after location conveniently situated between Cornelia and Gainesville, offering easy access to shopping, dining, entertainment, and commuter routes. A Must see! Contact our team today to schedule your private viewing!",
     "features_text": "Bedrooms: Bedrooms: 4; Bedrooms On Main Level: 4 | Bathrooms: Total Bathrooms: 2; Full Bathrooms: 2; Bathrooms On Main Level: 2 | Interior Features: Double Vanity; Master On Main Level; Separate Shower; Flooring: Tile, Carpet, Vinyl; Window Features: Double Pane Windows, Window Treatments | Appliances: Cooktop; Dishwasher; Dryer; Electric Water Heater; Microwave; Oven; Refrigerator; Washer; Laundry Features: Mud Room | Other Rooms: Bonus Room; Den; Exercise Room; Family Room; Game Room; Great Room; Laundry; Sun Room; Basement Description: Exterior Entry; Exercise Room: Yes | Heating and Cooling: Cooling Features: Electric, Ceiling Fan(s), Central Air, Window Unit(s); Fireplace Features: Living Room; Heating Features: Propane, Central, Forced Air; Heating: Yes; Number of Fireplaces: 1; Ceiling Fans: Yes | Kitchen and Dining: Dining Room Features: Dining Rm/Living Rm Combo; Kitchen Features: Breakfast Area,Kitchen Island,Pantry,Solid Surface Counters | Exterior and Lot Features: Garden; Other Structures: Outbuilding, Workshop, Shed(s); Patio And Porch Features: Deck, Porch; Porch: Yes; Deck: Yes | Garage and Parking: Attached Garage: Yes; Garage Spaces: 2; Open Parking: Yes; Parking Features: Garage, Attached, Parking Pad, RV Access/Parking, Boat, Side/Rear Entrance; Parking Total: 2 | Land Info: Land Lease: No; Lot Description: Level, Private, Sloped; Lot Size Acres: 6.0; Lot Size Source: Public Records; Vegetation: Grassed, Wooded; Lot Size Square Feet: 261360 | Homeowners Association: Association: No; Calculated Total Monthly Association Fees: 0 | School Information: Elementary School: Level Grove; High School: Habersham Central; Middle School: South Habersham | Other Property Info: Annual Tax Amount: 3337; Source Listing Status: Active; County: Habersham; Directions: Use GPS - look for sign.; Tax Year: 26; Source Property Type: Residential; Parcel Number: 047 015; Property Subtype: Single Family Residence | Building and Construction: Total Square Feet Living: 3080; Year Built: 1974; Above Grade Finished Area: 3080; Above Grade Finished Area Units: Square Feet; Below Grade Sqft Area Units: Square Feet; Building Area Total: 3080; Building Area Units: Square Feet; Construction Materials: Wood Siding; Levels: One; Living Area Source: Public Records; Living Area Units: Square Feet; Property Age: 52; Property Condition: Resale; Roof: Composition; Levels or Stories: One; Total Above Grade Sqft Area: 3080; Year Built Details: Resale; Architectural Style: Ranch | Utilities: Electric: 220 Volts; Sewer: Septic Tank; High Speed Internet; Water Available; Water Source: Public",
     "details_fetched": true,
     "first_seen": "2026-12-09T05:15:56.8530193-07:00",
-    "last_seen": "2026-12-09T22:21:42.3533124-07:00",
+    "last_seen": "2026-12-10T07:59:01.6233619-07:00",
     "missed_runs": 0,
     "status": "active",
     "is_new": false,
@@ -577,7 +698,7 @@
     "features_text": "Appliances: Cooktop; Dishwasher; Electric Water Heater; Microwave; Range; Refrigerator; Laundry Features: In Hall | Bedrooms: Bedrooms: 4; Bedrooms On Main Level: 3 | Interior Features: Double Vanity; High Ceilings; Master On Main Level; Rear Stairs; Separate Shower; Soaking Tub; Tile Bath; Vaulted Ceiling(s); Walk-In Closet(s); Flooring: Carpet, Hardwood, Tile | Bathrooms: Total Bathrooms: 2.5; Full Bathrooms: 2; 1/2 Bathrooms: 1; Bathrooms On Main Level: 2 | Other Rooms: Bonus Room; Foyer; Great Room; Laundry; Office; Basement Description: Crawl Space | Heating and Cooling: Cooling Features: Ceiling Fan(s), Central Air, Electric; Fireplace Features: Family Room, Gas Log, Wood Burning Stove; Heating Features: Central, Propane, Wood; Heating: Yes; Number of Fireplaces: 2; Ceiling Fans: Yes | Kitchen and Dining: Dining Room Features: Seats 12+ | Land Info: Land Lease: No; Lot Description: Open Lot, Pasture, Private, Sloped; Lot Size Acres: 6.0; Lot Size Source: Owner; Lot Size Square Feet: 261360 | Garage and Parking: Parking Features: Guest, Garage, Kitchen Level, Side/Rear Entrance | Homeowners Association: Association: No; Calculated Total Monthly Association Fees: 0 | School Information: Elementary School: Fairview; High School: Habersham Central; Middle School: North Habersham | Other Property Info: Annual Tax Amount: 4968; Source Listing Status: Active; County: Habersham; Directions: I-985 north, exit 365 and turn left. Left on 105, left on Hwy 17, left in Sam Bell, home on left.; Tax Year: 24; Source Property Type: Residential; Parcel Number: 039 035A; Property Subtype: Single Family Residence | Building and Construction: Total Square Feet Living: 2400; Year Built: 2004; Above Grade Finished Area: 2400; Above Grade Finished Area Units: Square Feet; Below Grade Sqft Area Units: Square Feet; Building Area Total: 2400; Building Area Units: Square Feet; Construction Materials: Aluminum Siding, Brick; Levels: Two; Living Area Source: Owner; Living Area Units: Square Feet; Property Age: 22; Property Condition: Resale; Roof: Composition; Levels or Stories: Two; Total Above Grade Sqft Area: 2400; Year Built Details: Resale; Vaulted Ceiling: Yes; Architectural Style: Brick 4 Side, Ranch, Traditional | Utilities: Electric On Property: Yes; Sewer: Septic Tank; Cable Available; Electricity Available; High Speed Internet; Propane; Water Source: Well",
     "details_fetched": true,
     "first_seen": "2026-12-01T19:58:48.2977496-07:00",
-    "last_seen": "2026-12-09T22:21:42.3533124-07:00",
+    "last_seen": "2026-12-10T07:59:01.6233619-07:00",
     "missed_runs": 0,
     "status": "active",
     "is_new": false,
@@ -638,7 +759,7 @@
     "features_text": "Bedrooms: Bedrooms: 4; Bedrooms On Main Level: 2 | Bathrooms: Total Bathrooms: 2.5; Full Bathrooms: 2; 1/2 Bathrooms: 1; Bathrooms On Main Level: 1 | Interior Features: High Ceilings; Master On Main Level; Flooring: Carpet, Hardwood | Appliances: Dryer; Range; Refrigerator; Washer | Other Rooms: Family Room; Foyer; Basement Description: Unfinished | Heating and Cooling: Cooling Features: Central Air, Heat Pump; Heating Features: Heat Pump, Propane; Heating: Yes | Land Info: Land Lease: No; Lot Description: Level, Private; Lot Size Acres: 5.5; Lot Size Source: Owner; Lot Size Square Feet: 239580 | Garage and Parking: Parking Features: Garage | Homeowners Association: Association: No; Calculated Total Monthly Association Fees: 0 | School Information: Elementary School: Tesnatee; High School: White; Middle School: White | Other Property Info: Annual Tax Amount: 985; Source Listing Status: Active; County: White; Directions: GPS; Tax Year: 2029; Source Property Type: Residential; Source Neighborhood: Mountain Shadows; Parcel Number: 031 098; Subdivision: Mountain Shadows; Property Subtype: Single Family Residence | Building and Construction: Total Square Feet Living: 2096; Year Built: 1994; Above Grade Finished Area: 2096; Above Grade Finished Area Units: Square Feet; Below Grade Sqft Area Units: Square Feet; Building Area Total: 2096; Building Area Units: Square Feet; Construction Materials: Vinyl Siding; Levels: Two; Living Area Source: Owner; Living Area Units: Square Feet; Property Age: 32; Property Condition: Resale; Roof: Composition; Levels or Stories: Two; Total Above Grade Sqft Area: 2096; Year Built Details: Resale; Architectural Style: Traditional | Utilities: Electric On Property: Yes; Sewer: Septic Tank; Electricity Available; High Speed Internet; Water Source: Shared Well, Well",
     "details_fetched": true,
     "first_seen": "2026-12-01T19:58:48.2977496-07:00",
-    "last_seen": "2026-12-09T22:21:42.3533124-07:00",
+    "last_seen": "2026-12-10T07:59:01.6233619-07:00",
     "missed_runs": 0,
     "status": "active",
     "is_new": false,
@@ -699,7 +820,7 @@
     "features_text": "Bedrooms: Bedrooms: 3; Bedrooms On Main Level: 1 | Bathrooms: Total Bathrooms: 2.5; Full Bathrooms: 2; 1/2 Bathrooms: 1; Bathrooms On Main Level: 1 | Interior Features: Beamed Ceilings; Bookcases; High Ceilings; Master On Main Level; Separate Shower; Soaking Tub; Tile Bath; Vaulted Ceiling(s); Walk-In Closet(s); Flooring: Hardwood, Wood, Tile | Appliances: Cooktop; Dishwasher; Double Oven; Electric Water Heater; Microwave; Oven; Refrigerator; Stainless Steel Appliance(s); Trash Compactor; Laundry Features: Mud Room | Other Rooms: Family Room; Laundry; Basement Description: Bath/Stubbed | Heating and Cooling: Cooling Features: Ceiling Fan(s), Central Air, Dual, Heat Pump; Heating Features: Central, Electric, Heat Pump; Heating: Yes; Ceiling Fans: Yes | Exterior and Lot Features: Balcony; Other Structures: Outbuilding, Shed(s), Workshop; Patio And Porch Features: Deck, Porch; Porch: Yes; Deck: Yes | Land Info: Land Lease: No; Lot Description: Open Lot, Private, Sloped; Lot Size Acres: 5.46; Lot Size Source: Public Records; Lot Size Square Feet: 237838 | Garage and Parking: Garage Spaces: 10; Parking Features: Garage, Kitchen Level, Side/Rear Entrance, Over 1 Space per Unit; Parking Total: 10 | Home Features: View: Mountain(s), Seasonal View | Homeowners Association: Association: No; Calculated Total Monthly Association Fees: 0 | School Information: Elementary School: Fairview; High School: Habersham Central; Middle School: South Habersham | Other Property Info: Annual Tax Amount: 1442; Source Listing Status: Active; County: Habersham; Directions: I-985 north, left on cornelia/clarkesville exit, left on 105, left on hwy 17, right on 255A, right on foggy creek, house on left.; Tax Year: 2026; Source Property Type: Residential; Source Neighborhood: Rogers Creek Ridge; Parcel Number: 018 062; Subdivision: Rogers Creek Ridge; Property Subtype: Single Family Residence | Building and Construction: Total Square Feet Living: 1913; Year Built: 2021; Above Grade Finished Area: 1913; Above Grade Finished Area Units: Square Feet; Below Grade Sqft Area Units: Square Feet; Building Area Total: 1913; Building Area Units: Square Feet; Common Walls: No Common Walls; Construction Materials: Concrete; Levels: Three Or More; Living Area Source: Owner; Living Area Units: Square Feet; Property Age: 5; Property Attached: No; Property Condition: Resale; Roof: Metal; Levels or Stories: Three Or More; Total Above Grade Sqft Area: 1913; Year Built Details: Resale; Vaulted Ceiling: Yes; Architectural Style: Craftsman | Utilities: Electric On Property: Yes; Sewer: Septic Tank; Electricity Available; High Speed Internet; Phone Available; Propane; Water Source: Well",
     "details_fetched": true,
     "first_seen": "2026-12-01T19:58:48.2977496-07:00",
-    "last_seen": "2026-12-09T22:21:42.3533124-07:00",
+    "last_seen": "2026-12-10T07:59:01.6233619-07:00",
     "missed_runs": 0,
     "status": "active",
     "is_new": false,
@@ -760,7 +881,7 @@
     "features_text": "Bedrooms: Bedrooms: 3; Bedrooms On Main Level: 1; Bedrooms On Lower Level: 1 | Bathrooms: Total Bathrooms: 3; Full Bathrooms: 3; Bathrooms On Main Level: 1; Full Bathrooms On Lower Level: 1 | Appliances: Dryer; Microwave; Refrigerator; Washer | Other Rooms: Great Room; Basement Description: Finished | Heating and Cooling: Cooling Features: Central Air; Fireplace Features: Gas Log; Heating Features: Central; Heating: Yes; Number of Fireplaces: 2 | Interior Features: Flooring: Hardwood, Tile | Kitchen and Dining: Kitchen Features: Breakfast Bar,Breakfast Room,Kitchen Island | Exterior and Lot Features: Water Feature; Other Structures: Workshop; Patio And Porch Features: Deck, Screened; Deck: Yes | Pool and Spa: Pool Features: Pool/Spa Combo | Waterfront and Water Access: Pond | Land Info: Land Lease: No; Lot Description: Sloped; Lot Size Acres: 5.25; Lot Size Source: Public Records; Vegetation: Wooded; Lot Size Square Feet: 228690 | Garage and Parking: Open Parking: Yes; Parking Features: Parking Pad | Home Features: View: Mountain(s); Security Features: Smoke Detector(s) | Homeowners Association: Association: Yes; Association Fee: 900; Association Fee Frequency: Annually; Calculated Total Monthly Association Fees: 75 | School Information: High School: Fannin; Middle School: Fannin | Amenities and Community Features: Community Features: Gated | Other Property Info: Source Listing Status: Active; County: Fannin; Directions: From McDonald's in Blue Ridge, take Hwy 515 E toward Blairsville to a Right onto Sparks Road. Go to the stop sign & take a Left onto Old Hwy 76. Follow to a Right onto Wise Road. Continue Right into Wise Mountain & go through gate (see gate code in special remarks). Follow to a Left onto Christian Crossing. Cabin is on the Right.; Source Property Type: Residential; Source Neighborhood: Wise Mountain Estates; Parcel Number: 0005 004B8; Subdivision: Wise Mountain Estates; Property Subtype: Cabin,Single Family Residence | Building and Construction: Total Square Feet Living: 1800; Year Built: 2005; Above Grade Finished Area: 1800; Above Grade Finished Area Units: Square Feet; Below Grade Sqft Area Units: Square Feet; Building Area Total: 1800; Building Area Units: Square Feet; Construction Materials: Wood Siding; Levels: Three Or More; Living Area Source: Public Records; Living Area Units: Square Feet; Property Age: 21; Property Condition: Resale; Roof: Composition; Levels or Stories: Three Or More; Total Above Grade Sqft Area: 1800; Year Built Details: Resale; Architectural Style: Rustic | Utilities: Sewer: Septic Tank; High Speed Internet; Water Source: Well",
     "details_fetched": true,
     "first_seen": "2026-12-03T09:58:11.7356527-07:00",
-    "last_seen": "2026-12-09T22:21:42.3533124-07:00",
+    "last_seen": "2026-12-10T07:59:01.6233619-07:00",
     "missed_runs": 0,
     "status": "active",
     "is_new": false,
@@ -777,64 +898,6 @@
       "internet": "...ectural Style: Rustic | Utilities: Sewer: Septic Tank; High Speed Internet; Water Source: Well",
       "barn": "...ior and Lot Features: Water Feature; Other Structures: Workshop; Patio And Porch Features: Deck, Screened; Deck: Yes |..."
     }
-  },
-  {
-    "key": "1831 gene nix rd|cleveland|30528",
-    "street": "1831 Gene Nix Rd",
-    "city": "Cleveland",
-    "state": "GA",
-    "zip": "30528",
-    "county": "",
-    "lat": 34.559729,
-    "lon": -83.829246,
-    "price": 425000,
-    "prev_price": null,
-    "price_drop": 0,
-    "price_history": [
-      {
-        "date": "2026-12-01",
-        "price": 425000
-      }
-    ],
-    "beds": 4,
-    "baths": 3,
-    "sqft": 2544,
-    "acres": 5.11,
-    "property_type": "single_family",
-    "year_built": 1997,
-    "list_date": "2026-11-12T19:50:49Z",
-    "photo_url": "https://ap.rdcpix.com/1e6b446498713e483aacd35a9e5aa446l-m3545242445od-w1024_h768.webp",
-    "sources": [
-      "realty_in_us"
-    ],
-    "source_ids": {
-      "realty_in_us": "5378485420"
-    },
-    "urls": {
-      "realty_in_us": "https://www.realtor.com/realestateandhomes-detail/1831-Gene-Nix-Rd_Cleveland_GA_30528_M53784-85420"
-    },
-    "tags": [],
-    "description": "Pull up a rocking chair and take in the mountain views from the front porch. Set on 5.11 private acres along Gene Nix Road in Cleveland, this four-bedroom home offers room to spread out, with no HOA and no subdivision. The main floor features two bedrooms and two full baths. Downstairs, two additional bedrooms and a third full bath share a second living room, giving overnight guests a space of their own or providing a spot for movie nights and game days. Offered for sale by the estate, the home is ready for a remodel. Bring your plans and make it your own, starting with a front-porch view worth building around.",
-    "features_text": "Bedrooms: Bedrooms: 4; Bedrooms On Main Level: 2; Bedrooms On Lower Level: 2 | Bathrooms: Total Bathrooms: 3; Full Bathrooms: 3; Bathrooms On Main Level: 2; Full Bathrooms On Lower Level: 1 | Interior Features: Double Vanity; Master On Main Level; Soaking Tub; Flooring: Carpet, Hardwood, Laminate, Tile | Appliances: Dishwasher; Range; Laundry Features: Common Area, Mud Room | Other Rooms: Laundry; Basement Description: Bath Finished | Heating and Cooling: Cooling Features: Central Air, Electric, Heat Pump; Heating Features: Central, Electric, Natural Gas; Heating: Yes; Number of Fireplaces: 2 | Land Info: Land Lease: No; Lot Description: Level, Private; Lot Size Acres: 5.11; Lot Size Source: Public Records; Vegetation: Grassed, Partially Wooded; Lot Size Square Feet: 222592 | Exterior and Lot Features: Other Structures: Outbuilding; Patio And Porch Features: Deck; Deck: Yes | Garage and Parking: Parking Features: Garage, Garage Door Opener | Home Features: View: Mountain(s) | Homeowners Association: Association: No; Calculated Total Monthly Association Fees: 0 | School Information: Elementary School: Jack P Nix; High School: White; Middle School: White | Other Property Info: Annual Tax Amount: 3175; Source Listing Status: Active; County: White; Directions: From the historic courthouse square in downtown Cleveland, head west on West Kytle Street (GA-115) toward Dahlonega. Turn right onto Asbury Mill Road and follow it for approximately 3 miles. Turn right onto Gene Nix Road and continue to 1831 Gene Nix Road.; Tax Year: 2025; Source Property Type: Residential; Parcel Number: 021 088; Property Subtype: Single Family Residence | Building and Construction: Total Square Feet Living: 2544; Year Built: 1997; Above Grade Finished Area: 1544; Above Grade Finished Area Units: Square Feet; BelowGradeFinishedArea: 1000; Below Grade Sqft Area Units: Square Feet; Building Area Total: 2544; Building Area Units: Square Feet; Construction Materials: Vinyl Siding; Levels: Two; Living Area Source: Owner; Living Area Units: Square Feet; Property Age: 29; Property Condition: Resale; Roof: Composition; Levels or Stories: Two; Total Above Grade Sqft Area: 1544; Total Below Grade Area: 1000; Year Built Details: Resale; Architectural Style: Traditional | Utilities: Electric On Property: Yes; Sewer: Septic Tank; Electricity Available; High Speed Internet; Water Available; Water Source: Public",
-    "details_fetched": true,
-    "first_seen": "2026-12-01T19:58:48.2977496-07:00",
-    "last_seen": "2026-12-09T05:15:56.8530193-07:00",
-    "missed_runs": 1,
-    "status": "active",
-    "is_new": false,
-    "score": 45,
-    "bonuses": [
-      "Internet",
-      "Barn / Workshop"
-    ],
-    "has_ideal_acres": false,
-    "has_fiber": false,
-    "has_barn": true,
-    "bonus_snippets": {
-      "internet": "...perty: Yes; Sewer: Septic Tank; Electricity Available; High Speed Internet; Water Available; Water Source: Public",
-      "barn": "...222592 | Exterior and Lot Features: Other Structures: Outbuilding; Patio And Porch Features: Deck; Deck: Yes | Garage an..."
-    },
-    "has_internet": true
   },
   {
     "key": "975 harry pauls rd|danielsville|30633",
@@ -879,7 +942,7 @@
     "features_text": "Bedrooms: Bedrooms: 4; Bedrooms On Main Level: 3; Bedrooms On Lower Level: 1 | Bathrooms: Total Bathrooms: 3; Full Bathrooms: 3; Full Bathrooms On Main Level: 2; Full Bathrooms On Lower Level: 1 | Interior Features: Bookcases; Double Vanity; Flooring: Ceramic Tile, Luxury Vinyl | Appliances: Electric Range; Electric Water Heater; Microwave; Refrigerator; Dishwasher; Laundry Features: Main Level | Other Rooms: Bonus Room; Basement Description: Full | Heating and Cooling: Cooling Features: Central Air; Heating Features: Central; Heating: Yes; Number of Fireplaces: 1 | Kitchen and Dining: Kitchen Features: Stone Counters | Exterior and Lot Features: Private Yard; Rain Gutters; Patio And Porch Features: Front Porch, Covered; Road Frontage Type: City Street; Road Surface Type: Paved; Porch: Yes | Land Info: Additional Parcels: No; Land Lease: No; Lot Description: Front Yard, Stream or River On Lot, Wooded, Back Yard; Lot Size Acres: 10.0; Lot Size Dimensions: 0 x 0; Lot Size Square Feet: 435600 | Garage and Parking: Garage Spaces: 2; Parking Features: Garage, Garage Door Opener; Parking Total: 2 | Home Features: View: Park/Greenbelt; Security Features: Smoke Detector(s) | Homeowners Association: Association: No; Calculated Total Monthly Association Fees: 0 | School Information: Elementary School: Ila; High School: Madison County; Middle School: Madison County | Other Property Info: Annual Tax Amount: 3983; Source Listing Status: Coming Soon; County: Madison - GA; Directions: Hwy 174 to Evangelical Church Rd to Harry Pauls Rd. Turn off at street sign 975 on left and travel back to property. GPS friendly.; Tax Year: 2025; Source Property Type: Residential; Postal City: Danielsville; Property Subtype: Single Family Residence | Building and Construction: Total Square Feet Living: 3215; Year Built: 2003; Above Grade Finished Area: 2015; BelowGradeFinishedArea: 1200; Building Area Source: Owner; Building Area Total: 3215; Common Walls: No Common Walls; Construction Materials: Brick; Foundation Details: Brick/Mortar; Levels: Two; Property Age: 23; Property Attached: No; Property Condition: Resale; Roof: Shingle, Composition; Levels or Stories: Two; Total Above Grade Sqft Area: 2015; Total Below Grade Area: 1200; Year Built Details: Resale; Architectural Style: Cape Cod | Utilities: Electric On Property: Yes; Sewer: Septic Tank; Electricity Available; Water Source: Well",
     "details_fetched": true,
     "first_seen": "2026-12-01T19:58:48.2977496-07:00",
-    "last_seen": "2026-12-09T22:21:42.3533124-07:00",
+    "last_seen": "2026-12-10T07:59:01.6233619-07:00",
     "missed_runs": 0,
     "status": "active",
     "is_new": false,
@@ -920,20 +983,23 @@
     "list_date": "12/04/2026 15:08:56",
     "photo_url": "https://ap.rdcpix.com/7f7a6a014d7e547af5fe058d187a10e6l-m1953699526od-w1024_h768.webp",
     "sources": [
-      "realty_in_us"
+      "realty_in_us",
+      "zillow"
     ],
     "source_ids": {
-      "realty_in_us": "6975175205"
+      "realty_in_us": "6975175205",
+      "zillow": "14874003"
     },
     "urls": {
-      "realty_in_us": "https://www.realtor.com/realestateandhomes-detail/5215-Mount-Vernon-Rd_Gainesville_GA_30506_M69751-75205"
+      "realty_in_us": "https://www.realtor.com/realestateandhomes-detail/5215-Mount-Vernon-Rd_Gainesville_GA_30506_M69751-75205",
+      "zillow": "https://www.zillow.com/homedetails/5215-Mount-Vernon-Rd-Gainesville-GA-30506/14874003_zpid/"
     },
     "tags": [],
     "description": "Spread out on 8.17 acres in Hall County at 5215 Mount Vernon Rd. This 1969 single-family home offers 1,395 sq. ft. of living space, 3 bedrooms, and 1 bathroom-giving you room to breathe, tinker, and/or expand. Property Highlights * Generous Acreage: 8.17 acres (approx. 355,885 sq. ft.) of land with plenty of elbow room and privacy. * Classic Construction: Built in 1969 with a masonry/stone exterior accent, crawl/raised foundation, and asphalt roof. * Interior Details: 3 bedrooms, 1 bath, central heating/cooling, and hardwood and carpet flooring. * North Hall Schools: Zoned for Mount Vernon Elementary, North Hall Middle, and North Hall High School. Whether you're looking for a quiet homestead, a renovation project, or acreage in Gainesville's 30506 area, this property offers a solid foundation to make your own.",
     "features_text": "Bedrooms: Bedrooms: 3; Bedrooms On Main Level: 3 | Bathrooms: Total Bathrooms: 2; Full Bathrooms: 2; Bathrooms On Main Level: 2 | Interior Features: Master On Main Level; Flooring: Carpet, Hardwood, Laminate | Appliances: Dishwasher; Laundry Features: Common Area | Other Rooms: Bonus Room; Laundry | Heating and Cooling: Cooling Features: Ceiling Fan(s), Central Air; Heating Features: Central; Heating: Yes; Ceiling Fans: Yes | Kitchen and Dining: Kitchen Features: Breakfast Area,Country Kitchen | Waterfront and Water Access: No Dock Or Boathouse | Land Info: Land Lease: No; Lot Description: Pasture, Private; Lot Size Acres: 8.17; Lot Size Source: Public Records; Vegetation: Grassed, Partially Wooded; Lot Size Square Feet: 355885 | Exterior and Lot Features: Other Structures: Outbuilding, Shed(s) | Garage and Parking: Parking Total: 6 | Homeowners Association: Association: No; Calculated Total Monthly Association Fees: 0 | School Information: Elementary School: Mount Vernon; High School: North Hall; Middle School: North Hall | Other Property Info: Annual Tax Amount: 1087; Source Listing Status: Coming Soon; County: Hall; Directions: GPS Friendly; Tax Year: 2025; Source Property Type: Residential; Parcel Number: 11032 000008; Property Subtype: Single Family Residence | Building and Construction: Total Square Feet Living: 0; Year Built: 1969; Above Grade Finished Area Units: Square Feet; Below Grade Sqft Area Units: Square Feet; Building Area Units: Square Feet; Common Walls: No Common Walls; Construction Materials: Brick; Levels: One; Living Area Source: Public Records; Living Area Units: Square Feet; Property Age: 57; Property Attached: No; Property Condition: Resale; Roof: Composition; Levels or Stories: One; Year Built Details: Resale; Architectural Style: Ranch, Traditional | Utilities: Electric On Property: Yes; Sewer: Septic Tank; Cable Available; Electricity Available; Phone Available; Water Available; Water Source: Well | Home Features: Security Features: Smoke Detector(s)",
     "details_fetched": true,
     "first_seen": "2026-12-04T15:15:06.732708-07:00",
-    "last_seen": "2026-12-09T22:21:42.3533124-07:00",
+    "last_seen": "2026-12-10T07:59:01.6233619-07:00",
     "missed_runs": 0,
     "status": "active",
     "is_new": false,
@@ -992,7 +1058,7 @@
     "features_text": "Bedrooms: Bedrooms: 3 | Bathrooms: Total Bathrooms: 2.5; Full Bathrooms: 2; 1/2 Bathrooms: 1 | Interior Features: Beamed Ceilings; Vaulted Ceiling(s); Walk-In Closet(s); Flooring: Tile; Window Features: Double Pane Windows | Appliances: Dishwasher; Microwave; Refrigerator; Laundry Features: In Hall | Other Rooms: Foyer; Laundry; Sun Room; Basement Description: Crawl Space | Heating and Cooling: Cooling Features: Ceiling Fan(s), Central Air; Heating Features: Central, Forced Air; Heating: Yes; Ceiling Fans: Yes | Kitchen and Dining: Kitchen Features: Breakfast Area,Breakfast Bar,Pantry,Solid Surface Counters | Land Info: Land Lease: No; Lot Description: Private; Lot Size Acres: 8.16; Lot Size Source: Public Records; Vegetation: Wooded; Lot Size Square Feet: 355450 | Exterior and Lot Features: Other Structures: Guest House, Outbuilding; Patio And Porch Features: Deck; Deck: Yes | Garage and Parking: Garage Spaces: 2; Parking Features: Garage, Side/Rear Entrance; Parking Total: 2 | Homeowners Association: Association: No; Calculated Total Monthly Association Fees: 0 | School Information: Elementary School: Matt; High School: North Forsyth; Middle School: Liberty | Other Property Info: Annual Tax Amount: 6049; Source Listing Status: Active; County: Forsyth; Directions: 400 North to Exit 18, head west and turn right off the exit onto Browns Bridge, then Browns Bridge becomes Matt Hwy. Continue until you get to Whitmire Road, turn right, turn right onto Cox Road. GPS-friendly.; Tax Year: 2026; Source Property Type: Residential; Source Neighborhood: Lamar Sexton Tr 19; Parcel Number: 093 001; Subdivision: Lamar Sexton Tr 19; Property Subtype: Single Family Residence | Building and Construction: Total Square Feet Living: 1708; Year Built: 1993; Above Grade Finished Area: 1708; Above Grade Finished Area Units: Square Feet; Below Grade Sqft Area Units: Square Feet; Building Area Total: 1708; Building Area Units: Square Feet; Common Walls: No Common Walls; Levels: Two; Living Area Source: Public Records; Living Area Units: Square Feet; Property Age: 33; Property Attached: No; Property Condition: Resale; Roof: Composition; Levels or Stories: Two; Total Above Grade Sqft Area: 1708; Year Built Details: Resale; Vaulted Ceiling: Yes; Architectural Style: Cape Cod, Traditional | Utilities: Electric On Property: Yes; Sewer: Septic Tank; Electricity Available; Underground Utilities; Water Source: Well | Home Features: Security Features: Smoke Detector(s)",
     "details_fetched": true,
     "first_seen": "2026-12-01T19:58:48.2977496-07:00",
-    "last_seen": "2026-12-09T22:21:42.3533124-07:00",
+    "last_seen": "2026-12-10T07:59:01.6233619-07:00",
     "missed_runs": 0,
     "status": "active",
     "is_new": false,
@@ -1051,7 +1117,7 @@
     "features_text": "Bedrooms: Bedrooms: 4 | Bathrooms: Total Bathrooms: 2; Full Bathrooms: 2 | Interior Features: Ceiling Fan(s); Eat-in Kitchen; En Suite; Laminate Counters; Natural Woodwork; Pantry; Separate Shower; Soaking Tub; Tub/shower Combo; Walk-In Closet(s); Flooring: Luxury Vinyl; Window Features: Vinyl Frames | Appliances: Water Heater; Washer; Refrigerator; Microwave; Free-Standing Refrigerator; Free-Standing Electric Range; Free-Standing Electric Oven; Electric Water Heater; Dryer; Dishwasher; Laundry Features: Inside, Laundry Room, Washer Hookup | Other Rooms: Basement Features: Crawl Space | Heating and Cooling: Cooling Features: Ceiling Fan(s), Central Air; Fireplace Features: Family Room, Wood Burning Stove; Heating Features: Central, Wood Stove; Heating: Yes; Number of Fireplaces: 1; Ceiling Fans: Yes | Exterior and Lot Features: Fire Pit; Storage; Fencing: Barbed Wire, Fenced, Front Yard, Full, Gate, Perimeter, Wood; Other Structures: Barn(s), Equipment Building, Shed(s); Patio And Porch Features: Front Porch, Porch - Covered; Road Frontage Type: Private Road; Road Maintenance: Private Maintained Road; Road Surface Type: Gravel; Porch: Yes | Pool and Spa: Pool Features: Above Ground | Land Info: Agricultural; Back Yard; Cleared; Farm; Front Yard; Pasture; Private; Lot Size Acres: 7.54; Lot Size Square Feet: 328442 | Garage and Parking: Parking Features: Driveway, Gravel, Paved | Homeowners Association: Association: No; Calculated Total Monthly Association Fees: 0 | School Information: Elementary School: Spring Place Elementary; High School: Murray County; Middle School: Gladden Middle | Other Property Info: Standard; Annual Tax Amount: 3108; Source Listing Status: Active; County: Murray; Directions: From Dalton Bypass, turn east on Airport Rd, left on Brown Bridge Rd, Right on Johnson Rd, Right on Charms Way, House at the very end of road.; Source Property Type: Residential; Parcel Number: 0033 228; Property Subtype: Farm | Building and Construction: Total Square Feet Living: 2085; Year Built: 2000; Above Grade Finished Area: 2085; Building Area Total: 2085; Construction Materials: Vinyl Siding; Foundation Details: Block; Levels: One; Living Area Source: Appraiser; Property Age: 26; Property Condition: Updated/Remodeled; Roof: Shingle; Levels or Stories: 1; Structure Type: House; Total Above Grade Sqft Area: 2085; Total Area Sqft: 2085; Year Built Effective: 1999; Architectural Style: Ranch | Utilities: Sewer: Septic Tank; Cable Available; Electricity Connected; Phone Available; Water Connected; Water Source: Public | Home Features: Other Equipment: Dehumidifier; Security Features: Smoke Detector(s)",
     "details_fetched": true,
     "first_seen": "2026-12-01T19:58:48.2977496-07:00",
-    "last_seen": "2026-12-09T22:21:42.3533124-07:00",
+    "last_seen": "2026-12-10T07:59:01.6233619-07:00",
     "missed_runs": 0,
     "status": "active",
     "is_new": false,
@@ -1110,7 +1176,7 @@
     "features_text": "Bedrooms: Bedrooms: 5 | Bathrooms: Total Bathrooms: 4; Full Bathrooms: 3; 1/2 Bathrooms: 1 | Interior Features: Built-in Features; Ceiling Fan(s); Open Floorplan; Walk-In Closet(s); Master Downstairs; Kitchen Island; Flooring: Carpet, Laminate, Tile | Appliances: Stainless Steel Appliance s; Refrigerator; Electric Range; Dishwasher; Laundry Features: Electric Dryer Hookup, Washer Hookup | Heating and Cooling: Cooling Features: Central Air, Electric; Heating Features: Central, Electric, Propane, Wall Furnace; Heating: Yes | Pool and Spa: Pool Features: Above Ground; Pool Private: Yes | Garage and Parking: Attached Garage: Yes; Covered Spaces: 2; Garage Spaces: 2; Parking Features: Attached, Driveway; Parking Total: 2 | Exterior and Lot Features: Patio And Porch Features: Deck; Deck: Yes | Land Info: Lot Description: Level; Lot Size Acres: 7.16; Lot Size Dimensions: 384x862; Lot Size Source: Agent Calculated; Topography: Level; Lot Size Square Feet: 311890 | Homeowners Association: Association: No; Calculated Total Monthly Association Fees: 0; Senior Community: No | School Information: Elementary School: Rock Spring Elementary School; High School: LaFayette High School; Middle School: Saddle Ridge Elementary and Middle School | Other Property Info: Annual Tax Amount: 2865; Source Listing Status: Coming Soon; County: Walker County GA; Directions: From Chattanooga, take US-27 S to GA-341 S into downtown Chickamauga. Head south on Cove Rd, turn left on Baker and Hearn Cir and drive 1 mile. House on left.; Source Property Type: Residential; Parcel Number: 0291 009 | Building and Construction: Total Square Feet Living: 3587; Year Built: 1967; Above Grade Finished Area Source: Assessor; Above Grade Finished Area Units: Square Feet; Below Grade Sqft Area Source: Assessor; Below Grade Sqft Area Units: Square Feet; Building Area Source: Assessor; Building Area Total: 3587; Building Area Units: Square Feet; Construction Materials: Vinyl Siding; Foundation Details: Block; Levels: Three Or More; Living Area Source: Assessor; Living Area Units: Square Feet; Property Age: 59; Levels or Stories: Three Or More; Year Built Details: Existing | Utilities: Sewer: Septic Tank; Electricity Available; Water Available; Water Source: Public",
     "details_fetched": true,
     "first_seen": "2026-12-01T19:58:48.2977496-07:00",
-    "last_seen": "2026-12-09T22:21:42.3533124-07:00",
+    "last_seen": "2026-12-10T07:59:01.6233619-07:00",
     "missed_runs": 0,
     "status": "active",
     "is_new": false,
@@ -1169,7 +1235,7 @@
     "features_text": "Bedrooms: Bedrooms: 3; Bedrooms On Main Level: 3 | Bathrooms: Total Bathrooms: 2; Full Bathrooms: 2; Bathrooms On Main Level: 2 | Interior Features: Bookcases; Master On Main Level; Flooring: Carpet, Vinyl | Appliances: Dishwasher; Electric Water Heater; Range; Refrigerator; Laundry Features: Mud Room | Other Rooms: Den; Family Room; Laundry; Basement Description: Crawl Space | Heating and Cooling: Cooling Features: Heat Pump; Fireplace Features: Living Room; Heating Features: Heat Pump; Heating: Yes; Number of Fireplaces: 1 | Kitchen and Dining: Dining Room Features: Separate Room; Kitchen Features: Breakfast Area,Breakfast Bar,Pantry | Exterior and Lot Features: Fencing: Chain Link, Fenced, Front Yard; Other Structures: Outbuilding, Shed(s); Patio And Porch Features: Porch; Porch: Yes | Land Info: Land Lease: No; Lot Description: Corner Lot, Level; Lot Size Acres: 6.5; Vegetation: Cleared, Grassed, Partially Wooded; Lot Size Square Feet: 283140 | Homeowners Association: Association: No; Calculated Total Monthly Association Fees: 0 | School Information: Elementary School: Cloverleaf; High School: Cass; Middle School: Red Top | Other Property Info: Annual Tax Amount: 657; Source Listing Status: Active; County: Bartow; Directions: From Atlanta, take 1-75 North, take exit 290 onto SR-20, keep right toward Canton on SR-20 East, in 0.9 mile turn right onto Dean Road SE, in 0.6 mile the property will be on your left.; Tax Year: 2026; Source Property Type: Residential; Parcel Number: 00910307012; Property Subtype: Single Family Residence | Building and Construction: Total Square Feet Living: 2490; Year Built: 1976; Above Grade Finished Area: 2490; Above Grade Finished Area Units: Square Feet; Below Grade Sqft Area Units: Square Feet; Building Area Total: 2490; Building Area Units: Square Feet; Common Walls: No Common Walls; Construction Materials: Brick; Foundation Details: Block; Levels: One; Living Area Source: Public Records; Living Area Units: Square Feet; Property Age: 50; Property Attached: No; Property Condition: Resale; Roof: Composition; Levels or Stories: One; Total Above Grade Sqft Area: 2490; Year Built Details: Resale; Architectural Style: Brick 4 Side, Ranch | Utilities: Electric: 220 Volts; Electric On Property: Yes; Sewer: Septic Tank; Cable Available; Electricity Available; Phone Available; Underground Utilities; Water Available; Water Source: Public",
     "details_fetched": true,
     "first_seen": "2026-12-01T19:58:48.2977496-07:00",
-    "last_seen": "2026-12-09T22:21:42.3533124-07:00",
+    "last_seen": "2026-12-10T07:59:01.6233619-07:00",
     "missed_runs": 0,
     "status": "active",
     "is_new": false,
@@ -1228,7 +1294,7 @@
     "features_text": "Bedrooms: Bedrooms: 2; Bedrooms On Main Level: 1; Bedrooms On Upper Level: 1; Primary Bedroom Level: Upper Floor | Interior Features: Cathedral Ceiling(s); Wood; Interior Amenities: Cathedral Ceiling(s),Wood; Flooring: Wood | Appliances: Refrigerator; Laundry Features: Main Level | Other Rooms: Basement Features: Crawl Space | Bathrooms: Full Bathrooms: 2 | Heating and Cooling: Heating Features: Central; Heating: Yes; Number of Fireplaces: 1 | Exterior and Lot Features: Storage; Private Yard; Detached Workshop; Frontage Type: Road; Roads: Paved | Garage and Parking: Driveway: Asphalt; Parking Features: Carport, Detached, Driveway | Land Info: Lot Size Acres: 6.5; Topography: Level, Gentle Sloping; Lot Size Square Feet: 283140 | Home Features: View: Mountain(s), Year Round, Pasture, Long Range | Other Property Info: Source Listing Status: Active; County: Fannin; Source Property Type: Residential; Public Survey Section: 1; Property Subtype: Residential | Building and Construction: Year Built: 1987; Building Exterior Type: Log; Construction Materials: Log; New Construction: 2026-11-28T21:11:39; Property Age: 39; Roof: Metal; House Style: Cabin; Year Built Details: Resale; Vaulted Ceiling: Yes | Utilities: Sewer: Septic Tank; Water Source: Private, Well",
     "details_fetched": true,
     "first_seen": "2026-12-01T19:58:48.2977496-07:00",
-    "last_seen": "2026-12-09T22:21:42.3533124-07:00",
+    "last_seen": "2026-12-10T07:59:01.6233619-07:00",
     "missed_runs": 0,
     "status": "active",
     "is_new": false,
@@ -1287,7 +1353,7 @@
     "features_text": "Bedrooms: Bedrooms: 3; Bedrooms On Main Level: 2; Bedrooms On Lower Level: 1; Primary Bedroom Level: Main Floor | Interior Features: Furnished; Pantry; Cable TV Available; Ceiling Fan(s); Wet Bar; Sheetrock; Wood; Elevator; Interior Amenities: Furnished,Pantry,Cable TV Available,Ceiling Fan(s),Wet Bar,Sheetrock,Wood,Elevator; Flooring: Linoleum, Luxury Vinyl; Window Features: Insulated Windows, Vinyl | Appliances: Refrigerator; Cooktop; Oven; Microwave; Dishwasher; Disposal; Washer; Dryer; Generator; Laundry Features: In Basement | Other Rooms: Basement Features: Finished, Full | Bathrooms: Full Bathrooms: 3 | Heating and Cooling: Heating Features: Central, Heat Pump; Heating: Yes; Number of Fireplaces: 1 | Exterior and Lot Features: Storage; Barn(s); Pond; Private Yard; Fire Pit; Detached Workshop; Elevator; Frontage Type: Creek; Roads: Paved,County Road | Garage and Parking: Driveway: Gravel; Parking Features: Garage | Land Info: Lot Size Acres: 6.39; Topography: Level, Gentle Sloping, Rolling Slope, Wooded; Lot Size Square Feet: 278348 | Other Property Info: Source Listing Status: Active; County: Fannin; Source Property Type: Residential; Public Survey Section: 1; Property Subtype: Residential | Building and Construction: Total Square Feet Living: 2880; Year Built: 1976; Building Exterior Type: Wood Siding, Stone, Stucco; Construction Materials: Frame, Block; New Construction: 2026-11-21T23:55:00; Property Age: 50; Roof: Metal; House Style: Ranch, Traditional; Total Below Grade Area: 1440; Year Built Details: Resale | Utilities: Sewer: Septic Tank; Water Source: Well",
     "details_fetched": true,
     "first_seen": "2026-12-01T19:58:48.2977496-07:00",
-    "last_seen": "2026-12-09T22:21:42.3533124-07:00",
+    "last_seen": "2026-12-10T07:59:01.6233619-07:00",
     "missed_runs": 0,
     "status": "active",
     "is_new": false,
@@ -1346,7 +1412,7 @@
     "features_text": "Bedrooms: Bedrooms: 4; Bedrooms On Main Level: 4; Bedroom 1 Features: Double Master Bedroom | Other Rooms: Total Rooms: 1 | Bathrooms: Total Bathrooms: 2.5; Full Bathrooms: 2; 1/2 Bathrooms: 1; Full Bathrooms On Main Level: 2; Half Bathrooms On Main Level: 1; Primary Bathroom Features: Separate Tub/Shower | Appliances: Dishwasher; Refrigerator; Laundry Features: Laundry Room | Heating and Cooling: Cooling Features: Ceiling Fan(s), Central Air; Fireplace Features: Wood Burning Stove; Heating Features: Central, Electric; Heating: Yes; Ceiling Fans: Yes | Kitchen and Dining: Dining Room Features: Open Concept; Kitchen Features: Eat-in Kitchen,View to Family Room | Interior Features: Flooring: Luxury Vinyl; Window Features: Insulated Windows, Shutters | Exterior and Lot Features: Private Entrance; Private Yard; Other Structures: Outbuilding; Patio And Porch Features: Covered, Front Porch; Road Frontage Type: Private Road; Road Surface Type: Gravel; Porch: Yes | Land Info: Additional Parcels: No; Land Lease: No; Lot Description: Front Yard, Private, Sloped; Lot Size Acres: 6.11; Lot Size Dimensions: x; Lot Size Source: Public Records; Lot Size Square Feet: 266152 | Garage and Parking: Parking Features: Driveway, Level Driveway | Home Features: View: Trees/Woods; Security Features: Fire Alarm, Smoke Detector(s) | Homeowners Association: Association: No; Calculated Total Monthly Association Fees: 0 | School Information: Elementary School: West Fannin; High School: Fannin - Other; Middle School: Fannin - Other | Other Property Info: Annual Tax Amount: 1871; Source Listing Status: Active; County: Fannin - GA; Directions: From the intersection of Hwy 515 and Hwy 5 in Blue Ridge, travel north on Hwy 5 for 3.7 miles. Turn left onto Hwy 2 and continue for 5.8 miles. Turn right onto Colwell Road. Continue approximately 2.5-3 miles and turn left onto Pine Tree Drive. Make sure your directions take you via Colwell Road! SIP; Tax Year: 2026; Source Property Type: Residential; Source Neighborhood: Quail Run; Parcel Number: 0018 C 01304; Postal City: Blue Ridge; Postal Code Plus 4: 5900; Subdivision: Quail Run; Property Subtype: Single Family Residence | Building and Construction: Total Square Feet Living: 1839; Year Built: 2007; Building Area Source: Public Records; Building Area Total: 1839; Common Walls: No Common Walls; Construction Materials: Vinyl Siding; Foundation Details: Concrete Perimeter, Slab; Levels: One; Property Age: 19; Property Attached: No; Property Condition: Resale; Roof: Shingle; Levels or Stories: One; Year Built Details: Resale; Architectural Style: Cottage, Country, Ranch | Utilities: Electric: 110 Volts, 220 Volts; Electric On Property: Yes; Sewer: Septic Tank; Cable Available; Electricity Available; Phone Available; Water Available; Water Source: Well",
     "details_fetched": true,
     "first_seen": "2026-12-01T19:58:48.2977496-07:00",
-    "last_seen": "2026-12-09T22:21:42.3533124-07:00",
+    "last_seen": "2026-12-10T07:59:01.6233619-07:00",
     "missed_runs": 0,
     "status": "active",
     "is_new": false,
@@ -1405,7 +1471,7 @@
     "features_text": "Bedrooms: Bedrooms: 3; Bedrooms On Main Level: 3 | Bathrooms: Total Bathrooms: 2; Full Bathrooms: 2; Bathrooms On Main Level: 2 | Interior Features: High Ceilings; Flooring: Hardwood, Tile; Window Features: Double Pane Windows | Appliances: Dishwasher; Refrigerator; Laundry Features: In Hall | Other Rooms: Bonus Room; Den; Family Room; Laundry | Heating and Cooling: Cooling Features: Central Air; Heating Features: Central, Electric; Heating: Yes; Number of Fireplaces: 1 | Waterfront and Water Access: Creek | Land Info: Land Lease: No; Lot Description: Pasture, Private; Lot Size Acres: 5.83; Lot Size Source: Public Records; Lot Size Square Feet: 253955 | Exterior and Lot Features: Other Structures: Barn(s) | Garage and Parking: Garage Spaces: 2; Parking Features: Garage; Parking Total: 2 | Home Features: View: Mountain(s); Security Features: Smoke Detector(s) | Homeowners Association: Association: No; Calculated Total Monthly Association Fees: 0 | School Information: Elementary School: Blackburn; High School: New Lumpkin; Middle School: Lumpkin | Other Property Info: Annual Tax Amount: 2244; Source Listing Status: Active; County: Lumpkin; Directions: GPS is best; Tax Year: 2025; Source Property Type: Residential; Source Neighborhood: Yahoola Valley; Parcel Number: 056 010; Subdivision: Yahoola Valley; Property Subtype: Single Family Residence | Building and Construction: Total Square Feet Living: 0; Year Built: 1994; Above Grade Finished Area Units: Square Feet; Below Grade Sqft Area Units: Square Feet; Building Area Units: Square Feet; Common Walls: No One Above, No One Below; Construction Materials: Wood Siding; Foundation Details: Slab; Levels: One; Living Area Source: Public Records; Living Area Units: Square Feet; Property Age: 32; Property Condition: Fixer; Roof: Composition; Levels or Stories: One; Year Built Details: Fixer; Architectural Style: Rustic, Ranch | Utilities: Electric: 220 Volts; Electric On Property: Yes; Sewer: Septic Tank; Electricity Available; Water Available; Water Source: Private, Well",
     "details_fetched": true,
     "first_seen": "2026-12-01T19:58:48.2977496-07:00",
-    "last_seen": "2026-12-09T22:21:42.3533124-07:00",
+    "last_seen": "2026-12-10T07:59:01.6233619-07:00",
     "missed_runs": 0,
     "status": "active",
     "is_new": false,
@@ -1464,7 +1530,7 @@
     "features_text": "Bedrooms: Bedrooms: 2; Primary Bedroom Level: Main Floor | Interior Features: Furnished; Cable TV Available; Ceiling Fan(s); Cathedral Ceiling(s); Interior Amenities: Furnished,Cable TV Available,Ceiling Fan(s),Cathedral Ceiling(s); Flooring: Wood, Carpet, Tile | Appliances: Laundry Features: Main Level | Other Rooms: Basement Features: Finished, Full | Bathrooms: Full Bathrooms: 3 | Heating and Cooling: Heating Features: Central, Electric, Wood Stove; Heating: Yes | Exterior and Lot Features: Frontage Type: Road; Roads: Paved,Private Road | Garage and Parking: Driveway: Asphalt; Parking Features: Garage, Driveway | Land Info: Lot Size Acres: 5.566; Topography: Level, Gentle Sloping; Lot Size Square Feet: 242455 | Home Features: View: Mountain(s), Year Round, Pasture, Trees/Woods | Other Property Info: Source Listing Status: Active; County: Union; Source Property Type: Residential; Source Neighborhood: Coffee Mountain Cove; Subdivision: Coffee Mountain Cove; Property Subtype: Residential | Building and Construction: Total Square Feet Living: 2119; Year Built: 1997; Building Exterior Type: Wood Siding; Construction Materials: Frame; New Construction: 2026-12-01T18:27:26; Property Age: 29; Roof: Metal; House Style: Cabin, Country, Rustic; Year Built Details: Resale; Vaulted Ceiling: Yes | Utilities: Sewer: Septic Tank; Water Source: Shared Well",
     "details_fetched": true,
     "first_seen": "2026-12-01T19:58:48.2977496-07:00",
-    "last_seen": "2026-12-09T22:21:42.3533124-07:00",
+    "last_seen": "2026-12-10T07:59:01.6233619-07:00",
     "missed_runs": 0,
     "status": "active",
     "is_new": false,
@@ -1521,7 +1587,7 @@
     "details_fetched": true,
     "first_seen": "2026-12-01T19:58:48.2977496-07:00",
     "last_seen": "2026-12-09T22:21:42.3533124-07:00",
-    "missed_runs": 0,
+    "missed_runs": 1,
     "status": "active",
     "is_new": false,
     "score": 30,
@@ -1576,7 +1642,7 @@
     "features_text": "Bedrooms: Bedrooms: 3; Bedrooms On Main Level: 3 | Bathrooms: Total Bathrooms: 2.5; Full Bathrooms: 2; 1/2 Bathrooms: 1; Bathrooms On Main Level: 2; Half Bathrooms On Lower Level: 1 | Interior Features: Double Vanity; Master On Main Level; Flooring: Vinyl; Window Features: Double Pane Windows | Appliances: Dishwasher; Disposal; Electric Water Heater; Gas Water Heater; Refrigerator; Tankless Water Heater; Washer; Laundry Features: In Basement | Other Rooms: Family Room; Great Room; Basement Description: Unfinished | Heating and Cooling: Cooling Features: Ceiling Fan(s), Central Air; Fireplace Features: Basement, Factory Built, Family Room; Heating Features: Central, Forced Air; Heating: Yes; Number of Fireplaces: 1; Ceiling Fans: Yes | Kitchen and Dining: Kitchen Features: Breakfast Area,Kitchen Island | Exterior and Lot Features: Balcony; Fencing: Fenced, Front Yard; Other Structures: Garage(s), Outbuilding, Shed(s); Patio And Porch Features: Deck; Deck: Yes | Land Info: Land Lease: No; Lot Description: Private; Lot Size Acres: 5.12; Lot Size Source: Public Records; Lot Size Square Feet: 223027 | Garage and Parking: Garage Spaces: 2; Parking Features: Garage; Parking Total: 2 | Homeowners Association: Association: No; Calculated Total Monthly Association Fees: 0 | School Information: Elementary School: R M Moore; High School: Cherokee; Middle School: Teasley | Other Property Info: Annual Tax Amount: 4240; Source Listing Status: Active; County: Cherokee; Directions: Use GPS; Tax Year: 2025; Source Property Type: Residential; Source Neighborhood: WALESKA WOODS; Parcel Number: 14N02 070; Subdivision: WALESKA WOODS; Property Subtype: Single Family Residence | Building and Construction: Total Square Feet Living: 2392; Year Built: 1992; Above Grade Finished Area: 1196; Above Grade Finished Area Units: Square Feet; BelowGradeFinishedArea: 1196; Below Grade Sqft Area Units: Square Feet; Building Area Total: 2392; Building Area Units: Square Feet; Common Walls: No Common Walls; Construction Materials: Wood Siding; Foundation Details: Block; Levels: One; Living Area Source: Public Records; Living Area Units: Square Feet; Property Age: 34; Property Attached: No; Property Condition: Updated/Remodeled; Roof: Composition; Levels or Stories: One; Total Above Grade Sqft Area: 1196; Total Below Grade Area: 1196; Year Built Details: Updated/Remodeled; Architectural Style: Ranch | Utilities: Electric: 220 Volts, Generator; Electric On Property: Yes; Sewer: Septic Tank; Electricity Available; Phone Available; Water Available; Water Source: Public | Home Features: Green Energy Efficient: Appliances, Doors, Roof, Thermostat; Security Features: Security System, Smoke Detector(s)",
     "details_fetched": true,
     "first_seen": "2026-12-01T19:58:48.2977496-07:00",
-    "last_seen": "2026-12-09T22:21:42.3533124-07:00",
+    "last_seen": "2026-12-10T07:59:01.6233619-07:00",
     "missed_runs": 0,
     "status": "active",
     "is_new": false,
@@ -1632,7 +1698,7 @@
     "features_text": "Bedrooms: Bedrooms: 2; Bedrooms On Upper Level: 2; Bedroom 1 Features: Oversized Master | Other Rooms: Total Rooms: 1; Bathroom; Kitchen; Laundry; Living Room; Master Bathroom; Master Bedroom | Bathrooms: Total Bathrooms: 1.5; Full Bathrooms: 1; 1/2 Bathrooms: 1; Half Bathrooms On Main Level: 1; Full Bathrooms On Upper Level: 1; Primary Bathroom Features: Double Vanity | Interior Features: Recessed Lighting; Walk-In Closet(s); Flooring: Carpet, Ceramic Tile, Laminate; Window Features: Double Pane Windows, Insulated Windows | Appliances: Dishwasher; Double Oven; Dryer; Electric Cooktop; Electric Oven; Electric Water Heater; Microwave; Range Hood; Refrigerator; Washer; Laundry Features: Laundry Room, Upper Level | Heating and Cooling: Cooling Features: Ceiling Fan(s), Central Air, Electric, Whole House Fan; Fireplace Features: Brick, Family Room, Living Room, Masonry, Wood Burning Stove; Heating Features: Central, Electric, Forced Air; Heating: Yes; Number of Fireplaces: 1; Ceiling Fans: Yes | Kitchen and Dining: Dining Room Features: Open Concept; Kitchen Features: Cabinets Stain,Country Kitchen,Eat-in Kitchen,Kitchen Island,Pantry,Stone Counters,View to Family Room | Exterior and Lot Features: Gas Grill; Lighting; Private Entrance; Private Yard; Storage; Other Structures: Barn(s), Outbuilding, Shed(s), Storage; Patio And Porch Features: Covered, Front Porch; Road Frontage Type: Private Road; Road Surface Type: Gravel; Porch: Yes | Land Info: Additional Parcels: No; Land Lease: No; Lot Description: Creek On Lot, Front Yard, Mountain Frontage, Private, Spring On Lot, Stream or River On Lot; Lot Size Acres: 5.0; Lot Size Dimensions: x; Lot Size Source: Public Records; Lot Size Square Feet: 217800 | Waterfront and Water Access: Creek | Garage and Parking: Parking Features: Driveway | Home Features: View: Creek/Stream, Trees/Woods; Other Equipment: TV Antenna; Security Features: Smoke Detector(s) | Homeowners Association: Association: No; Calculated Total Monthly Association Fees: 0 | School Information: Elementary School: Clear Creek - Gilmer; High School: Gilmer; Middle School: Clear Creek | Rental Info: Rent Frequency: Monthly | Other Property Info: Annual Tax Amount: 1371; Source Listing Status: Active; County: Gilmer - GA; Directions: From Hwy 515 at Hwy 53 intersection near McDonalds travel east to left on Burnt Mountain Road by Walgreens, Travel 4.5 miles to left on Price Creek Road East and travel 2.8 miles. Road will turn to gravel just past Sutton Road. Turn right onto Price Creek Trail and follow till it crosses the creek and look for driveway on right at post with 390 on it. Follow to end of winding driveway.; Tax Year: 2026; Ownership: Fee Simple; Source Property Type: Residential; Parcel Number: 3102-011D; Postal City: Talking Rock; Postal Code Plus 4: 2258; Property Subtype: Single Family Residence | Building and Construction: Total Square Feet Living: 1800; Year Built: 1995; Above Grade Finished Area: 970; BelowGradeFinishedArea: 830; Building Area Source: Appraiser; Building Area Total: 1800; Common Walls: No Common Walls; Construction Materials: Cement Siding, Concrete, Frame; Foundation Details: Block, Concrete Perimeter; Levels: Two; Property Age: 31; Property Attached: No; Property Condition: Updated/Remodeled; Roof: Shingle; Levels or Stories: Two; Total Above Grade Sqft Area: 970; Total Below Grade Area: 830; Year Built Details: Updated/Remodeled; Architectural Style: Country, Traditional | Utilities: Electric: 220 Volts, 220 Volts in Laundry; Electric On Property: Yes; Sewer: Septic Tank; Electricity Available",
     "details_fetched": true,
     "first_seen": "2026-12-03T18:40:50.3310377-07:00",
-    "last_seen": "2026-12-09T22:21:42.3533124-07:00",
+    "last_seen": "2026-12-10T07:59:01.6233619-07:00",
     "missed_runs": 0,
     "status": "active",
     "is_new": false,
@@ -1691,7 +1757,7 @@
     "features_text": "Bedrooms: Bedrooms: 3; Bedrooms On Main Level: 3 | Other Rooms: Total Rooms: 1; Basement; Sun Room; Basement Description: Partial | Bathrooms: Total Bathrooms: 3; Full Bathrooms: 3; Full Bathrooms On Main Level: 2; Full Bathrooms On Lower Level: 1 | Interior Features: Coffered Ceiling(s); Flooring: Carpet, Hardwood, Laminate | Appliances: Electric Oven; Electric Range; Range Hood; Refrigerator; Laundry Features: Laundry Room, Main Level, Mud Room | Heating and Cooling: Cooling Features: Ceiling Fan(s), Central Air, Electric; Fireplace Features: Family Room, Stone, Wood Burning Stove; Heating Features: Central, Electric; Heating: Yes; Number of Fireplaces: 1; Ceiling Fans: Yes | Kitchen and Dining: Kitchen Features: Country Kitchen | Land Info: Additional Parcels: No; Land Lease: No; Lot Description: Back Yard, Farm, Pasture; Lot Size Acres: 5.0; Lot Size Dimensions: 5; Lot Size Source: Owner; Lot Size Square Feet: 217800 | Pool and Spa: Pool Features: In Ground | Exterior and Lot Features: Fencing: Fenced; Other Structures: Barn(s), Outbuilding; Road Frontage Type: Highway; Road Surface Type: Asphalt | Garage and Parking: Parking Features: Driveway, Level Driveway, Parking Pad | Home Features: View: Rural | Homeowners Association: Association: No; Calculated Total Monthly Association Fees: 0 | School Information: Elementary School: Banks - Other; High School: Banks - Other; Middle School: Banks - Other | Amenities and Community Features: Horse Amenities: Barn, Hay Storage, Pasture | Other Property Info: Annual Tax Amount: 2553; Source Listing Status: Active; County: Banks - GA; Directions: GPS friendly; Tax Year: 2026; Source Property Type: Residential; Postal City: Maysville; Property Subtype: Single Family Residence | Building and Construction: Total Square Feet Living: 2850; Year Built: 1976; Building Area Source: Owner; Building Area Total: 2850; Common Walls: No Common Walls; Construction Materials: Brick, Lap Siding; Foundation Details: Block, Combination; Levels: One and One Half; Property Age: 50; Property Attached: No; Property Condition: Resale; Roof: Metal; Levels or Stories: One and One Half; Year Built Details: Resale; Architectural Style: Ranch | Utilities: Electric On Property: Yes; Sewer: Septic Tank; Electricity Available; Water Available; Water Source: Public",
     "details_fetched": true,
     "first_seen": "2026-12-01T19:58:48.2977496-07:00",
-    "last_seen": "2026-12-09T22:21:42.3533124-07:00",
+    "last_seen": "2026-12-10T07:59:01.6233619-07:00",
     "missed_runs": 0,
     "status": "active",
     "is_new": false,
@@ -1747,7 +1813,7 @@
     "features_text": "Bedrooms: Bedrooms: 3 | Bathrooms: Total Bathrooms: 3; Full Bathrooms: 2; 1/2 Bathrooms: 1 | Interior Features: Built-in Features; Ceiling Fan(s); High Ceilings; Open Floorplan; Walk-In Closet(s); Wet Bar; Master Downstairs; Flooring: Tile | Appliances: Refrigerator; Microwave; Cooktop; Dishwasher; Oven; Laundry Features: Electric Dryer Hookup, Washer Hookup | Heating and Cooling: Cooling Features: Central Air, Electric; Fireplace Features: Gas, Great Room; Heating Features: Central, Electric; Heating: Yes | Other Rooms: Basement Description: Crawl Space | Pool and Spa: Pool Features: In Ground; Pool Private: Yes | Garage and Parking: Covered Spaces: 3; Garage Spaces: 3; Parking Features: Detached, Driveway; Parking Total: 3 | Exterior and Lot Features: Patio And Porch Features: Patio, Porch, Screened; Patio: Yes; Porch: Yes | Land Info: Lot Description: Level, Cleared; Lot Size Acres: 5.0; Lot Size Dimensions: 5 acres +/-; Lot Size Source: Agent Calculated; Topography: Level, Cleared; Lot Size Square Feet: 217800 | Homeowners Association: Association: No; Calculated Total Monthly Association Fees: 0; Senior Community: No | School Information: Elementary School: Cherokee Ridge Elementary School; High School: LaFayette High School; Middle School: Saddle Ridge Elementary and Middle School | Other Property Info: Annual Tax Amount: 3388; Source Listing Status: Active; County: Walker County GA; Directions: From Chattanooga - through St Elmo, St Elmo Ave becomes Hwy 193, Turn left onto Garretts Chapel Rd, Turn right onto N Marble Top Rd, Slight left onto Lisbon Rd, Turn right onto Boss Rd. Boss Rd turns into Bonds Rd, house is on the left. OR - From downtown Chickamauga; South on Cove Rd (GA-341) approximately 3 miles. Turn right onto Bonds Rd. Property will be approximately .5 mile on right.; Source Property Type: Residential; Parcel Number: 0281 016 | Building and Construction: Total Square Feet Living: 2161; Year Built: 1990; Above Grade Finished Area Source: Assessor; Above Grade Finished Area Units: Square Feet; Below Grade Sqft Area Source: Assessor; Below Grade Sqft Area Units: Square Feet; Building Area Source: Assessor; Building Area Total: 2161; Building Area Units: Square Feet; Construction Materials: Vinyl Siding; Foundation Details: Block; Levels: Three Or More; Living Area Source: Assessor; Living Area Units: Square Feet; Property Age: 36; Roof: Metal; Levels or Stories: 1; Year Built Details: Existing; Architectural Style: Ranch | Utilities: Sewer: Septic Tank; Electricity Available; Water Available; Water Source: Public | Home Features: Green Energy Efficient: Water Heater, Windows; Security Features: Smoke Detector(s)",
     "details_fetched": true,
     "first_seen": "2026-12-01T19:58:48.2977496-07:00",
-    "last_seen": "2026-12-09T22:21:42.3533124-07:00",
+    "last_seen": "2026-12-10T07:59:01.6233619-07:00",
     "missed_runs": 0,
     "status": "active",
     "is_new": false,
@@ -1803,7 +1869,7 @@
     "features_text": "Bedrooms: Bedrooms: 3; Bedrooms On Main Level: 1 | Bathrooms: Total Bathrooms: 2.5; Full Bathrooms: 2; 1/2 Bathrooms: 1; Bathrooms On Main Level: 1 | Interior Features: Beamed Ceilings; Master On Main Level; Vaulted Ceiling(s); Walk-In Closet(s); Wet Bar; Flooring: Hardwood | Appliances: Dishwasher; Refrigerator; Laundry Features: In Kitchen | Other Rooms: Bonus Room; Laundry; Basement Description: Bath Finished | Heating and Cooling: Cooling Features: Central Air, Zoned; Fireplace Features: Basement, Living Room, Wood Burning Stove; Heating Features: Central; Heating: Yes; Number of Fireplaces: 2 | Kitchen and Dining: Kitchen Features: Breakfast Area | Pool and Spa: Pool Features: In Ground | Waterfront and Water Access: Creek | Garage and Parking: Attached Garage: Yes; Garage Spaces: 2; Parking Features: Garage, Basement, Garage Door Opener; Parking Total: 2 | Exterior and Lot Features: Fencing: Back Yard; Other Structures: Shed(s); Patio And Porch Features: Deck; Deck: Yes | Land Info: Land Lease: No; Lot Description: Private, Sloped; Lot Size Acres: 5.0; Lot Size Source: Owner; Vegetation: Wooded; Lot Size Square Feet: 217800 | Homeowners Association: Association: No; Calculated Total Monthly Association Fees: 0 | School Information: Elementary School: Chestatee; High School: East Forsyth; Middle School: Little Mill | Other Property Info: Annual Tax Amount: 5389; Source Listing Status: Active; County: Forsyth; Directions: North on GA 400, Right heading East on Hwy 53, Right on Chestatee Heights Rd, Driveway on Right.; Tax Year: 2025; Source Property Type: Residential; Source Neighborhood: Chestatee Heights; Parcel Number: 314 162; Subdivision: Chestatee Heights; Property Subtype: Cabin,Single Family Residence | Building and Construction: Total Square Feet Living: 0; Year Built: 1991; Above Grade Finished Area Units: Square Feet; Below Grade Sqft Area Units: Square Feet; Building Area Units: Square Feet; Common Walls: No Common Walls; Construction Materials: Wood Siding; Levels: Two; Living Area Source: Owner; Living Area Units: Square Feet; Property Age: 35; Property Attached: No; Property Condition: Resale; Roof: Metal; Levels or Stories: Two; Year Built Details: Resale; Vaulted Ceiling: Yes; Architectural Style: Rustic | Utilities: Electric: 220 Volts; Electric On Property: Yes; Sewer: Septic Tank; Cable Available; Electricity Available; Phone Available; Water Available; Water Source: Well",
     "details_fetched": true,
     "first_seen": "2026-12-01T19:58:48.2977496-07:00",
-    "last_seen": "2026-12-09T22:21:42.3533124-07:00",
+    "last_seen": "2026-12-10T07:59:01.6233619-07:00",
     "missed_runs": 0,
     "status": "active",
     "is_new": false,
@@ -1818,62 +1884,6 @@
       "barn": "...heart pine floors salvaged from a 19th-century Augusta barn, exposed wood beams, adjustable skylights, and dramati..."
     },
     "has_internet": false
-  },
-  {
-    "key": "240 bert rd ne|rome|30161",
-    "street": "240 Bert Rd NE",
-    "city": "Rome",
-    "state": "GA",
-    "zip": "30161",
-    "county": "",
-    "lat": 34.314584,
-    "lon": -85.097048,
-    "price": 499500,
-    "prev_price": null,
-    "price_drop": 0,
-    "price_history": [
-      {
-        "date": "2026-12-01",
-        "price": 499500
-      }
-    ],
-    "beds": 3,
-    "baths": 2,
-    "sqft": 1843,
-    "acres": 8,
-    "property_type": "single_family",
-    "year_built": 2017,
-    "list_date": "2026-11-12T14:45:05Z",
-    "photo_url": "https://ap.rdcpix.com/e6781be20adaa3ce14c531331fa5f880l-m2979974246od-w1024_h768.webp",
-    "sources": [
-      "realty_in_us"
-    ],
-    "source_ids": {
-      "realty_in_us": "6027864065"
-    },
-    "urls": {
-      "realty_in_us": "https://www.realtor.com/realestateandhomes-detail/240-Bert-Rd-NE_Rome_GA_30161_M60278-64065"
-    },
-    "tags": [],
-    "description": "Beautifully maintained one-level ranch built in 2017 on 8 acres across 2 lots in the Model School District. Close to Model High School and close in to town. Split 3BR/2BA floor plan with hardwood and tile flooring. Kitchen is amazing with stainless appliances, designer granite countertops and large walk-in pantry. Wheelchair-accessible doors and primary shower, plus double sinks in the primary bath. Covered rear porch overlooks a peaceful valley with plenty of space to entertain. Three workshops, two with power, offer room for hobbies, projects, and storage. A rare mini-farm opportunity near town. Safe and sound in storms with a natural gas generator!! Call me or text me for your private showing.",
-    "features_text": "Bedrooms: Bedrooms: 3; Bedrooms On Main Level: 3 | Bathrooms: Total Bathrooms: 2; Full Bathrooms: 2; Bathrooms On Main Level: 2 | Interior Features: Double Vanity; Master On Main Level; Separate Shower; Split Bedroom Plan; Tile Bath; Vaulted Ceiling(s); Walk-In Closet(s); Flooring: Hardwood, Tile; Window Features: Double Pane Windows, Window Treatments | Appliances: Convection Oven; Cooktop; Dishwasher; Disposal; Electric Water Heater; Ice Maker; Microwave; Refrigerator; Stainless Steel Appliance(s); Laundry Features: Mud Room | Other Rooms: Great Room; Laundry; Basement Description: Crawl Space | Heating and Cooling: Cooling Features: Ceiling Fan(s), Central Air; Fireplace Features: Gas Log; Heating Features: Central, Forced Air, Natural Gas; Heating: Yes; Number of Fireplaces: 1; Ceiling Fans: Yes | Kitchen and Dining: Kitchen Features: Breakfast Bar,Country Kitchen,Kitchen Island,Solid Surface Counters,Walk-in Pantry | Land Info: Land Lease: No; Lot Description: Corner Lot, Level, Open Lot, Pasture, Sloped; Lot Size Acres: 8.0; Lot Size Source: Owner; Lot Size Square Feet: 348480 | Exterior and Lot Features: Patio And Porch Features: Porch; Porch: Yes | Garage and Parking: Parking Features: Garage, Kitchen Level, Garage Door Opener | Homeowners Association: Association: No; Calculated Total Monthly Association Fees: 0 | School Information: Elementary School: Model; High School: Model; Middle School: Model | Other Property Info: Annual Tax Amount: 3000; Source Listing Status: Active; County: Floyd; Directions: Old Calhoun Rd to Left On Dempsey to Right on Bert. House sits nicely atop a small hill on the right side of Bert Road.; Tax Year: 2026; Source Property Type: Residential; Parcel Number: L11Z 029A; Property Subtype: Single Family Residence | Building and Construction: Total Square Feet Living: 1843; Year Built: 2017; Above Grade Finished Area: 1843; Above Grade Finished Area Units: Square Feet; Below Grade Sqft Area Units: Square Feet; Building Area Total: 1843; Building Area Units: Square Feet; Construction Materials: Concrete; Foundation Details: Block; Levels: One; Living Area Source: Appraiser; Living Area Units: Square Feet; Property Age: 9; Property Condition: Resale; Roof: Composition; Levels or Stories: One; Total Above Grade Sqft Area: 1843; Year Built Details: Resale; Vaulted Ceiling: Yes; Architectural Style: Ranch | Utilities: Electric: 220 Volts; Electric On Property: Yes; Sewer: Public Sewer; Electricity Available; High Speed Internet; Natural Gas Available; Water Source: Public",
-    "details_fetched": true,
-    "first_seen": "2026-12-01T19:58:48.2977496-07:00",
-    "last_seen": "2026-12-09T05:15:56.8530193-07:00",
-    "missed_runs": 1,
-    "status": "active",
-    "is_new": false,
-    "score": 15,
-    "bonuses": [
-      "Internet"
-    ],
-    "has_ideal_acres": false,
-    "has_fiber": false,
-    "has_barn": false,
-    "bonus_snippets": {
-      "internet": "...erty: Yes; Sewer: Public Sewer; Electricity Available; High Speed Internet; Natural Gas Available; Water Source: Public"
-    },
-    "has_internet": true
   },
   {
     "key": "124 s stewart ln|risingfawn|30738",
@@ -1902,23 +1912,26 @@
     "list_date": "12/09/2026 18:01:36",
     "photo_url": "https://ap.rdcpix.com/1c08b1382141e5fceaffcba2608619ael-m3501324467od-w1024_h768.webp",
     "sources": [
-      "realty_in_us"
+      "realty_in_us",
+      "zillow"
     ],
     "source_ids": {
-      "realty_in_us": "5085445492"
+      "realty_in_us": "5085445492",
+      "zillow": "89945816"
     },
     "urls": {
-      "realty_in_us": "https://www.realtor.com/realestateandhomes-detail/124-S-Stewart-Ln_Rising-Fawn_GA_30738_M50854-45492"
+      "realty_in_us": "https://www.realtor.com/realestateandhomes-detail/124-S-Stewart-Ln_Rising-Fawn_GA_30738_M50854-45492",
+      "zillow": "https://www.zillow.com/homedetails/124-S-Stewart-Ln-Rising-Fawn-GA-30738/89945816_zpid/"
     },
     "tags": [],
     "description": "Spanning 7.17 level-to-gently rolling acres across two individual parcels, this rare, turnkey sanctuary brings effortless luxury to the gated, nature-loving community of Cloudland at Lookout Mountain. Situated in a quiet cul-de-sac, this immaculate three-story expansive, log chalet cabin needs absolutely nothing-offering total peace of mind with a brand-new energy-saving HVAC system, a solid new roof, sound mechanicals, an American Home Shield warranty, and a complete binder cataloging all improvements alongside the original blueprints. Step inside to a smart, open floor plan bathed in natural light, featuring soaring vaulted ceilings open to the loft above, the warm ambiance of natural wood, and a rock-adorned corner gas fireplace. The large country kitchen is built for entertaining with friends and family, anchored by a stone-accented wrap-around island, genuine butcher-block countertops, and a real copper farmhouse sink. The main-level primary suite is a true retreat. The primary bedroom enjoys the main floor all to itself, with California style walk-in closet, double vanity is custom tiled, walk-in shower with built in bench, and jetted soaking tub. Upstairs, you will find bedrooms two and three, a full bathroom, a charming loft sitting area, and the control pad for the whole-house alarm system. Downstairs, the ground-floor great room is a perfect recreation room, den, playroom, excercise area or whatever suits your needs. It provides a generous storage room and a working pot-belly wood stove whose heat naturally rises to warm the upper living areas during colder months. This home is built to last on a masonry and stonework foundation that ensures no logs touch the earth, the exterior logs have been meticulously maintained by the owners and convey with a transferable pest-free guarantee. Outdoors, an inviting and massive wrap-around front porch leads to an expansive, party-ready back patio where you can soak in the multi-person jacuzzi spa, unwind by the stone fire pit, recharge beside the adorable fish pond. The yard features a chain-link fenced area up by the deck. Wtih home situated on Lot 37 (3.69 acres) and the sale including adjoining Lot 36 (3.48 acres) for your privacy or potential investiment, you have abundant space for gardening and watching local wildlife. Surrounded by upscale country charm with lantern-lined roads, elegant fencing, and manicured landscaping, the neighborhood properties adjoin community walking trails that connect directly to Cloudland Canyon State Park-a dream for hikers and nature lovers. You are also just minutes from McLemore Resort and Golf Club, world-class dining, Ruby Falls, Rock City, and Lula Lake, all within an easy 20-mile drive of vibrant downtown Chattanooga.",
     "features_text": "Other Rooms: Total Rooms: 1; Basement; Family Room; Great Room; Basement Description: Finished | Appliances: Dishwasher; Dryer; Gas Oven; Microwave; Refrigerator; Washer; Laundry Features: Laundry Room | Bedrooms: Bedrooms: 3; Bedrooms On Main Level: 1; Bedrooms On Upper Level: 2; Bedroom 1 Features: Master on Main | Bathrooms: Total Bathrooms: 2.5; Full Bathrooms: 2; 1/2 Bathrooms: 1; Full Bathrooms On Main Level: 1; Half Bathrooms On Main Level: 1; Full Bathrooms On Upper Level: 1; Primary Bathroom Features: Double Vanity | Interior Features: Beamed Ceilings; Cathedral Ceiling(s); Double Vanity; High Speed Internet; Sauna; Walk-In Closet(s); Flooring: Hardwood, Tile; Window Features: Window Treatments | Heating and Cooling: Cooling Features: Ceiling Fan(s), Central Air, Electric; Fireplace Features: Basement, Gas Log, Great Room, Wood Burning Stove; Heating Features: Central, Electric; Heating: Yes; Number of Fireplaces: 2; Ceiling Fans: Yes | Kitchen and Dining: Dining Room Features: Seats 12+; Kitchen Features: Breakfast Bar,Cabinets Stain,Country Kitchen,Kitchen Island,Other Surface Counters,Pantry,View to Family Room | Exterior and Lot Features: Awning(s); Garden; Lighting; Rain Gutters; Rear Stairs; Fencing: Back Yard, Chain Link; Other Structures: Kennel/Dog Run, Shed(s); Patio And Porch Features: Breezeway, Covered, Deck, Patio, Wrap Around; Road Frontage Type: County Road, Private Road; Road Surface Type: Asphalt; Patio: Yes; Deck: Yes | Land Info: Additional Parcels Description: 0480000136; Additional Parcels: Yes; Land Lease: No; Lot Description: Back Yard, Cul-De-Sac, Front Yard, Irregular Lot, Landscaped, Level; Lot Size Acres: 7.17; Lot Size Dimensions: 600x270x730x910; Lot Size Source: Owner; Lot Size Square Feet: 312325 | Garage and Parking: Attached Garage: Yes; Covered Spaces: 2; Garage Spaces: 2; Parking Features: Attached, Driveway, Garage, Garage Door Opener, Garage Faces Side, Parking Pad | Pool and Spa: Spa Features: Private; Spa: Yes | Home Features: View: Rural, Trees/Woods; Green Energy Efficient: HVAC; Security Features: Security Gate, Security System Owned | Homeowners Association: Association: Yes; Association Fee: 1300; Association Fee Frequency: Annually; Calculated Total Monthly Association Fees: 108; Association Phone: 2396820758 | School Information: Elementary School: Dade; High School: Dade County; Middle School: Dade | Amenities and Community Features: Community Features: Gated, Homeowners Assoc, Street Lights | Rental Info: Rent Frequency: Monthly | Other Property Info: Annual Tax Amount: 382; Source Listing Status: Active; County: Dade - GA; Directions: Take Broad St to TN-58 S/Ochs Hwy. Continue onto GA-157 S/Red Riding Hood Trl as you cross into Georgia. Merge onto GA-189 S/ScenicHwy and continue for about 13.5 miles. Turn left onto Hampton Way to enter the Cloudland at Lookout community. At the intersection, turnonto Stewart Lane to arrive at the property. Turn right onto Hampton Way (community entrance). At the intersection, turn onto StewartLane to arrive at the property.; Tax Year: 2026; Source Property Type: Residential; Home Warranty: Yes; Source Neighborhood: Cloudland Lookout; Parcel Number: 048-00-001-37; Postal City: Rising Fawn; Postal Code Plus 4: 4309; Subdivision: Cloudland Lookout; Property Subtype: Single Family Residence | Building and Construction: Total Square Feet Living: 2434; Year Built: 2007; Building Area Source: Owner; Building Area Total: 2434; Common Walls: No Common Walls; Construction Materials: Concrete, Log, Stone; Foundation Details: Concrete Perimeter, Slab; Levels: Three Or More; Property Age: 19; Property Attached: No; Property Condition: Updated/Remodeled; Roof: Shingle; Levels or Stories: Three Or More; Year Built Details: Updated/Remodeled; Vaulted Ceiling: Yes; Architectural Style: Chalet, Farmhouse, Ranch, Rustic | Utilities: Electric: 110 Volts, 220 Volts, 220 Volts in Garage; Electric On Property: Yes; Sewer: Septic Tank; Electricity Available; Phone Available; Underground Utilities; Water Available; Water Source: Public",
     "details_fetched": true,
     "first_seen": "2026-12-09T22:21:42.3533124-07:00",
-    "last_seen": "2026-12-09T22:21:42.3533124-07:00",
+    "last_seen": "2026-12-10T07:59:01.6233619-07:00",
     "missed_runs": 0,
     "status": "active",
-    "is_new": true,
+    "is_new": false,
     "score": 15,
     "bonuses": [
       "Internet"
@@ -1958,20 +1971,23 @@
     "list_date": "12/08/2026 18:57:18",
     "photo_url": "https://ap.rdcpix.com/8e4ba16b9b269c58415f41608b59a15cl-m1059592628od-w1024_h768.webp",
     "sources": [
-      "realty_in_us"
+      "realty_in_us",
+      "zillow"
     ],
     "source_ids": {
-      "realty_in_us": "6176033940"
+      "realty_in_us": "6176033940",
+      "zillow": "113528082"
     },
     "urls": {
-      "realty_in_us": "https://www.realtor.com/realestateandhomes-detail/2081-Gallatin-Rd_Young-Harris_GA_30582_M61760-33940"
+      "realty_in_us": "https://www.realtor.com/realestateandhomes-detail/2081-Gallatin-Rd_Young-Harris_GA_30582_M61760-33940",
+      "zillow": "https://www.zillow.com/homedetails/2081-Gallatin-Rd-Young-Harris-GA-30582/113528082_zpid/"
     },
     "tags": [],
     "description": "Perched in a premier hilltop setting at the end of a quiet cul-de-sac, this spacious yet cozy 2 bedroom, 2 bath Craftsman-style retreat sits on 5.98 private acres and captures breathtaking long-range views of the Blue Ridge Mountains. Surrounded by pristine forest in a peaceful subdivision, this \"Sweet Mountain Home\" offers the perfect balance of seclusion and comfort. Inside, an open-concept floor plan seamlessly connects the kitchen, dining, and living areas, all bathed in natural light from oversized windows and a stunning panoramic fixed window that perfectly frames the mountain vistas. Cathedral ceilings, white oak hardwood floors, and a dramatic floor-to-ceiling stone gas fireplace create a warm yet impressive living space. The U-shaped kitchen features wood cabinetry, stainless steel appliances, granite countertops, and a convenient breakfast bar. The primary suite is a true sanctuary with mountain views, a distinctive semi-circular transom window ideal for stargazing, and a spa-like bath complete with a custom-tiled glass shower, jetted garden tub positioned to soak in the scenery, dual vanities, and a generous walk-in closet. A spacious guest bedroom overlooks the forest and is complemented by a full bath. Outdoor living is unmatched with an expansive L-shaped deck wrapping from west to north-your front-row seat to unforgettable North Georgia and Tennessee sunsets. The 5acres borders Bluebird Lane, a National Forest gravel road, providing exceptional privacy and a secondary access point. A trail on the property connects the house to that road. This low-maintenance woodland lot serves as both a valuable privacy buffer and practical emergency egress, enhancing the overall property value. A gravel driveway and tool shed complete this exceptional mountain escape.",
     "features_text": "Bedrooms: Bedrooms: 2; Bedrooms On Main Level: 2 | Bathrooms: Total Bathrooms: 2; Full Bathrooms: 2; Bathrooms On Main Level: 2 | Interior Features: Master On Main Level; Separate Shower; Soaking Tub; Tile Bath; Vaulted Ceiling(s); Walk-In Closet(s); Flooring: Hardwood, Tile | Appliances: Dishwasher; Dryer; Microwave; Range; Refrigerator; Washer; Laundry Features: Laundry Closet | Other Rooms: Family Room | Heating and Cooling: Cooling Features: Ceiling Fan(s), Central Air; Fireplace Features: Gas Log; Heating Features: Central; Heating: Yes; Number of Fireplaces: 1; Ceiling Fans: Yes | Kitchen and Dining: Dining Room Features: Dining Rm/Living Rm Combo; Kitchen Features: Country Kitchen,Kitchen Island,Solid Surface Counters | Land Info: Land Lease: No; Lot Description: Level, Sloped; Lot Size Acres: 5.98; Lot Size Source: Public Records; Vegetation: Grassed, Partially Wooded, Wooded; Lot Size Square Feet: 260489 | Exterior and Lot Features: Other Structures: Shed(s); Patio And Porch Features: Deck, Patio; Patio: Yes; Deck: Yes | Garage and Parking: Parking Features: Kitchen Level | Home Features: View: Mountain(s) | Homeowners Association: Association: Yes; Association Fee: 215; Association Fee Frequency: Annually; Calculated Total Monthly Association Fees: 18 | School Information: Elementary School: Towns County; High School: Towns; Middle School: Towns | Other Property Info: Annual Tax Amount: 694; Source Listing Status: Active; County: Towns; Directions: From traffic light in Young Harris go Hwy 66 North 3.5 to LEFT on Gum Log Rd. Continue approx. 3 miles to LEFT on Gibson Rd. Continue to LEFT on Sharron's Way to entrance of Ridgeview Mountain Subdivision. Veer right , go up the hill all the way to end of street.; Tax Year: 2025; Source Property Type: Residential; Source Neighborhood: Ridge View Mountain; Parcel Number: 0002 211; Subdivision: Ridge View Mountain; Property Subtype: Single Family Residence | Building and Construction: Total Square Feet Living: 1497; Year Built: 2010; Above Grade Finished Area: 1497; Above Grade Finished Area Units: Square Feet; Below Grade Sqft Area Units: Square Feet; Building Area Total: 1497; Building Area Units: Square Feet; Construction Materials: Concrete; Levels: One; Living Area Source: Public Records; Living Area Units: Square Feet; Property Age: 16; Property Condition: Resale; Roof: Composition; Levels or Stories: One; Total Above Grade Sqft Area: 1497; Year Built Details: Resale; Vaulted Ceiling: Yes; Architectural Style: Contemporary, Rustic, Ranch, Traditional | Utilities: Sewer: Septic Tank; High Speed Internet; Water Source: Public",
     "details_fetched": true,
     "first_seen": "2026-12-08T18:04:13.3126308-07:00",
-    "last_seen": "2026-12-09T22:21:42.3533124-07:00",
+    "last_seen": "2026-12-10T07:59:01.6233619-07:00",
     "missed_runs": 0,
     "status": "active",
     "is_new": false,
@@ -2027,7 +2043,7 @@
     "features_text": "Bedrooms: Bedrooms: 3; Bedrooms On Main Level: 2; Bedrooms On Lower Level: 1 | Bathrooms: Total Bathrooms: 3; Full Bathrooms: 3; Bathrooms On Main Level: 2; Full Bathrooms On Lower Level: 1 | Interior Features: Beamed Ceilings; Bookcases; High Ceilings; Master On Main Level; Tile Bath; Vaulted Ceiling(s); Walk-In Closet(s); Flooring: Hardwood, Tile; Window Features: Double Pane Windows, Skylight(s), Window Treatments | Appliances: Cooktop; Dishwasher; Dryer; Electric Water Heater; Ice Maker; Microwave; Range; Refrigerator; Stainless Steel Appliance(s); Laundry Features: In Hall | Other Rooms: Laundry; Office; Basement Description: Bath Finished | Heating and Cooling: Cooling Features: Ceiling Fan(s), Electric; Fireplace Features: Family Room, Gas Log; Heating Features: Propane; Heating: Yes; Number of Fireplaces: 1; Ceiling Fans: Yes | Kitchen and Dining: Kitchen Features: Breakfast Bar,Kitchen Island,Second Kitchen,Solid Surface Counters | Exterior and Lot Features: Garden; Other Structures: Gazebo; Patio And Porch Features: Deck, Patio, Porch; Patio: Yes; Porch: Yes; Deck: Yes | Garage and Parking: Attached Garage: Yes; Garage Spaces: 1; Parking Features: Garage, Attached, Basement, Kitchen Level, Garage Door Opener; Parking Total: 1 | Land Info: Land Lease: No; Lot Description: Level, Sloped; Lot Size Acres: 5.5; Lot Size Source: Public Records; Vegetation: Wooded; Lot Size Square Feet: 239580 | Home Features: View: Mountain(s), Seasonal View | Homeowners Association: Association: No; Calculated Total Monthly Association Fees: 0 | School Information: Elementary School: Jack P Nix; High School: White; Middle School: White | Other Property Info: Annual Tax Amount: 3171; Source Listing Status: Active; County: White; Directions: Travel on 129 N then turn left on Adair Mill, travel for about 1.1 miles then driveway will be on the left. Look for sign. GPS friendly; Tax Year: 24; Source Property Type: Residential; Parcel Number: 018 121; Property Subtype: Single Family Residence | Building and Construction: Total Square Feet Living: 3065; Year Built: 2013; Above Grade Finished Area: 2265; Above Grade Finished Area Units: Square Feet; BelowGradeFinishedArea: 800; Below Grade Sqft Area Units: Square Feet; Building Area Total: 3065; Building Area Units: Square Feet; Construction Materials: Concrete; Levels: Two; Living Area Units: Square Feet; Property Age: 13; Property Condition: Resale; Roof: Composition; Levels or Stories: Two; Total Above Grade Sqft Area: 2265; Total Below Grade Area: 800; Year Built Details: Resale; Vaulted Ceiling: Yes; Architectural Style: Rustic | Utilities: Electric: 220 Volts; Electric On Property: Yes; Sewer: Septic Tank; Electricity Available; High Speed Internet; Phone Available; Propane; Underground Utilities; Water Available; Water Source: Well",
     "details_fetched": true,
     "first_seen": "2026-12-03T18:40:50.3310377-07:00",
-    "last_seen": "2026-12-09T22:21:42.3533124-07:00",
+    "last_seen": "2026-12-10T07:59:01.6233619-07:00",
     "missed_runs": 0,
     "status": "active",
     "is_new": false,
@@ -2083,7 +2099,7 @@
     "features_text": "Bedrooms: Bedrooms: 3; Bedrooms On Main Level: 1; Bedrooms On Lower Level: 2 | Bathrooms: Total Bathrooms: 4; Full Bathrooms: 4; Bathrooms On Main Level: 2; Full Bathrooms On Lower Level: 2 | Interior Features: Double Vanity; High Ceilings; In-Law Floorplan; Master On Main Level; Roommate Plan; Separate Shower; Tile Bath; Walk-In Closet(s); Flooring: Hardwood, Laminate, Tile | Appliances: Dishwasher; Disposal; Dryer; Gas Water Heater; Microwave; Range; Refrigerator; Washer; Laundry Features: Laundry Closet, Upper Level | Other Rooms: Bonus Room; Den; Exercise Room; Basement Description: Bath Finished; Exercise Room: Yes | Heating and Cooling: Cooling Features: Ceiling Fan(s), Electric; Fireplace Features: Living Room; Heating Features: Electric; Heating: Yes; Number of Fireplaces: 1; Ceiling Fans: Yes | Kitchen and Dining: Dining Room Features: Dining Rm/Living Rm Combo; Kitchen Features: Breakfast Bar,Kitchen Island,Solid Surface Counters | Land Info: Land Lease: No; Lot Description: Level, Private, Sloped; Lot Size Acres: 5.18; Lot Size Source: Public Records; Vegetation: Partially Wooded; Lot Size Square Feet: 225641 | Exterior and Lot Features: Other Structures: Shed(s); Patio And Porch Features: Porch, Screened; Porch: Yes | Garage and Parking: Open Parking: Yes; Parking Features: Parking Pad | Home Features: View: Mountain(s) | Homeowners Association: Association: No; Calculated Total Monthly Association Fees: 0 | School Information: Elementary School: Clear Creek; High School: Gilmer; Middle School: Clear Creek | Other Property Info: Annual Tax Amount: 2403; Source Listing Status: Active; County: Gilmer; Directions: Take Hwy 52 and head East. Travel approx. 5 miles and turn left on Big Creek Rd. Travel 1.8 miles and turn right on Holt Bridge Rd and then continue for approx. 7.5 miles on Roy Rd (Holt turns into Roy Rd). Turn left on E. New Hope Rd and travel 1 mile then turn right on Fowler Rd. Travel 0.3 miles and turn right on Rising Star. Property is on the left. SIP.; Tax Year: 2026; Source Property Type: Residential; Source Neighborhood: Twiggs II; Parcel Number: 3150E 028; Subdivision: Twiggs II; Property Subtype: Cabin,Single Family Residence | Building and Construction: Total Square Feet Living: 1848; Year Built: 1981; Above Grade Finished Area: 1848; Above Grade Finished Area Units: Square Feet; Below Grade Sqft Area Units: Square Feet; Building Area Total: 1848; Building Area Units: Square Feet; Construction Materials: Wood Siding; Foundation Details: Slab; Levels: Two; Living Area Source: Public Records; Living Area Units: Square Feet; Property Age: 45; Property Condition: Updated/Remodeled; Roof: Composition; Levels or Stories: Two; Total Above Grade Sqft Area: 1848; Year Built Details: Updated/Remodeled; Architectural Style: Rustic, Craftsman, Ranch | Utilities: Electric On Property: Yes; Sewer: Septic Tank; Electricity Available; High Speed Internet; Propane; Water Available; Water Source: Well",
     "details_fetched": true,
     "first_seen": "2026-12-01T19:58:48.2977496-07:00",
-    "last_seen": "2026-12-09T22:21:42.3533124-07:00",
+    "last_seen": "2026-12-10T07:59:01.6233619-07:00",
     "missed_runs": 0,
     "status": "active",
     "is_new": false,
@@ -2098,6 +2114,58 @@
       "internet": "...perty: Yes; Sewer: Septic Tank; Electricity Available; High Speed Internet; Propane; Water Available; Water Source: Well"
     },
     "has_internet": true
+  },
+  {
+    "key": "0 lake kathy rd|tunnelhill|30755",
+    "street": "0 Lake Kathy Rd",
+    "city": "Tunnel Hill",
+    "state": "GA",
+    "zip": "30755",
+    "county": "Whitfield County",
+    "lat": 34.88046,
+    "lon": -85.00694,
+    "price": 525000.0,
+    "prev_price": null,
+    "price_drop": 0,
+    "price_history": [
+      {
+        "date": "2026-12-10",
+        "price": 525000.0
+      }
+    ],
+    "beds": 3,
+    "baths": 3,
+    "sqft": 2100,
+    "acres": 5.0,
+    "property_type": "single_family",
+    "year_built": 2027,
+    "list_date": "",
+    "photo_url": "https://photos.zillowstatic.com/fp/cda13f67baf88629f39cf9e0be639895-p_e.jpg",
+    "sources": [
+      "zillow"
+    ],
+    "source_ids": {
+      "zillow": "447544443"
+    },
+    "urls": {
+      "zillow": "https://www.zillow.com/homedetails/0-Lake-Kathy-Rd-Tunnel-Hill-GA-30755/447544443_zpid/"
+    },
+    "tags": [],
+    "description": "Welcome to Lot 1 Lake Kathy Rd in Tunnel Hill. This new construction home, to be built by Ohana Homes, features 3 bedrooms, 2.5 baths, a bonus room, and 2,100 square feet on two levels, with the primary suite on the main floor, all sitting on 5 acres.\r\n\r\nThe front door opens into a foyer that leads straight into the great room, which has a fireplace and windows looking out to the back porch. The kitchen is open to the great room and has a large island with seating, a walk-in pantry, and plenty of counter space. The dining area has windows on two sides and a door out to the covered back porch.\r\n\r\nThe primary bedroom is on the main level and has its own bathroom with a double vanity, a separate shower, a soaking tub, a private water closet, and a large walk-in closet. There is a half bath for guests off the foyer, and the laundry room is right off the garage entry.\r\n\r\nUpstairs, there are two more bedrooms that share a full hall bath. There is also a bonus room that works well as an office, playroom, or media room.\r\n\r\nOutside, there is a covered front porch, a covered back porch, and an attached 2-car garage. With 5 acres, you have room to spread out, plant a garden, or add a shop down the road.\r\n\r\nThis home is ideal for a family that wants new construction and land without a big price tag. Tunnel Hill gives you a quieter setting with easy access to I-75, Dalton, and Ringgold. This home is to be built, with an estimated completion in summer 2027, and photos are renderings for illustration only. Reach out today to walk the lot and talk through the plan.",
+    "features_text": "17 hours ago utilities: Electricity Available, Water Available | exteriorFeatures: Rain Gutters | parkingFeatures: Driveway, Garage, Garage Faces Front",
+    "details_fetched": true,
+    "first_seen": "2026-12-10T07:59:01.6233619-07:00",
+    "last_seen": "2026-12-10T07:59:01.6233619-07:00",
+    "missed_runs": 0,
+    "status": "active",
+    "is_new": true,
+    "score": 0,
+    "bonuses": [],
+    "has_ideal_acres": false,
+    "has_fiber": false,
+    "has_internet": false,
+    "has_barn": false,
+    "bonus_snippets": {}
   },
   {
     "key": "3270 lake kathy rd|tunnelhill|30755",
@@ -2126,23 +2194,26 @@
     "list_date": "12/09/2026 21:47:54",
     "photo_url": "https://ap.rdcpix.com/5d002fc439a32f3c424cc0d5e0d8cf7fl-m338520356od-w1024_h768.webp",
     "sources": [
-      "realty_in_us"
+      "realty_in_us",
+      "zillow"
     ],
     "source_ids": {
-      "realty_in_us": "9717195511"
+      "realty_in_us": "9717195511",
+      "zillow": "69396301"
     },
     "urls": {
-      "realty_in_us": "https://www.realtor.com/realestateandhomes-detail/3270-Lake-Kathy-Rd_Tunnel-Hill_GA_30755_M97171-95511"
+      "realty_in_us": "https://www.realtor.com/realestateandhomes-detail/3270-Lake-Kathy-Rd_Tunnel-Hill_GA_30755_M97171-95511",
+      "zillow": "https://www.zillow.com/homedetails/3270-Lake-Kathy-Rd-Tunnel-Hill-GA-30755/69396301_zpid/"
     },
     "tags": [],
     "description": "Welcome to Lot 1 Lake Kathy Rd in Tunnel Hill. This new construction home, to be built by Ohana Homes, features 3 bedrooms, 2.5 baths, a bonus room, and 2,100 square feet on two levels, with the primary suite on the main floor, all sitting on 5 acres. The front door opens into a foyer that leads straight into the great room, which has a fireplace and windows looking out to the back porch. The kitchen is open to the great room and has a large island with seating, a walk-in pantry, and plenty of counter space. The dining area has windows on two sides and a door out to the covered back porch. The primary bedroom is on the main level and has its own bathroom with a double vanity, a separate shower, a soaking tub, a private water closet, and a large walk-in closet. There is a half bath for guests off the foyer, and the laundry room is right off the garage entry. Upstairs, there are two more bedrooms that share a full hall bath. There is also a bonus room that works well as an office, playroom, or media room. Outside, there is a covered front porch, a covered back porch, and an attached 2-car garage. With 5 acres, you have room to spread out, plant a garden, or add a shop down the road. This home is ideal for a family that wants new construction and land without a big price tag. Tunnel Hill gives you a quieter setting with easy access to I-75, Dalton, and Ringgold. This home is to be built, with an estimated completion in summer 2027, and photos are renderings for illustration only. Reach out today to walk the lot and talk through the plan.",
     "features_text": "Bedrooms: Bedrooms: 3 | Bathrooms: Total Bathrooms: 3; Full Bathrooms: 2; 1/2 Bathrooms: 1 | Interior Features: Master Downstairs | Appliances: Refrigerator; Microwave; Electric Range; Dishwasher | Heating and Cooling: Cooling Features: Central Air, Electric | Other Rooms: Basement Description: Crawl Space | Garage and Parking: Attached Garage: Yes; Covered Spaces: 2; Garage Spaces: 2; Parking Features: Garage Faces Front, Driveway; Parking Total: 2 | Land Info: Lot Size Acres: 5.0; Lot Size Source: Agent Calculated; Lot Size Square Feet: 217800 | Homeowners Association: Association: No; Calculated Total Monthly Association Fees: 0; Senior Community: No | School Information: Elementary School: New Hope Elementary School; High School: Northwest High School; Middle School: New Hope Middle School | Other Property Info: Source Listing Status: Active; County: Whitfield County GA; Directions: From downtown Chattanooga, take I-75 South into Georgia to Exit 341 for Tunnel Hill. Turn right onto Rocky Face Road and continue to Lake Kathy Road. Turn left onto Lake Kathy Road, and 3270 Lake Kathy Road will be on your right.; Source Property Type: Residential; Parcel Number: 1125805000; Property Subtype: Single Family Residence | Building and Construction: Total Square Feet Living: 2100; Year Built: 2027; Above Grade Finished Area Source: Builder; Above Grade Finished Area Units: Square Feet; Below Grade Sqft Area Source: Builder; Below Grade Sqft Area Units: Square Feet; Building Area Source: Builder; Building Area Total: 2100; Building Area Units: Square Feet; Construction Materials: Fiber Cement; Foundation Details: Block; Levels: Three Or More; Living Area Source: Builder; Living Area Units: Square Feet; New Construction: Yes; Property Attached: No; Levels or Stories: Three Or More; Year Built Details: New | Utilities: Sewer: Septic Tank; Electricity Available; Water Available; Water Source: Public",
     "details_fetched": true,
     "first_seen": "2026-12-09T22:21:42.3533124-07:00",
-    "last_seen": "2026-12-09T22:21:42.3533124-07:00",
+    "last_seen": "2026-12-10T07:59:01.6233619-07:00",
     "missed_runs": 0,
     "status": "active",
-    "is_new": true,
+    "is_new": false,
     "score": 0,
     "bonuses": [],
     "has_ideal_acres": false,
@@ -2381,6 +2452,64 @@
     "has_internet": true
   },
   {
+    "key": "1831 gene nix rd|cleveland|30528",
+    "street": "1831 Gene Nix Rd",
+    "city": "Cleveland",
+    "state": "GA",
+    "zip": "30528",
+    "county": "",
+    "lat": 34.559729,
+    "lon": -83.829246,
+    "price": 425000,
+    "prev_price": null,
+    "price_drop": 0,
+    "price_history": [
+      {
+        "date": "2026-12-01",
+        "price": 425000
+      }
+    ],
+    "beds": 4,
+    "baths": 3,
+    "sqft": 2544,
+    "acres": 5.11,
+    "property_type": "single_family",
+    "year_built": 1997,
+    "list_date": "2026-11-12T19:50:49Z",
+    "photo_url": "https://ap.rdcpix.com/1e6b446498713e483aacd35a9e5aa446l-m3545242445od-w1024_h768.webp",
+    "sources": [
+      "realty_in_us"
+    ],
+    "source_ids": {
+      "realty_in_us": "5378485420"
+    },
+    "urls": {
+      "realty_in_us": "https://www.realtor.com/realestateandhomes-detail/1831-Gene-Nix-Rd_Cleveland_GA_30528_M53784-85420"
+    },
+    "tags": [],
+    "description": "Pull up a rocking chair and take in the mountain views from the front porch. Set on 5.11 private acres along Gene Nix Road in Cleveland, this four-bedroom home offers room to spread out, with no HOA and no subdivision. The main floor features two bedrooms and two full baths. Downstairs, two additional bedrooms and a third full bath share a second living room, giving overnight guests a space of their own or providing a spot for movie nights and game days. Offered for sale by the estate, the home is ready for a remodel. Bring your plans and make it your own, starting with a front-porch view worth building around.",
+    "features_text": "Bedrooms: Bedrooms: 4; Bedrooms On Main Level: 2; Bedrooms On Lower Level: 2 | Bathrooms: Total Bathrooms: 3; Full Bathrooms: 3; Bathrooms On Main Level: 2; Full Bathrooms On Lower Level: 1 | Interior Features: Double Vanity; Master On Main Level; Soaking Tub; Flooring: Carpet, Hardwood, Laminate, Tile | Appliances: Dishwasher; Range; Laundry Features: Common Area, Mud Room | Other Rooms: Laundry; Basement Description: Bath Finished | Heating and Cooling: Cooling Features: Central Air, Electric, Heat Pump; Heating Features: Central, Electric, Natural Gas; Heating: Yes; Number of Fireplaces: 2 | Land Info: Land Lease: No; Lot Description: Level, Private; Lot Size Acres: 5.11; Lot Size Source: Public Records; Vegetation: Grassed, Partially Wooded; Lot Size Square Feet: 222592 | Exterior and Lot Features: Other Structures: Outbuilding; Patio And Porch Features: Deck; Deck: Yes | Garage and Parking: Parking Features: Garage, Garage Door Opener | Home Features: View: Mountain(s) | Homeowners Association: Association: No; Calculated Total Monthly Association Fees: 0 | School Information: Elementary School: Jack P Nix; High School: White; Middle School: White | Other Property Info: Annual Tax Amount: 3175; Source Listing Status: Active; County: White; Directions: From the historic courthouse square in downtown Cleveland, head west on West Kytle Street (GA-115) toward Dahlonega. Turn right onto Asbury Mill Road and follow it for approximately 3 miles. Turn right onto Gene Nix Road and continue to 1831 Gene Nix Road.; Tax Year: 2025; Source Property Type: Residential; Parcel Number: 021 088; Property Subtype: Single Family Residence | Building and Construction: Total Square Feet Living: 2544; Year Built: 1997; Above Grade Finished Area: 1544; Above Grade Finished Area Units: Square Feet; BelowGradeFinishedArea: 1000; Below Grade Sqft Area Units: Square Feet; Building Area Total: 2544; Building Area Units: Square Feet; Construction Materials: Vinyl Siding; Levels: Two; Living Area Source: Owner; Living Area Units: Square Feet; Property Age: 29; Property Condition: Resale; Roof: Composition; Levels or Stories: Two; Total Above Grade Sqft Area: 1544; Total Below Grade Area: 1000; Year Built Details: Resale; Architectural Style: Traditional | Utilities: Electric On Property: Yes; Sewer: Septic Tank; Electricity Available; High Speed Internet; Water Available; Water Source: Public",
+    "details_fetched": true,
+    "first_seen": "2026-12-01T19:58:48.2977496-07:00",
+    "last_seen": "2026-12-09T05:15:56.8530193-07:00",
+    "missed_runs": 2,
+    "status": "off_market",
+    "is_new": false,
+    "score": 45,
+    "bonuses": [
+      "Internet",
+      "Barn / Workshop"
+    ],
+    "has_ideal_acres": false,
+    "has_fiber": false,
+    "has_barn": true,
+    "bonus_snippets": {
+      "internet": "...perty: Yes; Sewer: Septic Tank; Electricity Available; High Speed Internet; Water Available; Water Source: Public",
+      "barn": "...222592 | Exterior and Lot Features: Other Structures: Outbuilding; Patio And Porch Features: Deck; Deck: Yes | Garage an..."
+    },
+    "has_internet": true
+  },
+  {
     "key": "1073 old burnt mtn rd|ellijay|30536",
     "street": "1073 Old Burnt Mountain Rd",
     "city": "Ellijay",
@@ -2433,6 +2562,62 @@
     "has_barn": false,
     "bonus_snippets": {},
     "has_internet": false
+  },
+  {
+    "key": "240 bert rd ne|rome|30161",
+    "street": "240 Bert Rd NE",
+    "city": "Rome",
+    "state": "GA",
+    "zip": "30161",
+    "county": "",
+    "lat": 34.314584,
+    "lon": -85.097048,
+    "price": 499500,
+    "prev_price": null,
+    "price_drop": 0,
+    "price_history": [
+      {
+        "date": "2026-12-01",
+        "price": 499500
+      }
+    ],
+    "beds": 3,
+    "baths": 2,
+    "sqft": 1843,
+    "acres": 8,
+    "property_type": "single_family",
+    "year_built": 2017,
+    "list_date": "2026-11-12T14:45:05Z",
+    "photo_url": "https://ap.rdcpix.com/e6781be20adaa3ce14c531331fa5f880l-m2979974246od-w1024_h768.webp",
+    "sources": [
+      "realty_in_us"
+    ],
+    "source_ids": {
+      "realty_in_us": "6027864065"
+    },
+    "urls": {
+      "realty_in_us": "https://www.realtor.com/realestateandhomes-detail/240-Bert-Rd-NE_Rome_GA_30161_M60278-64065"
+    },
+    "tags": [],
+    "description": "Beautifully maintained one-level ranch built in 2017 on 8 acres across 2 lots in the Model School District. Close to Model High School and close in to town. Split 3BR/2BA floor plan with hardwood and tile flooring. Kitchen is amazing with stainless appliances, designer granite countertops and large walk-in pantry. Wheelchair-accessible doors and primary shower, plus double sinks in the primary bath. Covered rear porch overlooks a peaceful valley with plenty of space to entertain. Three workshops, two with power, offer room for hobbies, projects, and storage. A rare mini-farm opportunity near town. Safe and sound in storms with a natural gas generator!! Call me or text me for your private showing.",
+    "features_text": "Bedrooms: Bedrooms: 3; Bedrooms On Main Level: 3 | Bathrooms: Total Bathrooms: 2; Full Bathrooms: 2; Bathrooms On Main Level: 2 | Interior Features: Double Vanity; Master On Main Level; Separate Shower; Split Bedroom Plan; Tile Bath; Vaulted Ceiling(s); Walk-In Closet(s); Flooring: Hardwood, Tile; Window Features: Double Pane Windows, Window Treatments | Appliances: Convection Oven; Cooktop; Dishwasher; Disposal; Electric Water Heater; Ice Maker; Microwave; Refrigerator; Stainless Steel Appliance(s); Laundry Features: Mud Room | Other Rooms: Great Room; Laundry; Basement Description: Crawl Space | Heating and Cooling: Cooling Features: Ceiling Fan(s), Central Air; Fireplace Features: Gas Log; Heating Features: Central, Forced Air, Natural Gas; Heating: Yes; Number of Fireplaces: 1; Ceiling Fans: Yes | Kitchen and Dining: Kitchen Features: Breakfast Bar,Country Kitchen,Kitchen Island,Solid Surface Counters,Walk-in Pantry | Land Info: Land Lease: No; Lot Description: Corner Lot, Level, Open Lot, Pasture, Sloped; Lot Size Acres: 8.0; Lot Size Source: Owner; Lot Size Square Feet: 348480 | Exterior and Lot Features: Patio And Porch Features: Porch; Porch: Yes | Garage and Parking: Parking Features: Garage, Kitchen Level, Garage Door Opener | Homeowners Association: Association: No; Calculated Total Monthly Association Fees: 0 | School Information: Elementary School: Model; High School: Model; Middle School: Model | Other Property Info: Annual Tax Amount: 3000; Source Listing Status: Active; County: Floyd; Directions: Old Calhoun Rd to Left On Dempsey to Right on Bert. House sits nicely atop a small hill on the right side of Bert Road.; Tax Year: 2026; Source Property Type: Residential; Parcel Number: L11Z 029A; Property Subtype: Single Family Residence | Building and Construction: Total Square Feet Living: 1843; Year Built: 2017; Above Grade Finished Area: 1843; Above Grade Finished Area Units: Square Feet; Below Grade Sqft Area Units: Square Feet; Building Area Total: 1843; Building Area Units: Square Feet; Construction Materials: Concrete; Foundation Details: Block; Levels: One; Living Area Source: Appraiser; Living Area Units: Square Feet; Property Age: 9; Property Condition: Resale; Roof: Composition; Levels or Stories: One; Total Above Grade Sqft Area: 1843; Year Built Details: Resale; Vaulted Ceiling: Yes; Architectural Style: Ranch | Utilities: Electric: 220 Volts; Electric On Property: Yes; Sewer: Public Sewer; Electricity Available; High Speed Internet; Natural Gas Available; Water Source: Public",
+    "details_fetched": true,
+    "first_seen": "2026-12-01T19:58:48.2977496-07:00",
+    "last_seen": "2026-12-09T05:15:56.8530193-07:00",
+    "missed_runs": 2,
+    "status": "off_market",
+    "is_new": false,
+    "score": 15,
+    "bonuses": [
+      "Internet"
+    ],
+    "has_ideal_acres": false,
+    "has_fiber": false,
+    "has_barn": false,
+    "bonus_snippets": {
+      "internet": "...erty: Yes; Sewer: Public Sewer; Electricity Available; High Speed Internet; Natural Gas Available; Water Source: Public"
+    },
+    "has_internet": true
   },
   {
     "key": "297 nelms rd|cleveland|30528",
