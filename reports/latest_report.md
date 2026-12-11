@@ -1,33 +1,24 @@
 # North Georgia Property Scout Report
 
-**Run:** 2026-12-10 07:59 | **Region:** North of Cumming, GA (lat >= 34.21)
+**Run:** 2026-12-11 00:23 | **Region:** North of Cumming, GA (lat >= 34.21)
 **Criteria:** $420,000 - $725,000 | 5+ acres (ideal 10+) | 2+ beds | Bonuses: Fiber Internet, Internet, Barn/Workshop
 
 ## Summary
 - **Active matches:** 38
-- **Brand-new this run:** 3
+- **Brand-new this run:** 1
 - **Price drops:** 0
 - **With 10+ acres:** 8
 - **Mentioning Fiber Internet:** 0
-- **Mentioning Internet (incl. Fiber):** 12
+- **Mentioning Internet (incl. Fiber):** 13
 - **Mentioning Barn / Workshop:** 31
 
-## New Listings This Run (3)
+## New Listings This Run (1)
 
-### 1252 Old Gum Log Rd, Blairsville, GA 30512 (Union County County) [10+ Acres | Barn / Workshop]
-- **Price:** $448,600 | **Land:** 433 acres | **Beds/Baths:** 4 bd / 3 ba | 1855 sqft | **Score:** 65/100
-- **Links:** [Zillow](https://www.zillow.com/homedetails/1252-Old-Gum-Log-Rd-Blairsville-GA-30512/105428706_zpid/) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.85487,-83.97135)
-- **Barn/Workshop match:** "...Year-Round Creek | Cross-Fenced Pastures | Five-Stall Barn with Loft | Multigenerational & Rental Potential | Ass..."
-
-### 408 E Coker Rd, Homer, GA 30547 [Internet | Barn / Workshop]
-- **Price:** $550,000 | **Land:** 7.15 acres | **Beds/Baths:** 2 bd / 3 ba | 1950 sqft | **Score:** 45/100
-- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/408-E-Coker-Rd_Homer_GA_30547_M50428-56388) | [Zillow](https://www.zillow.com/homedetails/408-E-Coker-Rd-Homer-GA-30547/230949189_zpid/) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.348097,-83.415128)
-- **Internet match:** "...perty: Yes; Sewer: Septic Tank; Electricity Available; High Speed Internet; Propane; Water Available; Water Source: Public | Acce..."
-- **Barn/Workshop match:** "...den; Fencing: Back Yard, Front Yard; Other Structures: Outbuilding; Patio And Porch Features: Patio, Porch; Patio: Yes; P..."
-
-### 0 Lake Kathy Rd, Tunnel Hill, GA 30755 (Whitfield County County)
-- **Price:** $525,000 | **Land:** 5 acres | **Beds/Baths:** 3 bd / 3 ba | 2100 sqft | **Score:** 0/100
-- **Links:** [Zillow](https://www.zillow.com/homedetails/0-Lake-Kathy-Rd-Tunnel-Hill-GA-30755/447544443_zpid/) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.88046,-85.00694)
+### 530 Crowe Spring Rd NE, White, GA 30184 [Internet | Barn / Workshop]
+- **Price:** $450,000 | **Land:** 7.08 acres | **Beds/Baths:** 2 bd / 2 ba | 1152 sqft | **Score:** 45/100
+- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/530-Crowe-Spring-Rd-NE_White_GA_30184_M53379-53925) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.289308,-84.802645)
+- **Internet match:** "...one Available; Water Available; Electricity Available; High Speed Internet; Water Source: Well"
+- **Barn/Workshop match:** "...ivate retreat, where the fenced acreage and impressive barn provide an abundance of opportunity. Whether you're lo..."
 
 ## Top Scored Active Matches
 
@@ -78,6 +69,12 @@
 - **Internet match:** "...perty: Yes; Sewer: Septic Tank; Electricity Available; High Speed Internet; Propane; Water Available; Water Source: Public | Acce..."
 - **Barn/Workshop match:** "...den; Fencing: Back Yard, Front Yard; Other Structures: Outbuilding; Patio And Porch Features: Patio, Porch; Patio: Yes; P..."
 
+### 530 Crowe Spring Rd NE, White, GA 30184 [Internet | Barn / Workshop]
+- **Price:** $450,000 | **Land:** 7.08 acres | **Beds/Baths:** 2 bd / 2 ba | 1152 sqft | **Score:** 45/100
+- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/530-Crowe-Spring-Rd-NE_White_GA_30184_M53379-53925) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.289308,-84.802645)
+- **Internet match:** "...one Available; Water Available; Electricity Available; High Speed Internet; Water Source: Well"
+- **Barn/Workshop match:** "...ivate retreat, where the fenced acreage and impressive barn provide an abundance of opportunity. Whether you're lo..."
+
 ### 448 Dixie Meadow Ln, Mount Airy, GA 30563 [Internet | Barn / Workshop]
 - **Price:** $674,442 | **Land:** 6.52 acres | **Beds/Baths:** 4 bd / 4 ba | 3018 sqft | **Score:** 45/100
 - **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/448-Dixie-Meadow-Ln_Mount-Airy_GA_30563_M67735-32676) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.544224,-83.482403)
@@ -108,14 +105,8 @@
 - **Internet match:** "...perty: Yes; Sewer: Septic Tank; Electricity Available; High Speed Internet; Phone Available; Propane; Water Source: Well"
 - **Barn/Workshop match:** "...asement also plumbed for kitchen and full bath and has workshop area and tons of storage. So many extras - too many to..."
 
-### 196 Christian Xing, Morganton, GA 30560 [Internet | Barn / Workshop]
-- **Price:** $685,000 | **Land:** 5.25 acres | **Beds/Baths:** 3 bd / 3 ba | 1800 sqft | **Score:** 45/100
-- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/196-Christian-Xing_Morganton_GA_30560_M50535-78004) | [Zillow](https://www.zillow.com/homedetails/196-Christian-Xing-Morganton-GA-30560/228798592_zpid/) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.871782,-84.139197)
-- **Internet match:** "...ectural Style: Rustic | Utilities: Sewer: Septic Tank; High Speed Internet; Water Source: Well"
-- **Barn/Workshop match:** "...ior and Lot Features: Water Feature; Other Structures: Workshop; Patio And Porch Features: Deck, Screened; Deck: Yes |..."
-
 ## Provider & Monthly Quota Status (2026-12)
 - **realty_in_us**: Fetched 200 candidate listings
-- **zillow**: Fetched 41 statewide GA candidate listings across 2 page(s)
-- **Monthly API Calls Used:** Realty in US: 66/450 | Zillow: 13/90
+- **zillow**: Fetched 0 statewide GA candidate listings across 1 page(s)
+- **Monthly API Calls Used:** Realty in US: 68/450 | Zillow: 14/90
 
