@@ -1,31 +1,18 @@
 # North Georgia Property Scout Report
 
-**Run:** 2026-12-11 00:23 | **Region:** North of Cumming, GA (lat >= 34.21)
+**Run:** 2026-12-11 08:59 | **Region:** North of Cumming, GA (lat >= 34.21)
 **Criteria:** $420,000 - $725,000 | 5+ acres (ideal 10+) | 2+ beds | Bonuses: Fiber Internet, Internet, Barn/Workshop
 
 ## Summary
-- **Active matches:** 38
-- **Brand-new this run:** 1
+- **Active matches:** 36
+- **Brand-new this run:** 0
 - **Price drops:** 0
-- **With 10+ acres:** 8
+- **With 10+ acres:** 7
 - **Mentioning Fiber Internet:** 0
 - **Mentioning Internet (incl. Fiber):** 13
-- **Mentioning Barn / Workshop:** 31
-
-## New Listings This Run (1)
-
-### 530 Crowe Spring Rd NE, White, GA 30184 [Internet | Barn / Workshop]
-- **Price:** $450,000 | **Land:** 7.08 acres | **Beds/Baths:** 2 bd / 2 ba | 1152 sqft | **Score:** 45/100
-- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/530-Crowe-Spring-Rd-NE_White_GA_30184_M53379-53925) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.289308,-84.802645)
-- **Internet match:** "...one Available; Water Available; Electricity Available; High Speed Internet; Water Source: Well"
-- **Barn/Workshop match:** "...ivate retreat, where the fenced acreage and impressive barn provide an abundance of opportunity. Whether you're lo..."
+- **Mentioning Barn / Workshop:** 30
 
 ## Top Scored Active Matches
-
-### 1252 Old Gum Log Rd, Blairsville, GA 30512 (Union County County) [10+ Acres | Barn / Workshop]
-- **Price:** $448,600 | **Land:** 433 acres | **Beds/Baths:** 4 bd / 3 ba | 1855 sqft | **Score:** 65/100
-- **Links:** [Zillow](https://www.zillow.com/homedetails/1252-Old-Gum-Log-Rd-Blairsville-GA-30512/105428706_zpid/) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.85487,-83.97135)
-- **Barn/Workshop match:** "...Year-Round Creek | Cross-Fenced Pastures | Five-Stall Barn with Loft | Multigenerational & Rental Potential | Ass..."
 
 ### 2394 N Broad River Rd, Eastanollee, GA 30538 [10+ Acres | Barn / Workshop]
 - **Price:** $499,000 | **Land:** 39.14 acres | **Beds/Baths:** 3 bd / 3 ba | 3052 sqft | **Score:** 65/100
@@ -105,8 +92,14 @@
 - **Internet match:** "...perty: Yes; Sewer: Septic Tank; Electricity Available; High Speed Internet; Phone Available; Propane; Water Source: Well"
 - **Barn/Workshop match:** "...asement also plumbed for kitchen and full bath and has workshop area and tons of storage. So many extras - too many to..."
 
+### 196 Christian Xing, Morganton, GA 30560 [Internet | Barn / Workshop]
+- **Price:** $685,000 | **Land:** 5.25 acres | **Beds/Baths:** 3 bd / 3 ba | 1800 sqft | **Score:** 45/100
+- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/196-Christian-Xing_Morganton_GA_30560_M50535-78004) | [Zillow](https://www.zillow.com/homedetails/196-Christian-Xing-Morganton-GA-30560/228798592_zpid/) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.871782,-84.139197)
+- **Internet match:** "...ectural Style: Rustic | Utilities: Sewer: Septic Tank; High Speed Internet; Water Source: Well"
+- **Barn/Workshop match:** "...ior and Lot Features: Water Feature; Other Structures: Workshop; Patio And Porch Features: Deck, Screened; Deck: Yes |..."
+
 ## Provider & Monthly Quota Status (2026-12)
 - **realty_in_us**: Fetched 200 candidate listings
 - **zillow**: Fetched 0 statewide GA candidate listings across 1 page(s)
-- **Monthly API Calls Used:** Realty in US: 68/450 | Zillow: 14/90
+- **Monthly API Calls Used:** Realty in US: 69/450 | Zillow: 15/90
 
