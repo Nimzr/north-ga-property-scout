@@ -1,16 +1,16 @@
 # North Georgia Property Scout Report
 
-**Run:** 2026-12-12 00:19 | **Region:** North of Cumming, GA (lat >= 34.21)
+**Run:** 2026-12-12 08:17 | **Region:** North of Cumming, GA (lat >= 34.21)
 **Criteria:** $420,000 - $725,000 | 5+ acres (ideal 10+) | 2+ beds | Bonuses: Fiber Internet, Internet, Barn/Workshop
 
 ## Summary
-- **Active matches:** 36
+- **Active matches:** 35
 - **Brand-new this run:** 0
 - **Price drops:** 0
-- **With 10+ acres:** 7
+- **With 10+ acres:** 6
 - **Mentioning Fiber Internet:** 0
 - **Mentioning Internet (incl. Fiber):** 13
-- **Mentioning Barn / Workshop:** 30
+- **Mentioning Barn / Workshop:** 29
 
 ## Top Scored Active Matches
 
@@ -33,11 +33,6 @@
 - **Price:** $449,900 | **Land:** 14.91 acres | **Beds/Baths:** 6 bd / 4 ba | 2450 sqft | **Score:** 65/100
 - **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/821-Everett-Springs-Rd_Calhoun_GA_30701_M94972-41226) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.458995,-85.117633)
 - **Barn/Workshop match:** "...eatures: Lighting; Private Entrance; Other Structures: Barn(s), Guest House, Outbuilding, Second Residence, Shed(s..."
-
-### 1055 Wolfpen Trl, Ellijay, GA 30536 [10+ Acres | Barn / Workshop]
-- **Price:** $523,000 | **Land:** 10.92 acres | **Beds/Baths:** 3 bd / 3 ba | 2160 sqft | **Score:** 65/100
-- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/1055-Wolfpen-Trl_Ellijay_GA_30536_M61648-42968) | [Zillow](https://www.zillow.com/homedetails/1055-Wolfpen-Trl-Ellijay-GA-30536/2087821220_zpid/) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.70531,-84.326452)
-- **Barn/Workshop match:** "...king distance of the USFS. Also included is a spacious detached garage and plenty of room for expansion and even a second hom..."
 
 ### 1287 Shope Lake Rd SE, Rydal, GA 30171 [10+ Acres | Barn / Workshop]
 - **Price:** $435,000 | **Land:** 10.86 acres | **Beds/Baths:** 2 bd / 2 ba | 1612 sqft | **Score:** 65/100
@@ -98,8 +93,12 @@
 - **Internet match:** "...ectural Style: Rustic | Utilities: Sewer: Septic Tank; High Speed Internet; Water Source: Well"
 - **Barn/Workshop match:** "...ior and Lot Features: Water Feature; Other Structures: Workshop; Patio And Porch Features: Deck, Screened; Deck: Yes |..."
 
+### 975 Harry Pauls Rd, Danielsville, GA 30633 [10+ Acres]
+- **Price:** $575,000 | **Land:** 10 acres | **Beds/Baths:** 4 bd / 3 ba | 3215 sqft | **Score:** 35/100
+- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/975-Harry-Pauls-Rd_Danielsville_GA_30633_M64994-50473) | [Zillow](https://www.zillow.com/homedetails/975-Harry-Pauls-Rd-Danielsville-GA-30633/230144079_zpid/) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.244204,-83.229862)
+
 ## Provider & Monthly Quota Status (2026-12)
 - **realty_in_us**: Fetched 200 candidate listings
 - **zillow**: Fetched 0 statewide GA candidate listings across 1 page(s)
-- **Monthly API Calls Used:** Realty in US: 70/450 | Zillow: 16/90
+- **Monthly API Calls Used:** Realty in US: 71/450 | Zillow: 17/90
 
