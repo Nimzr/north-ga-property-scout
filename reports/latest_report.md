@@ -1,6 +1,6 @@
 # North Georgia Property Scout Report
 
-**Run:** 2026-12-11 08:59 | **Region:** North of Cumming, GA (lat >= 34.21)
+**Run:** 2026-12-12 00:19 | **Region:** North of Cumming, GA (lat >= 34.21)
 **Criteria:** $420,000 - $725,000 | 5+ acres (ideal 10+) | 2+ beds | Bonuses: Fiber Internet, Internet, Barn/Workshop
 
 ## Summary
@@ -101,5 +101,5 @@
 ## Provider & Monthly Quota Status (2026-12)
 - **realty_in_us**: Fetched 200 candidate listings
 - **zillow**: Fetched 0 statewide GA candidate listings across 1 page(s)
-- **Monthly API Calls Used:** Realty in US: 69/450 | Zillow: 15/90
+- **Monthly API Calls Used:** Realty in US: 70/450 | Zillow: 16/90
 
