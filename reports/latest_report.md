@@ -1,6 +1,6 @@
 # North Georgia Property Scout Report
 
-**Run:** 2026-12-13 22:22 | **Region:** North of Cumming, GA (lat >= 34.21)
+**Run:** 2026-12-14 08:11 | **Region:** North of Cumming, GA (lat >= 34.21)
 **Criteria:** $420,000 - $725,000 | 5+ acres (ideal 10+) | 2+ beds | Bonuses: Fiber Internet, Internet, Barn/Workshop
 
 ## Summary
@@ -40,7 +40,7 @@
 - **Barn/Workshop match:** "...tside is turn-key for horses or livestock--featuring a barn with 4 horse stalls, fenced pastures, a detached build..."
 
 ### 647 Thomas Bluff Rd NE, Rome, GA 30161 [Internet | Barn / Workshop]
-- **Price:** $549,900 | **Land:** 9.44 acres | **Beds/Baths:** 5 bd / 3 ba | 2217 sqft | **Score:** 45/100
+- **Price:** $524,900 | **Land:** 9.44 acres | **Beds/Baths:** 5 bd / 3 ba | 2217 sqft | **Score:** 45/100
 - **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/647-Thomas-Bluff-Rd-NE_Rome_GA_30161_M61143-21051) | [Zillow](https://www.zillow.com/homedetails/647-Thomas-Bluff-Rd-NE-Rome-GA-30161/76441712_zpid/) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.385738,-85.080122)
 - **Internet match:** "...Bathroom Features: Double Vanity | Interior Features: High Speed Internet; Walk-In Closet(s); Flooring: Luxury Vinyl; Window Fea..."
 - **Barn/Workshop match:** "...411206 | Exterior and Lot Features: Other Structures: Outbuilding, Shed(s), Storage, Workshop; Patio And Porch Features:..."
@@ -99,6 +99,6 @@
 
 ## Provider & Monthly Quota Status (2026-12)
 - **realty_in_us**: Fetched 200 candidate listings
-- **zillow**: Skipped on evening run (morning_only saves Zillow free-tier quota; pass -ForceZillow to run now)
-- **Monthly API Calls Used:** Realty in US: 74/450 | Zillow: 18/90
+- **zillow**: Fetched 0 statewide GA candidate listings across 1 page(s)
+- **Monthly API Calls Used:** Realty in US: 75/450 | Zillow: 19/90
 
