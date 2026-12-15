@@ -1,26 +1,23 @@
 # North Georgia Property Scout Report
 
-**Run:** 2026-12-15 04:46 | **Region:** North of Cumming, GA (lat >= 34.21)
+**Run:** 2026-12-15 12:57 | **Region:** North of Cumming, GA (lat >= 34.21)
 **Criteria:** $420,000 - $725,000 | 5+ acres (ideal 10+) | 2+ beds | Bonuses: Fiber Internet, Internet, Barn/Workshop
 
 ## Summary
-- **Active matches:** 37
-- **Brand-new this run:** 2
+- **Active matches:** 38
+- **Brand-new this run:** 1
 - **Price drops:** 0
 - **With 10+ acres:** 8
 - **Mentioning Fiber Internet:** 0
 - **Mentioning Internet (incl. Fiber):** 13
-- **Mentioning Barn / Workshop:** 29
+- **Mentioning Barn / Workshop:** 30
 
-## New Listings This Run (2)
+## New Listings This Run (1)
 
-### 444 Pleasant Oak Trl, Ellijay, GA 30540 [10+ Acres]
-- **Price:** $495,500 | **Land:** 12.62 acres | **Beds/Baths:** 3 bd / 3 ba | 3948 sqft | **Score:** 35/100
-- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/444-Pleasant-Oak-Trl_Ellijay_GA_30540_M55167-53347) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.712772,-84.588578)
-
-### 4748 Anderson Rd, Hiawassee, GA 30546 [10+ Acres]
-- **Price:** $499,000 | **Land:** 10.6 acres | **Beds/Baths:** 4 bd / 3 ba | 2645 sqft | **Score:** 35/100
-- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/4748-Anderson-Rd_Hiawassee_GA_30546_M54503-76437) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.950353,-83.671501)
+### 550 Highway 254, Cleveland, GA 30528 [Barn / Workshop]
+- **Price:** $445,000 | **Land:** 6.17 acres | **Beds/Baths:** 3 bd / 3 ba | 1370 sqft | **Score:** 30/100
+- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/550-Highway-254_Cleveland_GA_30528_M59061-71166) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.570837,-83.650828)
+- **Barn/Workshop match:** "...so get two wells, a 2-car attached garage plus a 1-car detached garage/workshop, and a cleaned-up decommissioned chicken hous..."
 
 ## Top Scored Active Matches
 
@@ -109,6 +106,6 @@
 
 ## Provider & Monthly Quota Status (2026-12)
 - **realty_in_us**: Fetched 200 candidate listings
-- **zillow**: Fetched 0 statewide GA candidate listings across 1 page(s)
-- **Monthly API Calls Used:** Realty in US: 78/450 | Zillow: 20/90
+- **zillow**: Skipped on evening run (morning_only saves Zillow free-tier quota; pass -ForceZillow to run now)
+- **Monthly API Calls Used:** Realty in US: 80/450 | Zillow: 20/90
 
