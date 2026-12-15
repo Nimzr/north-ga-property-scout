@@ -1,16 +1,26 @@
 # North Georgia Property Scout Report
 
-**Run:** 2026-12-14 08:11 | **Region:** North of Cumming, GA (lat >= 34.21)
+**Run:** 2026-12-15 04:46 | **Region:** North of Cumming, GA (lat >= 34.21)
 **Criteria:** $420,000 - $725,000 | 5+ acres (ideal 10+) | 2+ beds | Bonuses: Fiber Internet, Internet, Barn/Workshop
 
 ## Summary
-- **Active matches:** 35
-- **Brand-new this run:** 0
+- **Active matches:** 37
+- **Brand-new this run:** 2
 - **Price drops:** 0
-- **With 10+ acres:** 6
+- **With 10+ acres:** 8
 - **Mentioning Fiber Internet:** 0
 - **Mentioning Internet (incl. Fiber):** 13
 - **Mentioning Barn / Workshop:** 29
+
+## New Listings This Run (2)
+
+### 444 Pleasant Oak Trl, Ellijay, GA 30540 [10+ Acres]
+- **Price:** $495,500 | **Land:** 12.62 acres | **Beds/Baths:** 3 bd / 3 ba | 3948 sqft | **Score:** 35/100
+- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/444-Pleasant-Oak-Trl_Ellijay_GA_30540_M55167-53347) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.712772,-84.588578)
+
+### 4748 Anderson Rd, Hiawassee, GA 30546 [10+ Acres]
+- **Price:** $499,000 | **Land:** 10.6 acres | **Beds/Baths:** 4 bd / 3 ba | 2645 sqft | **Score:** 35/100
+- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/4748-Anderson-Rd_Hiawassee_GA_30546_M54503-76437) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.950353,-83.671501)
 
 ## Top Scored Active Matches
 
@@ -93,12 +103,12 @@
 - **Internet match:** "...ectural Style: Rustic | Utilities: Sewer: Septic Tank; High Speed Internet; Water Source: Well"
 - **Barn/Workshop match:** "...ior and Lot Features: Water Feature; Other Structures: Workshop; Patio And Porch Features: Deck, Screened; Deck: Yes |..."
 
-### 975 Harry Pauls Rd, Danielsville, GA 30633 [10+ Acres]
-- **Price:** $575,000 | **Land:** 10 acres | **Beds/Baths:** 4 bd / 3 ba | 3215 sqft | **Score:** 35/100
-- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/975-Harry-Pauls-Rd_Danielsville_GA_30633_M64994-50473) | [Zillow](https://www.zillow.com/homedetails/975-Harry-Pauls-Rd-Danielsville-GA-30633/230144079_zpid/) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.244204,-83.229862)
+### 444 Pleasant Oak Trl, Ellijay, GA 30540 [10+ Acres]
+- **Price:** $495,500 | **Land:** 12.62 acres | **Beds/Baths:** 3 bd / 3 ba | 3948 sqft | **Score:** 35/100
+- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/444-Pleasant-Oak-Trl_Ellijay_GA_30540_M55167-53347) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.712772,-84.588578)
 
 ## Provider & Monthly Quota Status (2026-12)
 - **realty_in_us**: Fetched 200 candidate listings
 - **zillow**: Fetched 0 statewide GA candidate listings across 1 page(s)
-- **Monthly API Calls Used:** Realty in US: 75/450 | Zillow: 19/90
+- **Monthly API Calls Used:** Realty in US: 78/450 | Zillow: 20/90
 
