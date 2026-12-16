@@ -1,23 +1,16 @@
 # North Georgia Property Scout Report
 
-**Run:** 2026-12-16 00:14 | **Region:** North of Cumming, GA (lat >= 34.21)
+**Run:** 2026-12-16 05:02 | **Region:** North of Cumming, GA (lat >= 34.21)
 **Criteria:** $420,000 - $725,000 | 5+ acres (ideal 10+) | 2+ beds | Bonuses: Fiber Internet, Internet, Barn/Workshop
 
 ## Summary
 - **Active matches:** 38
-- **Brand-new this run:** 1
+- **Brand-new this run:** 0
 - **Price drops:** 0
 - **With 10+ acres:** 8
 - **Mentioning Fiber Internet:** 0
 - **Mentioning Internet (incl. Fiber):** 13
 - **Mentioning Barn / Workshop:** 30
-
-## New Listings This Run (1)
-
-### 2575 SW Utility Rd, Rocky Face, GA 30740 [Barn / Workshop]
-- **Price:** $649,000 | **Land:** 7.3 acres | **Beds/Baths:** 3 bd / 3 ba | 3784 sqft | **Score:** 30/100
-- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/2575-Utility-Rd_Rocky-Face_GA_30740_M64339-37464) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.748271,-85.063155)
-- **Barn/Workshop match:** "...complete privacy. A scenic pond, charming gazebo, and workshop make this property truly special. The main level featu..."
 
 ## Top Scored Active Matches
 
@@ -106,6 +99,6 @@
 
 ## Provider & Monthly Quota Status (2026-12)
 - **realty_in_us**: Fetched 200 candidate listings
-- **zillow**: Fetched 0 statewide GA candidate listings across 1 page(s)
-- **Monthly API Calls Used:** Realty in US: 82/450 | Zillow: 21/90
+- **zillow**: Error: Response status code does not indicate success: 504 (Gateway Time-out).
+- **Monthly API Calls Used:** Realty in US: 83/450 | Zillow: 21/90
 
