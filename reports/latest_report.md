@@ -1,6 +1,6 @@
 # North Georgia Property Scout Report
 
-**Run:** 2026-12-15 12:57 | **Region:** North of Cumming, GA (lat >= 34.21)
+**Run:** 2026-12-16 00:14 | **Region:** North of Cumming, GA (lat >= 34.21)
 **Criteria:** $420,000 - $725,000 | 5+ acres (ideal 10+) | 2+ beds | Bonuses: Fiber Internet, Internet, Barn/Workshop
 
 ## Summary
@@ -14,10 +14,10 @@
 
 ## New Listings This Run (1)
 
-### 550 Highway 254, Cleveland, GA 30528 [Barn / Workshop]
-- **Price:** $445,000 | **Land:** 6.17 acres | **Beds/Baths:** 3 bd / 3 ba | 1370 sqft | **Score:** 30/100
-- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/550-Highway-254_Cleveland_GA_30528_M59061-71166) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.570837,-83.650828)
-- **Barn/Workshop match:** "...so get two wells, a 2-car attached garage plus a 1-car detached garage/workshop, and a cleaned-up decommissioned chicken hous..."
+### 2575 SW Utility Rd, Rocky Face, GA 30740 [Barn / Workshop]
+- **Price:** $649,000 | **Land:** 7.3 acres | **Beds/Baths:** 3 bd / 3 ba | 3784 sqft | **Score:** 30/100
+- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/2575-Utility-Rd_Rocky-Face_GA_30740_M64339-37464) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.748271,-85.063155)
+- **Barn/Workshop match:** "...complete privacy. A scenic pond, charming gazebo, and workshop make this property truly special. The main level featu..."
 
 ## Top Scored Active Matches
 
@@ -106,6 +106,6 @@
 
 ## Provider & Monthly Quota Status (2026-12)
 - **realty_in_us**: Fetched 200 candidate listings
-- **zillow**: Skipped on evening run (morning_only saves Zillow free-tier quota; pass -ForceZillow to run now)
-- **Monthly API Calls Used:** Realty in US: 80/450 | Zillow: 20/90
+- **zillow**: Fetched 0 statewide GA candidate listings across 1 page(s)
+- **Monthly API Calls Used:** Realty in US: 82/450 | Zillow: 21/90
 
