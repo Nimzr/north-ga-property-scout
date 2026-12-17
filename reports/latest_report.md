@@ -1,23 +1,16 @@
 # North Georgia Property Scout Report
 
-**Run:** 2026-12-16 15:26 | **Region:** North of Cumming, GA (lat >= 34.21)
+**Run:** 2026-12-16 23:50 | **Region:** North of Cumming, GA (lat >= 34.21)
 **Criteria:** $420,000 - $725,000 | 5+ acres (ideal 10+) | 2+ beds | Bonuses: Fiber Internet, Internet, Barn/Workshop
 
 ## Summary
 - **Active matches:** 39
-- **Brand-new this run:** 1
+- **Brand-new this run:** 0
 - **Price drops:** 0
 - **With 10+ acres:** 8
 - **Mentioning Fiber Internet:** 0
 - **Mentioning Internet (incl. Fiber):** 13
 - **Mentioning Barn / Workshop:** 31
-
-## New Listings This Run (1)
-
-### 1436 Round Pond Rd, LaFayette, GA 30728 [Barn / Workshop]
-- **Price:** $479,000 | **Land:** 8.75 acres | **Beds/Baths:** 3 bd / 2 ba | 2112 sqft | **Score:** 30/100
-- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/1436-Round-Pond-Rd_La-Fayette_GA_30728_M67892-23778) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.739534,-85.214515)
-- **Barn/Workshop match:** "...established yard surrounding the home. A detached shed/outbuilding provides convenient storage for equipment, tools, and..."
 
 ## Top Scored Active Matches
 
@@ -107,5 +100,5 @@
 ## Provider & Monthly Quota Status (2026-12)
 - **realty_in_us**: Fetched 200 candidate listings
 - **zillow**: Skipped on evening run (morning_only saves Zillow free-tier quota; pass -ForceZillow to run now)
-- **Monthly API Calls Used:** Realty in US: 85/450 | Zillow: 21/90
+- **Monthly API Calls Used:** Realty in US: 86/450 | Zillow: 21/90
 
