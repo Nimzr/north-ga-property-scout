@@ -1,16 +1,23 @@
 # North Georgia Property Scout Report
 
-**Run:** 2026-12-16 23:50 | **Region:** North of Cumming, GA (lat >= 34.21)
+**Run:** 2026-12-17 12:28 | **Region:** North of Cumming, GA (lat >= 34.21)
 **Criteria:** $420,000 - $725,000 | 5+ acres (ideal 10+) | 2+ beds | Bonuses: Fiber Internet, Internet, Barn/Workshop
 
 ## Summary
-- **Active matches:** 39
-- **Brand-new this run:** 0
+- **Active matches:** 40
+- **Brand-new this run:** 1
 - **Price drops:** 0
 - **With 10+ acres:** 8
 - **Mentioning Fiber Internet:** 0
 - **Mentioning Internet (incl. Fiber):** 13
-- **Mentioning Barn / Workshop:** 31
+- **Mentioning Barn / Workshop:** 32
+
+## New Listings This Run (1)
+
+### 363 Charity Rd, Homer, GA 30547 [Barn / Workshop]
+- **Price:** $675,000 | **Land:** 7.74 acres | **Beds/Baths:** 4 bd / 3 ba | 3146 sqft | **Score:** 30/100
+- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/363-Charity-Rd_Homer_GA_30547_M94119-20289) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.358316,-83.463769)
+- **Barn/Workshop match:** "...king the wooded landscape. An attached two-car garage, detached garage, barn and storage shed provide ample space for hobbies..."
 
 ## Top Scored Active Matches
 
@@ -100,5 +107,5 @@
 ## Provider & Monthly Quota Status (2026-12)
 - **realty_in_us**: Fetched 200 candidate listings
 - **zillow**: Skipped on evening run (morning_only saves Zillow free-tier quota; pass -ForceZillow to run now)
-- **Monthly API Calls Used:** Realty in US: 86/450 | Zillow: 21/90
+- **Monthly API Calls Used:** Realty in US: 88/450 | Zillow: 21/90
 
