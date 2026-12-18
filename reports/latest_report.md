@@ -1,23 +1,28 @@
 # North Georgia Property Scout Report
 
-**Run:** 2026-12-17 12:28 | **Region:** North of Cumming, GA (lat >= 34.21)
+**Run:** 2026-12-17 23:07 | **Region:** North of Cumming, GA (lat >= 34.21)
 **Criteria:** $420,000 - $725,000 | 5+ acres (ideal 10+) | 2+ beds | Bonuses: Fiber Internet, Internet, Barn/Workshop
 
 ## Summary
 - **Active matches:** 40
-- **Brand-new this run:** 1
+- **Brand-new this run:** 2
 - **Price drops:** 0
 - **With 10+ acres:** 8
 - **Mentioning Fiber Internet:** 0
 - **Mentioning Internet (incl. Fiber):** 13
 - **Mentioning Barn / Workshop:** 32
 
-## New Listings This Run (1)
+## New Listings This Run (2)
 
-### 363 Charity Rd, Homer, GA 30547 [Barn / Workshop]
-- **Price:** $675,000 | **Land:** 7.74 acres | **Beds/Baths:** 4 bd / 3 ba | 3146 sqft | **Score:** 30/100
-- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/363-Charity-Rd_Homer_GA_30547_M94119-20289) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.358316,-83.463769)
-- **Barn/Workshop match:** "...king the wooded landscape. An attached two-car garage, detached garage, barn and storage shed provide ample space for hobbies..."
+### 93 Collins Nursery Ln, Blairsville, GA 30512 [Internet | Barn / Workshop]
+- **Price:** $689,000 | **Land:** 6.55 acres | **Beds/Baths:** 3 bd / 2 ba | 2516 sqft | **Score:** 45/100
+- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/93-Collins-Nursery-Ln_Blairsville_GA_30512_M66788-10445) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.81135,-83.875204)
+- **Internet match:** "...ectural Style: Rustic | Utilities: Sewer: Septic Tank; High Speed Internet; Water Source: Private, Well"
+- **Barn/Workshop match:** "...mily, guests, rental income, or a home office. A large barn presents tremendous potential and can be renovated, re..."
+
+### 183 Walraven Rd NE, Calhoun, GA 30701
+- **Price:** $489,900 | **Land:** 5 acres | **Beds/Baths:** 4 bd / 4 ba | 2909 sqft | **Score:** 0/100
+- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/183-Walraven-Rd-NE_Calhoun_GA_30701_M64777-52890) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.51554,-84.859464)
 
 ## Top Scored Active Matches
 
@@ -64,6 +69,12 @@
 - **Internet match:** "...one Available; Water Available; Electricity Available; High Speed Internet; Water Source: Well"
 - **Barn/Workshop match:** "...ivate retreat, where the fenced acreage and impressive barn provide an abundance of opportunity. Whether you're lo..."
 
+### 93 Collins Nursery Ln, Blairsville, GA 30512 [Internet | Barn / Workshop]
+- **Price:** $689,000 | **Land:** 6.55 acres | **Beds/Baths:** 3 bd / 2 ba | 2516 sqft | **Score:** 45/100
+- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/93-Collins-Nursery-Ln_Blairsville_GA_30512_M66788-10445) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.81135,-83.875204)
+- **Internet match:** "...ectural Style: Rustic | Utilities: Sewer: Septic Tank; High Speed Internet; Water Source: Private, Well"
+- **Barn/Workshop match:** "...mily, guests, rental income, or a home office. A large barn presents tremendous potential and can be renovated, re..."
+
 ### 448 Dixie Meadow Ln, Mount Airy, GA 30563 [Internet | Barn / Workshop]
 - **Price:** $674,442 | **Land:** 6.52 acres | **Beds/Baths:** 4 bd / 4 ba | 3018 sqft | **Score:** 45/100
 - **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/448-Dixie-Meadow-Ln_Mount-Airy_GA_30563_M67735-32676) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.544224,-83.482403)
@@ -100,12 +111,8 @@
 - **Internet match:** "...ectural Style: Rustic | Utilities: Sewer: Septic Tank; High Speed Internet; Water Source: Well"
 - **Barn/Workshop match:** "...ior and Lot Features: Water Feature; Other Structures: Workshop; Patio And Porch Features: Deck, Screened; Deck: Yes |..."
 
-### 444 Pleasant Oak Trl, Ellijay, GA 30540 [10+ Acres]
-- **Price:** $495,500 | **Land:** 12.62 acres | **Beds/Baths:** 3 bd / 3 ba | 3948 sqft | **Score:** 35/100
-- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/444-Pleasant-Oak-Trl_Ellijay_GA_30540_M55167-53347) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.712772,-84.588578)
-
 ## Provider & Monthly Quota Status (2026-12)
 - **realty_in_us**: Fetched 200 candidate listings
 - **zillow**: Skipped on evening run (morning_only saves Zillow free-tier quota; pass -ForceZillow to run now)
-- **Monthly API Calls Used:** Realty in US: 88/450 | Zillow: 21/90
+- **Monthly API Calls Used:** Realty in US: 91/450 | Zillow: 21/90
 
