@@ -1,28 +1,16 @@
 # North Georgia Property Scout Report
 
-**Run:** 2026-12-17 23:07 | **Region:** North of Cumming, GA (lat >= 34.21)
+**Run:** 2026-12-18 12:22 | **Region:** North of Cumming, GA (lat >= 34.21)
 **Criteria:** $420,000 - $725,000 | 5+ acres (ideal 10+) | 2+ beds | Bonuses: Fiber Internet, Internet, Barn/Workshop
 
 ## Summary
 - **Active matches:** 40
-- **Brand-new this run:** 2
+- **Brand-new this run:** 0
 - **Price drops:** 0
 - **With 10+ acres:** 8
 - **Mentioning Fiber Internet:** 0
 - **Mentioning Internet (incl. Fiber):** 13
 - **Mentioning Barn / Workshop:** 32
-
-## New Listings This Run (2)
-
-### 93 Collins Nursery Ln, Blairsville, GA 30512 [Internet | Barn / Workshop]
-- **Price:** $689,000 | **Land:** 6.55 acres | **Beds/Baths:** 3 bd / 2 ba | 2516 sqft | **Score:** 45/100
-- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/93-Collins-Nursery-Ln_Blairsville_GA_30512_M66788-10445) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.81135,-83.875204)
-- **Internet match:** "...ectural Style: Rustic | Utilities: Sewer: Septic Tank; High Speed Internet; Water Source: Private, Well"
-- **Barn/Workshop match:** "...mily, guests, rental income, or a home office. A large barn presents tremendous potential and can be renovated, re..."
-
-### 183 Walraven Rd NE, Calhoun, GA 30701
-- **Price:** $489,900 | **Land:** 5 acres | **Beds/Baths:** 4 bd / 4 ba | 2909 sqft | **Score:** 0/100
-- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/183-Walraven-Rd-NE_Calhoun_GA_30701_M64777-52890) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.51554,-84.859464)
 
 ## Top Scored Active Matches
 
@@ -114,5 +102,5 @@
 ## Provider & Monthly Quota Status (2026-12)
 - **realty_in_us**: Fetched 200 candidate listings
 - **zillow**: Skipped on evening run (morning_only saves Zillow free-tier quota; pass -ForceZillow to run now)
-- **Monthly API Calls Used:** Realty in US: 91/450 | Zillow: 21/90
+- **Monthly API Calls Used:** Realty in US: 92/450 | Zillow: 21/90
 
