@@ -1,16 +1,22 @@
 # North Georgia Property Scout Report
 
-**Run:** 2026-12-18 12:22 | **Region:** North of Cumming, GA (lat >= 34.21)
+**Run:** 2026-12-18 22:53 | **Region:** North of Cumming, GA (lat >= 34.21)
 **Criteria:** $420,000 - $725,000 | 5+ acres (ideal 10+) | 2+ beds | Bonuses: Fiber Internet, Internet, Barn/Workshop
 
 ## Summary
-- **Active matches:** 40
-- **Brand-new this run:** 0
+- **Active matches:** 41
+- **Brand-new this run:** 1
 - **Price drops:** 0
 - **With 10+ acres:** 8
 - **Mentioning Fiber Internet:** 0
 - **Mentioning Internet (incl. Fiber):** 13
 - **Mentioning Barn / Workshop:** 32
+
+## New Listings This Run (1)
+
+### 214 Beaumont Rd, Rock Spring, GA 30739
+- **Price:** $699,900 | **Land:** 5.98 acres | **Beds/Baths:** 3 bd / 4 ba | 2925 sqft | **Score:** 0/100
+- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/214-Beaumont-Rd_Rock-Spring_GA_30739_M63131-10245) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.802089,-85.212333)
 
 ## Top Scored Active Matches
 
@@ -102,5 +108,5 @@
 ## Provider & Monthly Quota Status (2026-12)
 - **realty_in_us**: Fetched 200 candidate listings
 - **zillow**: Skipped on evening run (morning_only saves Zillow free-tier quota; pass -ForceZillow to run now)
-- **Monthly API Calls Used:** Realty in US: 92/450 | Zillow: 21/90
+- **Monthly API Calls Used:** Realty in US: 94/450 | Zillow: 21/90
 
