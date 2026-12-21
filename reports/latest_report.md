@@ -1,16 +1,28 @@
 # North Georgia Property Scout Report
 
-**Run:** 2026-12-20 23:45 | **Region:** North of Cumming, GA (lat >= 34.21)
+**Run:** 2026-12-21 15:17 | **Region:** North of Cumming, GA (lat >= 34.21)
 **Criteria:** $420,000 - $725,000 | 5+ acres (ideal 10+) | 2+ beds | Bonuses: Fiber Internet, Internet, Barn/Workshop
 
 ## Summary
-- **Active matches:** 43
-- **Brand-new this run:** 0
+- **Active matches:** 45
+- **Brand-new this run:** 2
 - **Price drops:** 0
-- **With 10+ acres:** 9
+- **With 10+ acres:** 10
 - **Mentioning Fiber Internet:** 0
-- **Mentioning Internet (incl. Fiber):** 13
+- **Mentioning Internet (incl. Fiber):** 15
 - **Mentioning Barn / Workshop:** 33
+
+## New Listings This Run (2)
+
+### 344 Mell Haggard Dr, Danielsville, GA 30633 [10+ Acres | Internet]
+- **Price:** $510,000 | **Land:** 10 acres | **Beds/Baths:** 3 bd / 2 ba | 1512 sqft | **Score:** 50/100
+- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/344-Mell-Haggard-Dr_Danielsville_GA_30633_M91072-67055) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.233439,-83.306824)
+- **Internet match:** "...perty: Yes; Sewer: Septic Tank; Electricity Available; High Speed Internet; Water Source: Well"
+
+### 7643 Highway 145, Carnesville, GA 30521 [Internet]
+- **Price:** $625,000 | **Land:** 7.88 acres | **Beds/Baths:** 7 bd / 4 ba | 4578 sqft | **Score:** 15/100
+- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/7643-Highway-145_Carnesville_GA_30521_M57745-24836) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.364609,-83.228473)
+- **Internet match:** "...: Septic Tank; Cable Available; Electricity Available; High Speed Internet; Water Source: Public"
 
 ## Top Scored Active Matches
 
@@ -43,6 +55,11 @@
 - **Price:** $435,000 | **Land:** 10.86 acres | **Beds/Baths:** 2 bd / 2 ba | 1612 sqft | **Score:** 65/100
 - **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/1287-Shope-Lake-Rd-SE_Rydal_GA_30171_M92677-18674) | [Zillow](https://www.zillow.com/homedetails/1287-Shope-Lake-Rd-SE-Rydal-GA-30171/91055972_zpid/) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.418858,-84.835426)
 - **Barn/Workshop match:** "...tside is turn-key for horses or livestock--featuring a barn with 4 horse stalls, fenced pastures, a detached build..."
+
+### 344 Mell Haggard Dr, Danielsville, GA 30633 [10+ Acres | Internet]
+- **Price:** $510,000 | **Land:** 10 acres | **Beds/Baths:** 3 bd / 2 ba | 1512 sqft | **Score:** 50/100
+- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/344-Mell-Haggard-Dr_Danielsville_GA_30633_M91072-67055) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.233439,-83.306824)
+- **Internet match:** "...perty: Yes; Sewer: Septic Tank; Electricity Available; High Speed Internet; Water Source: Well"
 
 ### 647 Thomas Bluff Rd NE, Rome, GA 30161 [Internet | Barn / Workshop]
 - **Price:** $524,900 | **Land:** 9.44 acres | **Beds/Baths:** 5 bd / 3 ba | 2217 sqft | **Score:** 45/100
@@ -92,14 +109,8 @@
 - **Internet match:** "...perty: Yes; Sewer: Septic Tank; Electricity Available; High Speed Internet; Water Source: Shared Well, Well"
 - **Barn/Workshop match:** "...es an oversized two-car drive-under garage, a spacious workshop or hobby room and an additional storage room with exte..."
 
-### 325 Foggy Creek Ln, Clarkesville, GA 30523 [Internet | Barn / Workshop]
-- **Price:** $639,900 | **Land:** 5.46 acres | **Beds/Baths:** 3 bd / 3 ba | 1913 sqft | **Score:** 45/100
-- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/325-Foggy-Creek-Ln_Clarkesville_GA_30523_M67434-96326) | [Zillow](https://www.zillow.com/homedetails/325-Foggy-Creek-Ln-Clarkesville-GA-30523/295050557_zpid/) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.692156,-83.62815)
-- **Internet match:** "...perty: Yes; Sewer: Septic Tank; Electricity Available; High Speed Internet; Phone Available; Propane; Water Source: Well"
-- **Barn/Workshop match:** "...asement also plumbed for kitchen and full bath and has workshop area and tons of storage. So many extras - too many to..."
-
 ## Provider & Monthly Quota Status (2026-12)
 - **realty_in_us**: Fetched 200 candidate listings
 - **zillow**: Skipped on evening run (morning_only saves Zillow free-tier quota; pass -ForceZillow to run now)
-- **Monthly API Calls Used:** Realty in US: 98/450 | Zillow: 25/90
+- **Monthly API Calls Used:** Realty in US: 101/450 | Zillow: 25/90
 
