@@ -1,28 +1,16 @@
 # North Georgia Property Scout Report
 
-**Run:** 2026-12-21 15:17 | **Region:** North of Cumming, GA (lat >= 34.21)
+**Run:** 2026-12-22 00:15 | **Region:** North of Cumming, GA (lat >= 34.21)
 **Criteria:** $420,000 - $725,000 | 5+ acres (ideal 10+) | 2+ beds | Bonuses: Fiber Internet, Internet, Barn/Workshop
 
 ## Summary
 - **Active matches:** 45
-- **Brand-new this run:** 2
+- **Brand-new this run:** 0
 - **Price drops:** 0
 - **With 10+ acres:** 10
 - **Mentioning Fiber Internet:** 0
 - **Mentioning Internet (incl. Fiber):** 15
 - **Mentioning Barn / Workshop:** 33
-
-## New Listings This Run (2)
-
-### 344 Mell Haggard Dr, Danielsville, GA 30633 [10+ Acres | Internet]
-- **Price:** $510,000 | **Land:** 10 acres | **Beds/Baths:** 3 bd / 2 ba | 1512 sqft | **Score:** 50/100
-- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/344-Mell-Haggard-Dr_Danielsville_GA_30633_M91072-67055) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.233439,-83.306824)
-- **Internet match:** "...perty: Yes; Sewer: Septic Tank; Electricity Available; High Speed Internet; Water Source: Well"
-
-### 7643 Highway 145, Carnesville, GA 30521 [Internet]
-- **Price:** $625,000 | **Land:** 7.88 acres | **Beds/Baths:** 7 bd / 4 ba | 4578 sqft | **Score:** 15/100
-- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/7643-Highway-145_Carnesville_GA_30521_M57745-24836) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.364609,-83.228473)
-- **Internet match:** "...: Septic Tank; Cable Available; Electricity Available; High Speed Internet; Water Source: Public"
 
 ## Top Scored Active Matches
 
@@ -58,7 +46,7 @@
 
 ### 344 Mell Haggard Dr, Danielsville, GA 30633 [10+ Acres | Internet]
 - **Price:** $510,000 | **Land:** 10 acres | **Beds/Baths:** 3 bd / 2 ba | 1512 sqft | **Score:** 50/100
-- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/344-Mell-Haggard-Dr_Danielsville_GA_30633_M91072-67055) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.233439,-83.306824)
+- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/344-Mell-Haggard-Dr_Danielsville_GA_30633_M91072-67055) | [Zillow](https://www.zillow.com/homedetails/344-Mell-Haggard-Dr-Danielsville-GA-30633/230139662_zpid/) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.233439,-83.306824)
 - **Internet match:** "...perty: Yes; Sewer: Septic Tank; Electricity Available; High Speed Internet; Water Source: Well"
 
 ### 647 Thomas Bluff Rd NE, Rome, GA 30161 [Internet | Barn / Workshop]
@@ -111,6 +99,6 @@
 
 ## Provider & Monthly Quota Status (2026-12)
 - **realty_in_us**: Fetched 200 candidate listings
-- **zillow**: Skipped on evening run (morning_only saves Zillow free-tier quota; pass -ForceZillow to run now)
-- **Monthly API Calls Used:** Realty in US: 101/450 | Zillow: 25/90
+- **zillow**: Fetched 82 statewide GA candidate listings across 2 page(s)
+- **Monthly API Calls Used:** Realty in US: 102/450 | Zillow: 27/90
 
