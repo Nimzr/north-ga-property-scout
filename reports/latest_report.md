@@ -1,16 +1,22 @@
 # North Georgia Property Scout Report
 
-**Run:** 2026-12-22 23:50 | **Region:** North of Cumming, GA (lat >= 34.21)
+**Run:** 2026-12-23 13:18 | **Region:** North of Cumming, GA (lat >= 34.21)
 **Criteria:** $420,000 - $725,000 | 5+ acres (ideal 10+) | 2+ beds | Bonuses: Fiber Internet, Internet, Barn/Workshop
 
 ## Summary
-- **Active matches:** 45
-- **Brand-new this run:** 0
+- **Active matches:** 46
+- **Brand-new this run:** 1
 - **Price drops:** 0
-- **With 10+ acres:** 10
+- **With 10+ acres:** 11
 - **Mentioning Fiber Internet:** 0
 - **Mentioning Internet (incl. Fiber):** 15
 - **Mentioning Barn / Workshop:** 33
+
+## New Listings This Run (1)
+
+### 5716 Stephens Rd, Flowery Branch, GA 30542 [10+ Acres]
+- **Price:** $724,900 | **Land:** 11.09 acres | **Beds/Baths:** 5 bd / 5 ba | 3145 sqft | **Score:** 35/100
+- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/5716-Stephens-Rd_Flowery-Branch_GA_30542_M94095-74364) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.221718,-83.926041)
 
 ## Top Scored Active Matches
 
@@ -100,5 +106,5 @@
 ## Provider & Monthly Quota Status (2026-12)
 - **realty_in_us**: Fetched 200 candidate listings
 - **zillow**: Skipped on evening run (morning_only saves Zillow free-tier quota; pass -ForceZillow to run now)
-- **Monthly API Calls Used:** Realty in US: 104/450 | Zillow: 27/90
+- **Monthly API Calls Used:** Realty in US: 106/450 | Zillow: 27/90
 
