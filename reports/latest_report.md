@@ -1,16 +1,16 @@
 # North Georgia Property Scout Report
 
-**Run:** 2026-12-24 13:22 | **Region:** North of Cumming, GA (lat >= 34.21)
+**Run:** 2026-12-25 00:18 | **Region:** North of Cumming, GA (lat >= 34.21)
 **Criteria:** $420,000 - $725,000 | 5+ acres (ideal 10+) | 2+ beds | Bonuses: Fiber Internet, Internet, Barn/Workshop
 
 ## Summary
-- **Active matches:** 46
+- **Active matches:** 45
 - **Brand-new this run:** 0
 - **Price drops:** 0
 - **With 10+ acres:** 11
 - **Mentioning Fiber Internet:** 0
 - **Mentioning Internet (incl. Fiber):** 15
-- **Mentioning Barn / Workshop:** 33
+- **Mentioning Barn / Workshop:** 32
 
 ## Top Scored Active Matches
 
@@ -99,6 +99,6 @@
 
 ## Provider & Monthly Quota Status (2026-12)
 - **realty_in_us**: Fetched 200 candidate listings
-- **zillow**: Skipped on evening run (morning_only saves Zillow free-tier quota; pass -ForceZillow to run now)
-- **Monthly API Calls Used:** Realty in US: 108/450 | Zillow: 27/90
+- **zillow**: Fetched 82 statewide GA candidate listings across 2 page(s)
+- **Monthly API Calls Used:** Realty in US: 109/450 | Zillow: 29/90
 
