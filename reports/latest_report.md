@@ -1,23 +1,16 @@
 # North Georgia Property Scout Report
 
-**Run:** 2026-12-25 23:55 | **Region:** North of Cumming, GA (lat >= 34.21)
+**Run:** 2026-12-26 12:12 | **Region:** North of Cumming, GA (lat >= 34.21)
 **Criteria:** $420,000 - $725,000 | 5+ acres (ideal 10+) | 2+ beds | Bonuses: Fiber Internet, Internet, Barn/Workshop
 
 ## Summary
-- **Active matches:** 46
-- **Brand-new this run:** 1
+- **Active matches:** 45
+- **Brand-new this run:** 0
 - **Price drops:** 0
-- **With 10+ acres:** 12
+- **With 10+ acres:** 11
 - **Mentioning Fiber Internet:** 0
 - **Mentioning Internet (incl. Fiber):** 15
-- **Mentioning Barn / Workshop:** 33
-
-## New Listings This Run (1)
-
-### 415 Highway 151, LaFayette, GA 30728 [10+ Acres | Barn / Workshop]
-- **Price:** $675,000 | **Land:** 18.71 acres | **Beds/Baths:** 3 bd / 3 ba | 2815 sqft | **Score:** 65/100
-- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/415-Highway-151_La-Fayette_GA_30728_M63084-89268) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.76119,-85.152128)
-- **Barn/Workshop match:** "...uding a home theater, recreation room, fitness center, workshop, or additional living quarters. The large unfinished s..."
+- **Mentioning Barn / Workshop:** 32
 
 ## Top Scored Active Matches
 
@@ -40,11 +33,6 @@
 - **Price:** $675,000 | **Land:** 18.71 acres | **Beds/Baths:** 3 bd / 3 ba | 2815 sqft | **Score:** 65/100
 - **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/415-Highway-151_La-Fayette_GA_30728_M63084-89268) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.76119,-85.152128)
 - **Barn/Workshop match:** "...uding a home theater, recreation room, fitness center, workshop, or additional living quarters. The large unfinished s..."
-
-### 1857 Tugalo Village Rd, Clarkesville, GA 30523 [10+ Acres | Barn / Workshop]
-- **Price:** $650,000 | **Land:** 15.98 acres | **Beds/Baths:** 3 bd / 2 ba | 2500 sqft | **Score:** 65/100
-- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/1857-Tugalo-Village-Rd_Clarkesville_GA_30523_M57910-38847) | [Zillow](https://www.zillow.com/homedetails/1857-Tugalo-Village-Rd-Clarkesville-GA-30523/89944830_zpid/) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.706628,-83.382123)
-- **Barn/Workshop match:** "...PRIVATE ACRES, MOODY BRANCH & AN IMPRESSIVE OVERSIZED BARN/WORKSHOP! Escape to your own private North Georgia ret..."
 
 ### 821 Everett Springs Rd, Calhoun, GA 30701 [10+ Acres | Barn / Workshop]
 - **Price:** $449,900 | **Land:** 14.91 acres | **Beds/Baths:** 6 bd / 4 ba | 2450 sqft | **Score:** 65/100
@@ -103,8 +91,14 @@
 - **Internet match:** "...: Septic Tank; Cable Available; Electricity Available; High Speed Internet; Propane; Water Source: Well"
 - **Barn/Workshop match:** "...nd lots of room for a garden or additional home. Giant red barn full of workbenches, storage and built in tools. Link..."
 
+### 10 Quail Ridge Dr, Cleveland, GA 30528 [Internet | Barn / Workshop]
+- **Price:** $515,000 | **Land:** 5.51 acres | **Beds/Baths:** 4 bd / 3 ba | 2096 sqft | **Score:** 45/100
+- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/10-Quail-Ridge-Dr_Cleveland_GA_30528_M54178-75522) | [Zillow](https://www.zillow.com/homedetails/10-Quail-Ridge-Dr-Cleveland-GA-30528/101430680_zpid/) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.646118,-83.796924)
+- **Internet match:** "...perty: Yes; Sewer: Septic Tank; Electricity Available; High Speed Internet; Water Source: Shared Well, Well"
+- **Barn/Workshop match:** "...es an oversized two-car drive-under garage, a spacious workshop or hobby room and an additional storage room with exte..."
+
 ## Provider & Monthly Quota Status (2026-12)
 - **realty_in_us**: Fetched 200 candidate listings
 - **zillow**: Skipped on evening run (morning_only saves Zillow free-tier quota; pass -ForceZillow to run now)
-- **Monthly API Calls Used:** Realty in US: 112/450 | Zillow: 29/90
+- **Monthly API Calls Used:** Realty in US: 113/450 | Zillow: 29/90
 
