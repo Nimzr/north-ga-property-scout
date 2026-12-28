@@ -1,13 +1,13 @@
 # North Georgia Property Scout Report
 
-**Run:** 2026-12-27 12:17 | **Region:** North of Cumming, GA (lat >= 34.21)
+**Run:** 2026-12-28 00:39 | **Region:** North of Cumming, GA (lat >= 34.21)
 **Criteria:** $420,000 - $725,000 | 5+ acres (ideal 10+) | 2+ beds | Bonuses: Fiber Internet, Internet, Barn/Workshop
 
 ## Summary
-- **Active matches:** 46
+- **Active matches:** 45
 - **Brand-new this run:** 0
 - **Price drops:** 0
-- **With 10+ acres:** 12
+- **With 10+ acres:** 11
 - **Mentioning Fiber Internet:** 0
 - **Mentioning Internet (incl. Fiber):** 15
 - **Mentioning Barn / Workshop:** 33
@@ -31,7 +31,7 @@
 
 ### 415 Highway 151, LaFayette, GA 30728 [10+ Acres | Barn / Workshop]
 - **Price:** $675,000 | **Land:** 18.71 acres | **Beds/Baths:** 3 bd / 3 ba | 2815 sqft | **Score:** 65/100
-- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/415-Highway-151_La-Fayette_GA_30728_M63084-89268) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.76119,-85.152128)
+- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/415-Highway-151_La-Fayette_GA_30728_M63084-89268) | [Zillow](https://www.zillow.com/homedetails/415-Highway-151-La-Fayette-GA-30728/54064720_zpid/) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.76119,-85.152128)
 - **Barn/Workshop match:** "...uding a home theater, recreation room, fitness center, workshop, or additional living quarters. The large unfinished s..."
 
 ### 1857 Tugalo Village Rd, Clarkesville, GA 30523 [10+ Acres | Barn / Workshop]
@@ -98,6 +98,6 @@
 
 ## Provider & Monthly Quota Status (2026-12)
 - **realty_in_us**: Fetched 200 candidate listings
-- **zillow**: Skipped on evening run (morning_only saves Zillow free-tier quota; pass -ForceZillow to run now)
-- **Monthly API Calls Used:** Realty in US: 115/450 | Zillow: 29/90
+- **zillow**: Fetched 82 statewide GA candidate listings across 2 page(s)
+- **Monthly API Calls Used:** Realty in US: 116/450 | Zillow: 31/90
 
