@@ -1,23 +1,16 @@
 # North Georgia Property Scout Report
 
-**Run:** 2026-12-29 00:51 | **Region:** North of Cumming, GA (lat >= 34.21)
+**Run:** 2026-12-29 14:39 | **Region:** North of Cumming, GA (lat >= 34.21)
 **Criteria:** $420,000 - $725,000 | 5+ acres (ideal 10+) | 2+ beds | Bonuses: Fiber Internet, Internet, Barn/Workshop
 
 ## Summary
 - **Active matches:** 44
-- **Brand-new this run:** 1
+- **Brand-new this run:** 0
 - **Price drops:** 0
 - **With 10+ acres:** 9
 - **Mentioning Fiber Internet:** 0
 - **Mentioning Internet (incl. Fiber):** 15
 - **Mentioning Barn / Workshop:** 32
-
-## New Listings This Run (1)
-
-### 1132 N Three Notch Rd, Ringgold, GA 30736 (Catoosa County County) [Barn / Workshop]
-- **Price:** $685,000 | **Land:** 6 acres | **Beds/Baths:** 3 bd / 3 ba | 2216 sqft | **Score:** 30/100
-- **Links:** [Zillow](https://www.zillow.com/homedetails/1132-N-Three-Notch-Rd-Ringgold-GA-30736/121870010_zpid/) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.88319,-85.120575)
-- **Barn/Workshop match:** "...cy, spacious country living and exceptional garage and workshop space. Built in 2013, this home features approximately..."
 
 ## Top Scored Active Matches
 
@@ -107,6 +100,6 @@
 
 ## Provider & Monthly Quota Status (2026-12)
 - **realty_in_us**: Fetched 200 candidate listings
-- **zillow**: Fetched 82 statewide GA candidate listings across 2 page(s)
-- **Monthly API Calls Used:** Realty in US: 118/450 | Zillow: 34/90
+- **zillow**: Skipped on evening run (morning_only saves Zillow free-tier quota; pass -ForceZillow to run now)
+- **Monthly API Calls Used:** Realty in US: 119/450 | Zillow: 34/90
 
