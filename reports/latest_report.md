@@ -1,16 +1,26 @@
 # North Georgia Property Scout Report
 
-**Run:** 2026-12-29 14:39 | **Region:** North of Cumming, GA (lat >= 34.21)
+**Run:** 2026-12-30 00:33 | **Region:** North of Cumming, GA (lat >= 34.21)
 **Criteria:** $420,000 - $725,000 | 5+ acres (ideal 10+) | 2+ beds | Bonuses: Fiber Internet, Internet, Barn/Workshop
 
 ## Summary
-- **Active matches:** 44
-- **Brand-new this run:** 0
+- **Active matches:** 46
+- **Brand-new this run:** 2
 - **Price drops:** 0
 - **With 10+ acres:** 9
 - **Mentioning Fiber Internet:** 0
 - **Mentioning Internet (incl. Fiber):** 15
 - **Mentioning Barn / Workshop:** 32
+
+## New Listings This Run (2)
+
+### 1166 Lower Burris Rd, Canton, GA 30114
+- **Price:** $725,000 | **Land:** 8.43 acres | **Beds/Baths:** 4 bd / 3 ba | 3912 sqft | **Score:** 0/100
+- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/1166-Lower-Burris-Rd_Canton_GA_30114_M54434-17978) | [Zillow](https://www.zillow.com/homedetails/1166-Lower-Burris-Rd-Canton-GA-30114/51092583_zpid/) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.290848,-84.49795)
+
+### 5912 Frank Gailey Rd, Clermont, GA 30527 (Hall County County)
+- **Price:** $625,000 | **Land:** 8.31 acres | **Beds/Baths:** 4 bd / 3 ba | 2148 sqft | **Score:** 0/100
+- **Links:** [Zillow](https://www.zillow.com/homedetails/5912-Frank-Gailey-Rd-Clermont-GA-30527/467315617_zpid/) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.46867,-83.79484)
 
 ## Top Scored Active Matches
 
@@ -100,6 +110,6 @@
 
 ## Provider & Monthly Quota Status (2026-12)
 - **realty_in_us**: Fetched 200 candidate listings
-- **zillow**: Skipped on evening run (morning_only saves Zillow free-tier quota; pass -ForceZillow to run now)
-- **Monthly API Calls Used:** Realty in US: 119/450 | Zillow: 34/90
+- **zillow**: Fetched 82 statewide GA candidate listings across 2 page(s)
+- **Monthly API Calls Used:** Realty in US: 121/450 | Zillow: 37/90
 
