@@ -1,26 +1,23 @@
 # North Georgia Property Scout Report
 
-**Run:** 2026-12-30 00:33 | **Region:** North of Cumming, GA (lat >= 34.21)
+**Run:** 2026-12-30 13:58 | **Region:** North of Cumming, GA (lat >= 34.21)
 **Criteria:** $420,000 - $725,000 | 5+ acres (ideal 10+) | 2+ beds | Bonuses: Fiber Internet, Internet, Barn/Workshop
 
 ## Summary
 - **Active matches:** 46
-- **Brand-new this run:** 2
+- **Brand-new this run:** 1
 - **Price drops:** 0
-- **With 10+ acres:** 9
+- **With 10+ acres:** 8
 - **Mentioning Fiber Internet:** 0
 - **Mentioning Internet (incl. Fiber):** 15
 - **Mentioning Barn / Workshop:** 32
 
-## New Listings This Run (2)
+## New Listings This Run (1)
 
-### 1166 Lower Burris Rd, Canton, GA 30114
-- **Price:** $725,000 | **Land:** 8.43 acres | **Beds/Baths:** 4 bd / 3 ba | 3912 sqft | **Score:** 0/100
-- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/1166-Lower-Burris-Rd_Canton_GA_30114_M54434-17978) | [Zillow](https://www.zillow.com/homedetails/1166-Lower-Burris-Rd-Canton-GA-30114/51092583_zpid/) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.290848,-84.49795)
-
-### 5912 Frank Gailey Rd, Clermont, GA 30527 (Hall County County)
-- **Price:** $625,000 | **Land:** 8.31 acres | **Beds/Baths:** 4 bd / 3 ba | 2148 sqft | **Score:** 0/100
-- **Links:** [Zillow](https://www.zillow.com/homedetails/5912-Frank-Gailey-Rd-Clermont-GA-30527/467315617_zpid/) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.46867,-83.79484)
+### 1180 Worley Creek Rd, Lakemont, GA 30552 [Barn / Workshop]
+- **Price:** $490,000 | **Land:** 8.89 acres | **Beds/Baths:** 3 bd / 3 ba | 1 sqft | **Score:** 30/100
+- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/1180-Worley-Creek-Rd_Lakemont_GA_30552_M66409-82151) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.797545,-83.44397)
+- **Barn/Workshop match:** "...ickleball courts, recreation fields, and an equestrian barn. The property is situated directly across the road fro..."
 
 ## Top Scored Active Matches
 
@@ -38,11 +35,6 @@
 - **Price:** $675,000 | **Land:** 18.71 acres | **Beds/Baths:** 3 bd / 3 ba | 2815 sqft | **Score:** 65/100
 - **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/415-Highway-151_La-Fayette_GA_30728_M63084-89268) | [Zillow](https://www.zillow.com/homedetails/415-Highway-151-La-Fayette-GA-30728/54064720_zpid/) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.76119,-85.152128)
 - **Barn/Workshop match:** "...uding a home theater, recreation room, fitness center, workshop, or additional living quarters. The large unfinished s..."
-
-### 821 Everett Springs Rd, Calhoun, GA 30701 [10+ Acres | Barn / Workshop]
-- **Price:** $449,900 | **Land:** 14.91 acres | **Beds/Baths:** 6 bd / 4 ba | 2450 sqft | **Score:** 65/100
-- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/821-Everett-Springs-Rd_Calhoun_GA_30701_M94972-41226) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.458995,-85.117633)
-- **Barn/Workshop match:** "...eatures: Lighting; Private Entrance; Other Structures: Barn(s), Guest House, Outbuilding, Second Residence, Shed(s..."
 
 ### 1287 Shope Lake Rd SE, Rydal, GA 30171 [10+ Acres | Barn / Workshop]
 - **Price:** $435,000 | **Land:** 10.86 acres | **Beds/Baths:** 2 bd / 2 ba | 1612 sqft | **Score:** 65/100
@@ -108,8 +100,14 @@
 - **Internet match:** "...perty: Yes; Sewer: Septic Tank; Electricity Available; High Speed Internet; Phone Available; Propane; Water Source: Well"
 - **Barn/Workshop match:** "...asement also plumbed for kitchen and full bath and has workshop area and tons of storage. So many extras - too many to..."
 
+### 196 Christian Xing, Morganton, GA 30560 [Internet | Barn / Workshop]
+- **Price:** $685,000 | **Land:** 5.25 acres | **Beds/Baths:** 3 bd / 3 ba | 1800 sqft | **Score:** 45/100
+- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/196-Christian-Xing_Morganton_GA_30560_M50535-78004) | [Zillow](https://www.zillow.com/homedetails/196-Christian-Xing-Morganton-GA-30560/228798592_zpid/) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.871782,-84.139197)
+- **Internet match:** "...ectural Style: Rustic | Utilities: Sewer: Septic Tank; High Speed Internet; Water Source: Well"
+- **Barn/Workshop match:** "...ior and Lot Features: Water Feature; Other Structures: Workshop; Patio And Porch Features: Deck, Screened; Deck: Yes |..."
+
 ## Provider & Monthly Quota Status (2026-12)
 - **realty_in_us**: Fetched 200 candidate listings
-- **zillow**: Fetched 82 statewide GA candidate listings across 2 page(s)
-- **Monthly API Calls Used:** Realty in US: 121/450 | Zillow: 37/90
+- **zillow**: Skipped on evening run (morning_only saves Zillow free-tier quota; pass -ForceZillow to run now)
+- **Monthly API Calls Used:** Realty in US: 123/450 | Zillow: 37/90
 
