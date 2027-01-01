@@ -1,16 +1,22 @@
 # North Georgia Property Scout Report
 
-**Run:** 2027-01-01 00:50 | **Region:** North of Cumming, GA (lat >= 34.21)
+**Run:** 2027-01-01 14:30 | **Region:** North of Cumming, GA (lat >= 34.21)
 **Criteria:** $420,000 - $725,000 | 5+ acres (ideal 10+) | 2+ beds | Bonuses: Fiber Internet, Internet, Barn/Workshop
 
 ## Summary
-- **Active matches:** 46
-- **Brand-new this run:** 0
+- **Active matches:** 47
+- **Brand-new this run:** 1
 - **Price drops:** 0
-- **With 10+ acres:** 8
+- **With 10+ acres:** 9
 - **Mentioning Fiber Internet:** 0
 - **Mentioning Internet (incl. Fiber):** 15
 - **Mentioning Barn / Workshop:** 32
+
+## New Listings This Run (1)
+
+### 2444 Cloverdale Rd, Rising Fawn, GA 30738 [10+ Acres]
+- **Price:** $540,000 | **Land:** 10 acres | **Beds/Baths:** 3 bd / 3 ba | 2538 sqft | **Score:** 35/100
+- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/2444-Cloverdale-Rd_Rising-Fawn_GA_30738_M68147-86074) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.703351,-85.534441)
 
 ## Top Scored Active Matches
 
@@ -101,6 +107,6 @@
 
 ## Provider & Monthly Quota Status (2027-01)
 - **realty_in_us**: Fetched 200 candidate listings
-- **zillow**: Fetched 82 statewide GA candidate listings across 2 page(s)
-- **Monthly API Calls Used:** Realty in US: 1/450 | Zillow: 2/90
+- **zillow**: Skipped on evening run (morning_only saves Zillow free-tier quota; pass -ForceZillow to run now)
+- **Monthly API Calls Used:** Realty in US: 3/450 | Zillow: 2/90
 
