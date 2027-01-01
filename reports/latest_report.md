@@ -1,23 +1,16 @@
 # North Georgia Property Scout Report
 
-**Run:** 2026-12-31 14:08 | **Region:** North of Cumming, GA (lat >= 34.21)
+**Run:** 2027-01-01 00:50 | **Region:** North of Cumming, GA (lat >= 34.21)
 **Criteria:** $420,000 - $725,000 | 5+ acres (ideal 10+) | 2+ beds | Bonuses: Fiber Internet, Internet, Barn/Workshop
 
 ## Summary
-- **Active matches:** 47
-- **Brand-new this run:** 1
+- **Active matches:** 46
+- **Brand-new this run:** 0
 - **Price drops:** 0
 - **With 10+ acres:** 8
 - **Mentioning Fiber Internet:** 0
 - **Mentioning Internet (incl. Fiber):** 15
-- **Mentioning Barn / Workshop:** 33
-
-## New Listings This Run (1)
-
-### 1505 Wayside Rd NE, Rome, GA 30161 [Barn / Workshop]
-- **Price:** $500,000 | **Land:** 5.45 acres | **Beds/Baths:** 4 bd / 3 ba | 2531 sqft | **Score:** 30/100
-- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/1505-Wayside-Rd-NE_Rome_GA_30161_M60082-99445) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.291165,-85.08328)
-- **Barn/Workshop match:** "...ring a two car attached garage PLUS a detached two bay workshop complete with electricity and a half bath, this proper..."
+- **Mentioning Barn / Workshop:** 32
 
 ## Top Scored Active Matches
 
@@ -106,8 +99,8 @@
 - **Internet match:** "...ectural Style: Rustic | Utilities: Sewer: Septic Tank; High Speed Internet; Water Source: Well"
 - **Barn/Workshop match:** "...ior and Lot Features: Water Feature; Other Structures: Workshop; Patio And Porch Features: Deck, Screened; Deck: Yes |..."
 
-## Provider & Monthly Quota Status (2026-12)
+## Provider & Monthly Quota Status (2027-01)
 - **realty_in_us**: Fetched 200 candidate listings
-- **zillow**: Skipped on evening run (morning_only saves Zillow free-tier quota; pass -ForceZillow to run now)
-- **Monthly API Calls Used:** Realty in US: 126/450 | Zillow: 39/90
+- **zillow**: Fetched 82 statewide GA candidate listings across 2 page(s)
+- **Monthly API Calls Used:** Realty in US: 1/450 | Zillow: 2/90
 
