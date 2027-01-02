@@ -1,23 +1,16 @@
 # North Georgia Property Scout Report
 
-**Run:** 2027-01-02 00:26 | **Region:** North of Cumming, GA (lat >= 34.21)
+**Run:** 2027-01-02 12:45 | **Region:** North of Cumming, GA (lat >= 34.21)
 **Criteria:** $420,000 - $725,000 | 5+ acres (ideal 10+) | 2+ beds | Bonuses: Fiber Internet, Internet, Barn/Workshop
 
 ## Summary
-- **Active matches:** 47
-- **Brand-new this run:** 1
+- **Active matches:** 45
+- **Brand-new this run:** 0
 - **Price drops:** 0
 - **With 10+ acres:** 9
 - **Mentioning Fiber Internet:** 0
 - **Mentioning Internet (incl. Fiber):** 16
-- **Mentioning Barn / Workshop:** 31
-
-## New Listings This Run (1)
-
-### 288 Sanctuary Dr, Toccoa, GA 30577 [10+ Acres | Internet]
-- **Price:** $437,000 | **Land:** 30 acres | **Beds/Baths:** 3 bd / 2 ba | 1904 sqft | **Score:** 50/100
-- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/288-Sanctuary-Dr_Toccoa_GA_30577_M53386-72981) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.625474,-83.303665)
-- **Internet match:** "...: Septic Tank; Cable Available; Electricity Available; High Speed Internet; Phone Available; Water Available; Water Source: Publi..."
+- **Mentioning Barn / Workshop:** 29
 
 ## Top Scored Active Matches
 
@@ -108,6 +101,6 @@
 
 ## Provider & Monthly Quota Status (2027-01)
 - **realty_in_us**: Fetched 200 candidate listings
-- **zillow**: Fetched 82 statewide GA candidate listings across 2 page(s)
-- **Monthly API Calls Used:** Realty in US: 5/450 | Zillow: 4/90
+- **zillow**: Skipped on evening run (morning_only saves Zillow free-tier quota; pass -ForceZillow to run now)
+- **Monthly API Calls Used:** Realty in US: 6/450 | Zillow: 4/90
 
