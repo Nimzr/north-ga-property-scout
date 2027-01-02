@@ -1,6 +1,6 @@
 # North Georgia Property Scout Report
 
-**Run:** 2027-01-01 14:30 | **Region:** North of Cumming, GA (lat >= 34.21)
+**Run:** 2027-01-02 00:26 | **Region:** North of Cumming, GA (lat >= 34.21)
 **Criteria:** $420,000 - $725,000 | 5+ acres (ideal 10+) | 2+ beds | Bonuses: Fiber Internet, Internet, Barn/Workshop
 
 ## Summary
@@ -9,14 +9,15 @@
 - **Price drops:** 0
 - **With 10+ acres:** 9
 - **Mentioning Fiber Internet:** 0
-- **Mentioning Internet (incl. Fiber):** 15
-- **Mentioning Barn / Workshop:** 32
+- **Mentioning Internet (incl. Fiber):** 16
+- **Mentioning Barn / Workshop:** 31
 
 ## New Listings This Run (1)
 
-### 2444 Cloverdale Rd, Rising Fawn, GA 30738 [10+ Acres]
-- **Price:** $540,000 | **Land:** 10 acres | **Beds/Baths:** 3 bd / 3 ba | 2538 sqft | **Score:** 35/100
-- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/2444-Cloverdale-Rd_Rising-Fawn_GA_30738_M68147-86074) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.703351,-85.534441)
+### 288 Sanctuary Dr, Toccoa, GA 30577 [10+ Acres | Internet]
+- **Price:** $437,000 | **Land:** 30 acres | **Beds/Baths:** 3 bd / 2 ba | 1904 sqft | **Score:** 50/100
+- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/288-Sanctuary-Dr_Toccoa_GA_30577_M53386-72981) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.625474,-83.303665)
+- **Internet match:** "...: Septic Tank; Cable Available; Electricity Available; High Speed Internet; Phone Available; Water Available; Water Source: Publi..."
 
 ## Top Scored Active Matches
 
@@ -35,10 +36,10 @@
 - **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/415-Highway-151_La-Fayette_GA_30728_M63084-89268) | [Zillow](https://www.zillow.com/homedetails/415-Highway-151-La-Fayette-GA-30728/54064720_zpid/) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.76119,-85.152128)
 - **Barn/Workshop match:** "...uding a home theater, recreation room, fitness center, workshop, or additional living quarters. The large unfinished s..."
 
-### 1287 Shope Lake Rd SE, Rydal, GA 30171 [10+ Acres | Barn / Workshop]
-- **Price:** $435,000 | **Land:** 10.86 acres | **Beds/Baths:** 2 bd / 2 ba | 1612 sqft | **Score:** 65/100
-- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/1287-Shope-Lake-Rd-SE_Rydal_GA_30171_M92677-18674) | [Zillow](https://www.zillow.com/homedetails/1287-Shope-Lake-Rd-SE-Rydal-GA-30171/91055972_zpid/) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.418858,-84.835426)
-- **Barn/Workshop match:** "...tside is turn-key for horses or livestock--featuring a barn with 4 horse stalls, fenced pastures, a detached build..."
+### 288 Sanctuary Dr, Toccoa, GA 30577 [10+ Acres | Internet]
+- **Price:** $437,000 | **Land:** 30 acres | **Beds/Baths:** 3 bd / 2 ba | 1904 sqft | **Score:** 50/100
+- **Links:** [Realtor.com](https://www.realtor.com/realestateandhomes-detail/288-Sanctuary-Dr_Toccoa_GA_30577_M53386-72981) | [Google Maps](https://www.google.com/maps/search/?api=1&query=34.625474,-83.303665)
+- **Internet match:** "...: Septic Tank; Cable Available; Electricity Available; High Speed Internet; Phone Available; Water Available; Water Source: Publi..."
 
 ### 344 Mell Haggard Dr, Danielsville, GA 30633 [10+ Acres | Internet]
 - **Price:** $510,000 | **Land:** 10 acres | **Beds/Baths:** 3 bd / 2 ba | 1512 sqft | **Score:** 50/100
@@ -107,6 +108,6 @@
 
 ## Provider & Monthly Quota Status (2027-01)
 - **realty_in_us**: Fetched 200 candidate listings
-- **zillow**: Skipped on evening run (morning_only saves Zillow free-tier quota; pass -ForceZillow to run now)
-- **Monthly API Calls Used:** Realty in US: 3/450 | Zillow: 2/90
+- **zillow**: Fetched 82 statewide GA candidate listings across 2 page(s)
+- **Monthly API Calls Used:** Realty in US: 5/450 | Zillow: 4/90
 
